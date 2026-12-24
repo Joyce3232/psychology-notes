@@ -1,0 +1,9 @@
+---
+import { studyHref, subjectOf } from '../lib/site';
+const { study, showChapter = false } = Astro.props; const d = study.data;
+---
+<article class="study" data-subject={d.subject} data-chapter={d.chapter} data-year={d.year} data-status={d.evidence.status}>
+  <p class="meta"><span>{d.year}</span><span class="status" data-s={d.evidence.status}>{d.evidence.status}</span>{showChapter && <span>{subjectOf(d.subject).name} 第 {d.chapter} 章</span>}</p>
+  <h3><a href={studyHref(study.id)}>{d.oneLine}</a></h3>
+  <p class="cite">{d.authors}・<span lang="en">{d.title}</span></p>
+</article>

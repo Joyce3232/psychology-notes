@@ -1,0 +1,23 @@
+---
+import '../styles/site.css';
+import { SUBJECTS, href } from '../lib/site';
+const { title, description = '由淺入深的心理學知識與研究整理', subject = '' } = Astro.props;
+---
+<!doctype html>
+<html lang="zh-Hant-TW" data-subject={subject}>
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>{title}</title><meta name="description" content={description} />
+<link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href={href('/')}>心理學讀本</a>
+  <nav aria-label="主選單">
+    <a href={href('/studies/')}>研究庫</a><a href={href('/glossary/')}>名詞表</a><a href={href('/search/')}>搜尋</a><a href={href('/about/')}>說明</a>
+  </nav>
+</div><div class="wrap subjects"><nav aria-label="科目">{SUBJECTS.map(s => <a href={href(`/${s.id}/`)} data-subject={s.id} aria-current={s.id===subject?'true':undefined}>{s.name}</a>)}</nav></div></header>
+<main id="main" class="wrap"><slot /></main>
+<footer class="wrap"><p>本站供學習使用,不能取代專業診斷或治療。身心困擾時請聯絡醫療或諮商專業人員;台灣可撥 1925 安心專線,緊急時撥 119。</p><p><a href={href('/about/')}>資料來源與查證方式</a></p></footer>
+</body></html>

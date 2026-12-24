@@ -1,0 +1,24 @@
+---
+const { quiz } = Astro.props; const { mc, essay } = quiz.data; const L = ['A','B','C','D'];
+---
+<section id="quiz" class="quiz"><h2>測驗</h2>
+<ol>{mc.map((m, i) => <li><fieldset data-answer={m.answer}><legend>{m.q}</legend>
+{m.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /> <span>{L[j]}. {o}</span></label>)}
+<details><summary>看解析</summary><p><strong>答案 {L[m.answer]}。</strong>{m.explain}</p></details></fieldset></li>)}</ol>
+<p class="score" role="status" aria-live="polite"></p>
+<h3>申論練習</h3>
+{essay.map(e => <div class="essay"><p>{e.q}</p><details><summary>看作答要點</summary><ul>{e.points.map(p => <li>{p}</li>)}</ul></details></div>)}
+</section>
+<script>
+document.querySelectorAll<HTMLElement>('.quiz').forEach(q => {
+  const sets = [...q.querySelectorAll<HTMLFieldSetElement>('fieldset')];
+  q.addEventListener('change', e => {
+    const input = e.target as HTMLInputElement; const f = input.closest('fieldset'); if (!f) return;
+    const a = f.dataset.answer; f.dataset.done = String(input.value === a);
+    f.querySelectorAll<HTMLInputElement>('input').forEach(i => { i.disabled = true; const l = i.closest('label')!; if (i.value === a) l.classList.add('right'); else if (i === input) l.classList.add('wrong'); });
+    f.querySelector('details')!.open = true;
+    const done = sets.filter(s => s.dataset.done); const ok = done.filter(s => s.dataset.done === 'true').length;
+    q.querySelector('.score')!.textContent = `已答 ${done.length}/${sets.length} 題,答對 ${ok} 題`;
+  });
+});
+</script>

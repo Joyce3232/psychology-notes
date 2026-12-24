@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro'; import StudyCard from '../components/StudyCard.astro';
+import { load, SUBJECTS, STATUSES } from '../lib/site';
+const { studies, chapters } = await load();
+const eras = [['','所有年代'],['0-1959','1959 以前'],['1960-1979','1960–1979'],['1980-1999','1980–1999'],['2000-2999','2000 以後']];
+---
+<Base title="研究庫|心理學讀本"><h1>研究庫</h1>
+<form class="filters" id="f">
+<label>科目<select name="subject"><option value="">所有科目</option>{SUBJECTS.map(s => <option value={s.id}>{s.name}</option>)}</select></label>
+<label>章節<select name="chapter" disabled><option value="">所有章節</option></select></label>
+<label>年代<select name="era">{eras.map(([v,l]) => <option value={v}>{l}</option>)}</select></label>
+<label>證據狀態<select name="status"><option value="">所有狀態</option>{STATUSES.map(s => <option>{s}</option>)}</select></label>
+</form><p id="count" role="status">{studies.length} 篇</p>
+<div id="list">{studies.map(s => <StudyCard study={s} showChapter />)}</div>
+<script type="application/json" id="chs" set:html={JSON.stringify(chapters.map(c => [c.data.subject, c.data.order, c.data.title])).replace(/</g,'\\u003c')}></script>
+</Base>
+<script>
+const f = document.querySelector<HTMLFormElement>('#f')!; const el = (n: string) => f.elements.namedItem(n) as HTMLSelectElement;
+const chs: [string, number, string][] = JSON.parse(document.querySelector('#chs')!.textContent!);
+const cards = [...document.querySelectorAll<HTMLElement>('#list .study')];
+const fill = () => { const c = el('chapter'), s = el('subject').value; c.replaceChildren(new Option('所有章節', ''), ...chs.filter(x => x[0] === s).map(x => new Option(`${x[1]}. ${x[2]}`, String(x[1])))); c.disabled = !s; };
+f.addEventListener('change', e => {
+  if ((e.target as HTMLSelectElement).name === 'subject') fill();
+  const [lo, hi] = (el('era').value || '0-9999').split('-').map(Number); let n = 0;
+  for (const c of cards) { const d = c.dataset; const ok = (!el('subject').value || d.subject === el('subject').value) && (!el('chapter').value || d.chapter === el('chapter').value) && +d.year! >= lo && +d.year! <= hi && (!el('status').value || d.status === el('status').value); c.hidden = !ok; if (ok) n++; }
+  document.querySelector('#count')!.textContent = n ? `${n} 篇` : '沒有符合的研究,請放寬條件';
+});
+</script>

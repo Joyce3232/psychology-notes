@@ -1,0 +1,331 @@
+@general
+#1|入門|導論與歷史|Introduction and History
+watson-1913|Watson|1913|Psychology as the behaviorist views it
+rogers-1957|Rogers|1957|The necessary and sufficient conditions of therapeutic personality change
+miller-2003|Miller|2003|The cognitive revolution: a historical perspective
+henrich-2010|Henrich|2010|The weirdest people in the world?
+#2|入門|研究方法與統計|Research Methods and Statistics
+cohen-1994|Cohen|1994|The earth is round (p < .05)
+simmons-2011|Simmons|2011|False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant
+button-2013|Button|2013|Power failure: why small sample size undermines the reliability of neuroscience
+osc-2015|Open Science Collaboration|2015|Estimating the reproducibility of psychological science
+#3|入門|生理基礎|Biological Bases of Behavior
+olds-milner-1954|Olds|1954|Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain
+sperry-1968|Sperry|1968|Hemisphere deconnection and unity in conscious awareness
+maguire-2000|Maguire|2000|Navigation-related structural change in the hippocampi of taxi drivers
+eklund-2016|Eklund|2016|Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates
+#4|入門|感覺與知覺|Sensation and Perception
+gibson-walk-1960|Gibson|1960|The "Visual Cliff"
+hubel-wiesel-1962|Hubel|1962|Receptive fields, binocular interaction and functional architecture in the cat's visual cortex
+mcgurk-1976|McGurk|1976|Hearing lips and seeing voices
+simons-chabris-1999|Simons|1999|Gorillas in our midst: sustained inattentional blindness for dynamic events
+#5|入門|意識與睡眠|Consciousness and Sleep
+aserinsky-1953|Aserinsky|1953|Regularly occurring periods of eye motility, and concomitant phenomena, during sleep
+hobson-mccarley-1977|Hobson|1977|The brain as a dream state generator: an activation-synthesis hypothesis of the dream process
+libet-1983|Libet|1983|Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential)
+schurger-2012|Schurger|2012|An accumulator model for spontaneous neural activity prior to self-initiated movement
+#6|核心|學習|Learning
+watson-rayner-1920|Watson|1920|Conditioned emotional reactions
+skinner-1948|Skinner|1948|'Superstition' in the pigeon
+bandura-1961|Bandura|1961|Transmission of aggression through imitation of aggressive models
+garcia-koelling-1966|Garcia|1966|Relation of cue to consequence in avoidance learning
+#7|核心|記憶|Memory
+miller-1956|Miller|1956|The magical number seven, plus or minus two: Some limits on our capacity for processing information
+loftus-palmer-1974|Loftus|1974|Reconstruction of automobile destruction: An example of the interaction between language and memory
+roediger-karpicke-2006|Roediger|2006|Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention
+murre-dros-2015|Murre|2015|Replication and Analysis of Ebbinghaus' Forgetting Curve
+#8|核心|思考與語言|Thinking and Language
+chomsky-1959|Chomsky|1959|A Review of B. F. Skinner's Verbal Behavior
+wason-1960|Wason|1960|On the failure to eliminate hypotheses in a conceptual task
+tversky-kahneman-1974|Tversky|1974|Judgment under Uncertainty: Heuristics and Biases
+tversky-kahneman-1981|Tversky|1981|The Framing of Decisions and the Psychology of Choice
+#9|核心|智力與測驗|Intelligence and Testing
+spearman-1904|Spearman|1904|"General Intelligence," Objectively Determined and Measured
+flynn-1987|Flynn|1987|Massive IQ gains in 14 nations: What IQ tests really measure
+steele-aronson-1995|Steele|1995|Stereotype threat and the intellectual test performance of African Americans
+flore-2018|Flore|2018|The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report
+#10|核心|動機與情緒|Motivation and Emotion
+schachter-singer-1962|Schachter|1962|Cognitive, social, and physiological determinants of emotional state
+lepper-1973|Lepper|1973|Undermining children's intrinsic interest with extrinsic reward: A test of the "overjustification" hypothesis
+strack-1988|Strack|1988|Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis
+wagenmakers-2016|Wagenmakers|2016|Registered Replication Report: Strack, Martin, & Stepper (1988)
+#11|進階|發展|Development
+harlow-1958|Harlow|1958|The nature of love
+baillargeon-1985|Baillargeon|1985|Object permanence in five-month-old infants
+mischel-1989|Mischel|1989|Delay of Gratification in Children
+watts-2018|Watts|2018|Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes
+#12|進階|人格|Personality
+mccrae-costa-1987|McCrae|1987|Validation of the five-factor model of personality across instruments and observers
+bouchard-1990|Bouchard|1990|Sources of Human Psychological Differences: The Minnesota Study of Twins Reared Apart
+roberts-2007|Roberts|2007|The Power of Personality: The Comparative Validity of Personality Traits, Socioeconomic Status, and Cognitive Ability for Predicting Important Life Outcomes
+soto-2019|Soto|2019|How Replicable Are Links Between Personality Traits and Consequential Life Outcomes? The Life Outcomes of Personality Replication Project
+#13|進階|社會行為|Social Behavior
+asch-1956|Asch|1956|Studies of independence and conformity: I. A minority of one against a unanimous majority
+milgram-1963|Milgram|1963|Behavioral Study of obedience
+darley-latane-1968|Darley|1968|Bystander intervention in emergencies: Diffusion of responsibility
+letexier-2019|Le Texier|2019|Debunking the Stanford Prison Experiment
+#14|進階|壓力與健康|Stress and Health
+holmes-rahe-1967|Holmes|1967|The social readjustment rating scale
+seligman-maier-1967|Seligman|1967|Failure to escape traumatic shock
+cohen-1991|Cohen|1991|Psychological Stress and Susceptibility to the Common Cold
+maier-seligman-2016|Maier|2016|Learned helplessness at fifty: Insights from neuroscience
+#15|進階|心理疾患與治療|Psychological Disorders and Therapy
+rosenhan-1973|Rosenhan|1973|On Being Sane in Insane Places
+smith-glass-1977|Smith|1977|Meta-analysis of psychotherapy outcome studies
+caspi-2003|Caspi|2003|Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene
+border-2019|Border|2019|No Support for Historical Candidate Gene or Candidate Gene-by-Interaction Hypotheses for Major Depression Across Multiple Large Samples
+@social
+#1|入門|社會心理學的方法與倫理|Methods and Ethics in Social Psychology
+orne-1962|Orne|1962|On the social psychology of the psychological experiment: With particular reference to demand characteristics and their implications
+baumrind-1964|Baumrind|1964|Some thoughts on ethics of research: After reading Milgram's "Behavioral Study of Obedience."
+richard-2003|Richard|2003|One Hundred Years of Social Psychology Quantitatively Described
+klein-2018|Klein|2018|Many Labs 2: Investigating Variation in Replicability Across Samples and Settings
+#2|入門|社會認知|Social Cognition
+asch-1946|Asch|1946|Forming impressions of personality
+higgins-1977|Higgins|1977|Category accessibility and impression formation
+bargh-1996|Bargh|1996|Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action
+doyen-2012|Doyen|2012|Behavioral Priming: It's All in the Mind, but Whose Mind?
+#3|入門|歸因與社會知覺|Attribution and Social Perception
+jones-harris-1967|Jones|1967|The attribution of attitudes
+storms-1973|Storms|1973|Videotape and the attribution process: Reversing actors' and observers' points of view
+ross-1977|Ross|1977|The "false consensus effect": An egocentric bias in social perception and attribution processes
+malle-2006|Malle|2006|The actor-observer asymmetry in attribution: A (surprising) meta-analysis
+#4|核心|自我|The Self
+markus-1977|Markus|1977|Self-schemata and processing information about the self
+markus-kitayama-1991|Markus|1991|Culture and the self: Implications for cognition, emotion, and motivation
+baumeister-1998|Baumeister|1998|Ego depletion: Is the active self a limited resource?
+hagger-2016|Hagger|2016|A Multilab Preregistered Replication of the Ego-Depletion Effect
+#5|核心|態度與說服|Attitudes and Persuasion
+lapiere-1934|LaPiere|1934|Attitudes vs. Actions
+festinger-carlsmith-1959|Festinger|1959|Cognitive consequences of forced compliance
+petty-1981|Petty|1981|Personal involvement as a determinant of argument-based persuasion
+vaidis-2024|Vaidis|2024|A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance
+#6|核心|從眾、順從與服從|Conformity, Compliance and Obedience
+freedman-fraser-1966|Freedman|1966|Compliance without pressure: The foot-in-the-door technique
+cialdini-1975|Cialdini|1975|Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique
+bond-smith-1996|Bond|1996|Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task
+burger-2009|Burger|2009|Replicating Milgram: Would people still obey today?
+#7|核心|團體歷程|Group Processes
+zajonc-1965|Zajonc|1965|Social Facilitation
+latane-1979|Latané|1979|Many hands make light the work: The causes and consequences of social loafing
+myers-lamm-1976|Myers|1976|The group polarization phenomenon
+karau-williams-1993|Karau|1993|Social loafing: A meta-analytic review and theoretical integration
+#8|進階|偏見與群際關係|Prejudice and Intergroup Relations
+tajfel-1971|Tajfel|1971|Social categorization and intergroup behaviour
+greenwald-1998|Greenwald|1998|Measuring individual differences in implicit cognition: The implicit association test
+pettigrew-tropp-2006|Pettigrew|2006|A meta-analytic test of intergroup contact theory
+oswald-2013|Oswald|2013|Predicting ethnic and racial discrimination: A meta-analysis of IAT criterion studies
+#9|進階|攻擊與利社會行為|Aggression and Prosocial Behavior
+berkowitz-lepage-1967|Berkowitz|1967|Weapons as aggression-eliciting stimuli
+darley-batson-1973|Darley|1973|"From Jerusalem to Jericho": A study of situational and dispositional variables in helping behavior
+batson-1981|Batson|1981|Is empathic emotion a source of altruistic motivation?
+fischer-2011|Fischer|2011|The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies
+#10|進階|人際吸引與親密關係|Attraction and Close Relationships
+dion-1972|Dion|1972|What is beautiful is good
+dutton-aron-1974|Dutton|1974|Some evidence for heightened sexual attraction under conditions of high anxiety
+hazan-shaver-1987|Hazan|1987|Romantic love conceptualized as an attachment process
+finkel-2012|Finkel|2012|Online Dating: A Critical Analysis From the Perspective of Psychological Science
+@developmental
+#1|入門|發展的理論與研究法|Theories and Methods of Development
+bronfenbrenner-1977|Bronfenbrenner|1977|Toward an experimental ecology of human development
+baltes-1987|Baltes|1987|Theoretical propositions of life-span developmental psychology: On the dynamics between growth and decline
+sameroff-2010|Sameroff|2010|A Unified Theory of Development: A Dialectic Integration of Nature and Nurture
+nielsen-2017|Nielsen|2017|The persistent sampling bias in developmental psychology: A call to action
+#2|入門|遺傳、產前與新生兒|Genetics, Prenatal Development and the Newborn
+meltzoff-moore-1977|Meltzoff|1977|Imitation of Facial and Manual Gestures by Human Neonates
+decasper-fifer-1980|DeCasper|1980|Of Human Bonding: Newborns Prefer Their Mothers' Voices
+oostenbroek-2016|Oostenbroek|2016|Comprehensive Longitudinal Study Challenges the Existence of Neonatal Imitation in Humans
+polderman-2015|Polderman|2015|Meta-analysis of the heritability of human traits based on fifty years of twin studies
+#3|入門|嬰兒的知覺與動作|Infant Perception and Motor Development
+fantz-1961|Fantz|1961|The Origin of Form Perception
+eimas-1971|Eimas|1971|Speech Perception in Infants
+sorce-1985|Sorce|1985|Maternal emotional signaling: Its effect on the visual cliff behavior of 1-year-olds
+adolph-2012|Adolph|2012|How Do You Learn to Walk? Thousands of Steps and Dozens of Falls per Day
+#4|核心|認知發展|Cognitive Development
+wynn-1992|Wynn|1992|Addition and subtraction by human infants
+wimmer-perner-1983|Wimmer|1983|Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception
+baron-cohen-1985|Baron-Cohen|1985|Does the autistic child have a "theory of mind"?
+wellman-2001|Wellman|2001|Meta-Analysis of Theory-of-Mind Development: The Truth about False Belief
+#5|核心|語言發展|Language Development
+berko-1958|Berko|1958|The Child's Learning of English Morphology
+saffran-1996|Saffran|1996|Statistical Learning by 8-Month-Old Infants
+kuhl-2003|Kuhl|2003|Foreign-language experience in infancy: Effects of short-term exposure and social interaction on phonetic learning
+hartshorne-2018|Hartshorne|2018|A critical period for second language acquisition: Evidence from 2/3 million English speakers
+#6|核心|依附與氣質|Attachment and Temperament
+ainsworth-bell-1970|Ainsworth|1970|Attachment, Exploration, and Separation: Illustrated by the Behavior of One-Year-Olds in a Strange Situation
+vanijzendoorn-1988|van IJzendoorn|1988|Cross-Cultural Patterns of Attachment: A Meta-Analysis of the Strange Situation
+kagan-1988|Kagan|1988|Biological Bases of Childhood Shyness
+nelson-2007|Nelson|2007|Cognitive Recovery in Socially Deprived Young Children: The Bucharest Early Intervention Project
+#7|核心|家庭與同儕|Family and Peers
+baumrind-1967|Baumrind|1967|Child care practices anteceding three patterns of preschool behavior
+harris-1995|Harris|1995|Where is the child's environment? A group socialization theory of development
+gershoff-2016|Gershoff|2016|Spanking and child outcomes: Old controversies and new meta-analyses
+pinquart-2017|Pinquart|2017|Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis
+#8|進階|道德與自我控制發展|Moral Development and Self-Control
+hamlin-2007|Hamlin|2007|Social evaluation by preverbal infants
+colby-1983|Colby|1983|A Longitudinal Study of Moral Judgment
+gilligan-1977|Gilligan|1977|In a Different Voice: Women's Conceptions of Self and of Morality
+moffitt-2011|Moffitt|2011|A gradient of childhood self-control predicts health, wealth, and public safety
+#9|進階|青少年期|Adolescence
+marcia-1966|Marcia|1966|Development and validation of ego-identity status
+arnett-2000|Arnett|2000|Emerging adulthood: A theory of development from the late teens through the twenties
+gardner-steinberg-2005|Gardner|2005|Peer Influence on Risk Taking, Risk Preference, and Risky Decision Making in Adolescence and Adulthood: An Experimental Study
+orben-przybylski-2019|Orben|2019|The association between adolescent well-being and digital technology use
+#10|進階|成年與老化|Adulthood and Aging
+carstensen-1999|Carstensen|1999|Taking time seriously: A theory of socioemotional selectivity
+salthouse-1996|Salthouse|1996|The processing-speed theory of adult age differences in cognition
+snowdon-1996|Snowdon|1996|Linguistic Ability in Early Life and Cognitive Function and Alzheimer's Disease in Late Life: Findings From the Nun Study
+livingston-2020|Livingston|2020|Dementia prevention, intervention, and care: 2020 report of the Lancet Commission
+@educational
+#1|入門|教育心理學與教學研究|Educational Psychology and Research on Teaching
+shulman-1986|Shulman|1986|Those Who Understand: Knowledge Growth in Teaching
+bloom-1984|Bloom|1984|The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring
+hattie-timperley-2007|Hattie|2007|The Power of Feedback
+kraft-2020|Kraft|2020|Interpreting Effect Sizes of Education Interventions
+#2|入門|行為取向與班級應用|Behavioral Approaches in the Classroom
+madsen-1968|Madsen|1968|Rules, praise, and ignoring: Elements of elementary classroom control
+barrish-1969|Barrish|1969|Good Behavior Game: Effects of individual contingencies for group consequences on disruptive behavior in a classroom
+skinner-1958|Skinner|1958|Teaching Machines
+bowman-perrott-2016|Bowman-Perrott|2016|Promoting Positive Behavior Using the Good Behavior Game: A Meta-Analysis of Single-Case Research
+#3|入門|認知取向與學習策略|Cognitive Approaches and Learning Strategies
+craik-lockhart-1972|Craik|1972|Levels of processing: A framework for memory research
+dunlosky-2013|Dunlosky|2013|Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology
+cepeda-2006|Cepeda|2006|Distributed practice in verbal recall tasks: A review and quantitative synthesis
+pashler-2008|Pashler|2008|Learning Styles: Concepts and Evidence
+#4|核心|建構主義與社會文化觀點|Constructivism and Sociocultural Views
+wood-1976|Wood|1976|The role of tutoring in problem solving
+palincsar-brown-1984|Palincsar|1984|Reciprocal Teaching of Comprehension-Fostering and Comprehension-Monitoring Activities
+kirschner-2006|Kirschner|2006|Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching
+alfieri-2011|Alfieri|2011|Does discovery-based instruction enhance learning?
+#5|核心|認知負荷與教學設計|Cognitive Load and Instructional Design
+sweller-1988|Sweller|1988|Cognitive Load During Problem Solving: Effects on Learning
+chi-1981|Chi|1981|Categorization and Representation of Physics Problems by Experts and Novices
+mayer-moreno-2003|Mayer|2003|Nine Ways to Reduce Cognitive Load in Multimedia Learning
+kalyuga-2003|Kalyuga|2003|The Expertise Reversal Effect
+#6|核心|學習動機|Motivation to Learn
+bandura-1977|Bandura|1977|Self-efficacy: Toward a unifying theory of behavioral change
+ryan-deci-2000|Ryan|2000|Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being
+deci-1999|Deci|1999|A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation
+weiner-1985|Weiner|1985|An attributional theory of achievement motivation and emotion
+#7|核心|自我調整與成長心態|Self-Regulation and Mindset
+zimmerman-2002|Zimmerman|2002|Becoming a Self-Regulated Learner: An Overview
+mueller-dweck-1998|Mueller|1998|Praise for intelligence can undermine children's motivation and performance
+sisk-2018|Sisk|2018|To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses
+yeager-2019|Yeager|2019|A national experiment reveals where a growth mindset improves achievement
+#8|進階|班級經營與教師期望|Classroom Management and Teacher Expectations
+rosenthal-jacobson-1968|Rosenthal|1968|Pygmalion in the classroom
+jussim-harber-2005|Jussim|2005|Teacher Expectations and Self-Fulfilling Prophecies: Knowns and Unknowns, Resolved and Unresolved Controversies
+simonsen-2008|Simonsen|2008|Evidence-based Practices in Classroom Management: Considerations for Research to Practice
+korpershoek-2016|Korpershoek|2016|A Meta-Analysis of the Effects of Classroom Management Strategies and Classroom Management Programs on Students' Academic, Behavioral, Emotional, and Motivational Outcomes
+#9|進階|教學評量|Assessment
+black-wiliam-1998|Black|1998|Assessment and Classroom Learning
+butler-1988|Butler|1988|Enhancing and undermining intrinsic motivation: The effects of task-involving and ego-involving evaluation on interest and performance
+messick-1995|Messick|1995|Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning
+kingston-nash-2011|Kingston|2011|Formative Assessment: A Meta-Analysis and a Call for Research
+#10|進階|個別差異與特殊教育|Individual Differences and Special Education
+marsh-1987|Marsh|1987|The big-fish-little-pond effect on academic self-concept
+slavin-1987|Slavin|1987|Ability Grouping and Student Achievement in Elementary Schools: A Best-Evidence Synthesis
+stanovich-1986|Stanovich|1986|Matthew Effects in Reading: Some Consequences of Individual Differences in the Acquisition of Literacy
+sala-gobet-2017|Sala|2017|Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training
+@abnormal
+#1|入門|異常的定義、分類與診斷|Defining, Classifying and Diagnosing Abnormality
+szasz-1960|Szasz|1960|The myth of mental illness
+engel-1977|Engel|1977|The Need for a New Medical Model: A Challenge for Biomedicine
+wakefield-1992|Wakefield|1992|The concept of mental disorder: On the boundary between biological facts and social values
+regier-2013|Regier|2013|DSM-5 Field Trials in the United States and Canada, Part II: Test-Retest Reliability of Selected Categorical Diagnoses
+#2|入門|成因模式與流行病學|Causal Models and Epidemiology
+monroe-simons-1991|Monroe|1991|Diathesis-stress theories in the context of life stress research: Implications for the depressive disorders
+felitti-1998|Felitti|1998|Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults
+kessler-2005|Kessler|2005|Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication
+caspi-2014|Caspi|2014|The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?
+#3|入門|焦慮與恐懼相關疾患|Anxiety and Fear-Related Disorders
+clark-1986|Clark|1986|A cognitive approach to panic
+ohman-mineka-2001|Öhman|2001|Fears, phobias, and preparedness: Toward an evolved module of fear and fear learning
+craske-2014|Craske|2014|Maximizing exposure therapy: An inhibitory learning approach
+carpenter-2018|Carpenter|2018|Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials
+#4|核心|強迫症與創傷相關疾患|OCD and Trauma-Related Disorders
+salkovskis-1985|Salkovskis|1985|Obsessional-compulsive problems: A cognitive-behavioural analysis
+foa-2005|Foa|2005|Randomized, Placebo-Controlled Trial of Exposure and Ritual Prevention, Clomipramine, and Their Combination in the Treatment of Obsessive-Compulsive Disorder
+ehlers-clark-2000|Ehlers|2000|A cognitive model of posttraumatic stress disorder
+bonanno-2004|Bonanno|2004|Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive After Extremely Aversive Events?
+#5|核心|憂鬱與雙相情緒疾患|Depressive and Bipolar Disorders
+abramson-1978|Abramson|1978|Learned helplessness in humans: Critique and reformulation
+nolen-hoeksema-1991|Nolen-Hoeksema|1991|Responses to depression and their effects on the duration of depressive episodes
+cipriani-2018|Cipriani|2018|Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis
+moncrieff-2022|Moncrieff|2022|The serotonin theory of depression: a systematic umbrella review of the evidence
+#6|核心|思覺失調症|Schizophrenia
+gottesman-shields-1967|Gottesman|1967|A polygenic theory of schizophrenia
+brown-1972|Brown|1972|Influence of Family Life on the Course of Schizophrenic Disorders: A Replication
+howes-kapur-2009|Howes|2009|The Dopamine Hypothesis of Schizophrenia: Version III--The Final Common Pathway
+trubetskoy-2022|Trubetskoy|2022|Mapping genomic loci implicates genes and synaptic biology in schizophrenia
+#7|核心|人格疾患|Personality Disorders
+linehan-1991|Linehan|1991|Cognitive-Behavioral Treatment of Chronically Parasuicidal Borderline Patients
+zanarini-2012|Zanarini|2012|Attainment and Stability of Sustained Symptomatic Remission and Recovery Among Patients With Borderline Personality Disorder and Axis II Comparison Subjects: A 16-Year Prospective Follow-Up Study
+widiger-trull-2007|Widiger|2007|Plate tectonics in the classification of personality disorder: Shifting to a dimensional model
+cristea-2017|Cristea|2017|Efficacy of Psychotherapies for Borderline Personality Disorder: A Systematic Review and Meta-analysis
+#8|進階|飲食與物質使用疾患|Eating and Substance Use Disorders
+fairburn-2003|Fairburn|2003|Cognitive behaviour therapy for eating disorders: a "transdiagnostic" theory and treatment
+arcelus-2011|Arcelus|2011|Mortality Rates in Patients With Anorexia Nervosa and Other Eating Disorders: A Meta-analysis of 36 Studies
+robinson-berridge-1993|Robinson|1993|The neural basis of drug craving: An incentive-sensitization theory of addiction
+robins-1974|Robins|1974|Drug Use by U.S. Army Enlisted Men in Vietnam: A Follow-up on Their Return Home
+#9|進階|神經發展與神經認知疾患|Neurodevelopmental and Neurocognitive Disorders
+lovaas-1987|Lovaas|1987|Behavioral treatment and normal educational and intellectual functioning in young autistic children
+barkley-1997|Barkley|1997|Behavioral inhibition, sustained attention, and executive functions: Constructing a unifying theory of ADHD
+mta-1999|MTA Cooperative Group|1999|A 14-Month Randomized Clinical Trial of Treatment Strategies for Attention-Deficit/Hyperactivity Disorder
+hviid-2019|Hviid|2019|Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study
+#10|進階|治療成效與自殺防治|Treatment Outcomes and Suicide Prevention
+elkin-1989|Elkin|1989|National Institute of Mental Health Treatment of Depression Collaborative Research Program: General Effectiveness of Treatments
+wampold-1997|Wampold|1997|A meta-analysis of outcome studies comparing bona fide psychotherapies: Empirically, "all must have prizes."
+stanley-2018|Stanley|2018|Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department
+franklin-2017|Franklin|2017|Risk factors for suicidal thoughts and behaviors: A meta-analysis of 50 years of research
+@criminal
+#1|入門|犯罪心理學與犯罪測量|Criminal Psychology and Measuring Crime
+sutherland-1940|Sutherland|1940|White-Collar Criminality
+hirschi-gottfredson-1983|Hirschi|1983|Age and the Explanation of Crime
+farrington-1986|Farrington|1986|Age and Crime
+moffitt-1993|Moffitt|1993|Adolescence-limited and life-course-persistent antisocial behavior: A developmental taxonomy
+#2|入門|犯罪的生物與神經因素|Biological and Neural Factors in Crime
+mednick-1984|Mednick|1984|Genetic Influences in Criminal Convictions: Evidence from an Adoption Cohort
+raine-1997|Raine|1997|Brain abnormalities in murderers indicated by positron emission tomography
+caspi-2002|Caspi|2002|Role of Genotype in the Cycle of Violence in Maltreated Children
+yang-raine-2009|Yang|2009|Prefrontal structural and functional brain imaging findings in antisocial, violent, and psychopathic individuals: A meta-analysis
+#3|入門|家庭、學習與發展因素|Family, Learning and Developmental Factors
+widom-1989|Widom|1989|The Cycle of Violence
+sampson-laub-1990|Sampson|1990|Crime and Deviance over the Life Course: The Salience of Adult Social Bonds
+burgess-akers-1966|Burgess|1966|A Differential Association-Reinforcement Theory of Criminal Behavior
+pratt-2010|Pratt|2010|The Empirical Status of Social Learning Theory: A Meta-Analysis
+#4|核心|社會與情境因素|Social and Situational Factors
+merton-1938|Merton|1938|Social Structure and Anomie
+cohen-felson-1979|Cohen|1979|Social Change and Crime Rate Trends: A Routine Activity Approach
+sampson-1997|Sampson|1997|Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy
+braga-2019|Braga|2019|Hot spots policing of small geographic areas effects on crime
+#5|核心|人格、心理病態與心理疾患|Personality, Psychopathy and Mental Disorder
+hare-1980|Hare|1980|A research scale for the assessment of psychopathy in criminal populations
+fazel-danesh-2002|Fazel|2002|Serious mental disorder in 23 000 prisoners: a systematic review of 62 surveys
+steadman-1998|Steadman|1998|Violence by People Discharged From Acute Psychiatric Inpatient Facilities and by Others in the Same Neighborhoods
+pratt-cullen-2000|Pratt|2000|The empirical status of Gottfredson and Hirschi's general theory of crime: A meta-analysis
+#6|核心|目擊證詞|Eyewitness Testimony
+loftus-1978|Loftus|1978|Semantic integration of verbal information into a visual memory
+wells-1998|Wells|1998|Eyewitness identification procedures: Recommendations for lineups and photospreads
+steblay-1992|Steblay|1992|A meta-analytic review of the weapon focus effect
+wixted-wells-2017|Wixted|2017|The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis
+#7|核心|偵訊、自白與謊言偵測|Interrogation, Confession and Deception Detection
+kassin-kiechel-1996|Kassin|1996|The Social Psychology of False Confessions: Compliance, Internalization, and Confabulation
+kassin-2010|Kassin|2010|Police-induced confessions: Risk factors and recommendations
+bond-depaulo-2006|Bond|2006|Accuracy of Deception Judgments
+depaulo-2003|DePaulo|2003|Cues to deception
+#8|進階|犯罪剖繪與偵查心理學|Offender Profiling and Investigative Psychology
+canter-larkin-1993|Canter|1993|The environmental range of serial rapists
+pinizzotto-finkel-1990|Pinizzotto|1990|Criminal personality profiling: An outcome and process study
+canter-2004|Canter|2004|The Organized/Disorganized Typology of Serial Murder: Myth or Model?
+snook-2007|Snook|2007|Taking Stock of Criminal Profiling: A Narrative Review and Meta-Analysis
+#9|進階|法庭、陪審與量刑|Courts, Juries and Sentencing
+pennington-hastie-1992|Pennington|1992|Explaining the evidence: Tests of the Story Model for juror decision making
+englich-2006|Englich|2006|Playing Dice With Criminal Sentences: The Influence of Irrelevant Anchors on Experts' Judicial Decision Making
+danziger-2011|Danziger|2011|Extraneous factors in judicial decisions
+eberhardt-2006|Eberhardt|2006|Looking Deathworthy: Perceived Stereotypicality of Black Defendants Predicts Capital-Sentencing Outcomes
+#10|進階|風險評估、矯治與預防|Risk Assessment, Correction and Prevention
+martinson-1974|Martinson|1974|What works? Questions and answers about prison reform
+andrews-1990|Andrews|1990|Does Correctional Treatment Work? A Clinically Relevant and Psychologically Informed Meta-Analysis
+lipsey-cullen-2007|Lipsey|2007|The Effectiveness of Correctional Rehabilitation: A Review of Systematic Reviews
+petrosino-2013|Petrosino|2013|'Scared Straight' and other juvenile awareness programs for preventing juvenile delinquency

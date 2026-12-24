@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro'; import { href } from '../lib/site';
+---
+<Base title="搜尋|心理學讀本"><h1>搜尋</h1><label class="find">輸入主題、學者或名詞<input id="q" type="search" autofocus data-src={href('/index.json')} placeholder="例如:從眾、Milgram、記憶" /></label><p id="msg" role="status"></p><ul id="r" class="results"></ul></Base>
+<script>
+type Row = { k: string; t: string; s: string; u: string; x: string };
+const q = document.querySelector<HTMLInputElement>('#q')!, r = document.querySelector('#r')!, msg = document.querySelector('#msg')!;
+let data: Row[] | null = null;
+const run = async () => {
+  const words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!words.length) { r.replaceChildren(); msg.textContent = ''; return; }
+  try { data ??= await (await fetch(q.dataset.src!)).json(); } catch { msg.textContent = '搜尋資料載入失敗,請重新整理頁面'; return; }
+  const head = (d: Row) => (d.t + d.s).toLowerCase();
+  const hits = data!.filter(d => words.every(w => head(d).includes(w) || d.x.includes(w))).sort((a, z) => +words.every(w => head(z).includes(w)) - +words.every(w => head(a).includes(w)));
+  msg.textContent = hits.length ? `${hits.length} 筆結果` : '找不到,換個說法或試試英文名詞';
+  r.replaceChildren(...hits.slice(0, 60).map(h => { const li = document.createElement('li'), a = document.createElement('a'), p = document.createElement('p'); a.href = h.u; a.textContent = h.t; p.textContent = `${h.k}・${h.s}`; li.append(a, p); return li; }));
+};
+q.addEventListener('input', run); const p = new URLSearchParams(location.search).get('q'); if (p) { q.value = p; run(); }
+</script>
