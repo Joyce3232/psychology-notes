@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 5
+authors: Kuhl, P. K., Tsao, F.-M., & Liu, H.-M.
+year: 2003
+title: "Foreign-language experience in infancy: Effects of short-term exposure and social interaction on phonetic learning"
+venue: "Proceedings of the National Academy of Sciences, 100(15), 9096–9101"
+doi: 10.1073/pnas.1532872100
+url: https://doi.org/10.1073/pnas.1532872100
+oneLine: 嬰兒能從真人互動學到外語語音，只看影片卻沒有效果。
+question: 嬰兒分辨外語語音的能力會逐漸下降，短期接觸外語能不能扭轉？一定要真人嗎？
+method: 實驗一讓 9 個月大的美國嬰兒參加 12 次活動，由說華語的人與他們互動；對照組的 12 次活動只聽英語。實驗二改用相同說話者與教材的影音或純聲音錄製品。
+result: 與真人互動的嬰兒，沒有出現英語對照組那種華語語音辨識下降的情形。只接觸影音或錄音的嬰兒則沒有學習效果。
+limits: 只檢驗語音辨識，沒有測量詞彙或長期的雙語能力，因此不能說短期課程能讓孩子學會外語。結果也不能推論到年齡較大的兒童。
+evidence:
+  status: 獲支持
+  reason: 社會互動有助語音學習的看法，得到 Lytle 等人（2018）支持：9 個月大嬰兒與同伴一起操作外語影片時，學習優於獨自觀看。這也表示影片在某些條件下仍可能有效；兩項研究有共同作者，還需要獨立重現。
+  sources:
+    - { label: "Lytle（2018）同伴與影片語音學習研究", url: "https://doi.org/10.1073/pnas.1611621115" }
+exam: 常考知覺窄化與社會互動的角色。可用來評論「給嬰兒多看外語影片就能學會」的宣傳。
+terms: [知覺窄化, 社會互動, 語音學習]
+difficulty: 核心
+readScope: 摘要

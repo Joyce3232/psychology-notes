@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 1
+authors: Wakefield, J. C.
+year: 1992
+title: "The concept of mental disorder: On the boundary between biological facts and social values"
+venue: "American Psychologist, 47(3), 373–388"
+doi: 10.1037/0003-066x.47.3.373
+url: https://doi.org/10.1037/0003-066x.47.3.373
+oneLine: 疾患等於「功能失常」加上「有害」，兩個條件缺一不可。
+question: 怎樣的狀態才應該稱為心理疾患？這是科學問題還是價值問題？
+method: 概念分析。Wakefield 檢視六種既有的疾患定義，包括懷疑論、價值取向、統計偏離與當時手冊的操作性定義，再提出自己的定義。
+result: 他主張疾患是有害的功能失常。「有害」依社會規範判斷，屬於價值；「功能失常」指心理機制無法執行演化所設計的自然功能，屬於科學。
+limits: 要判斷某個心理機制的「自然功能」，往往缺乏直接證據。實際診斷時，臨床工作者也難以直接觀察機制是否失常。
+evidence:
+  status: 有爭議
+  reason: Lilienfeld 與 Marino（1995）指出，許多心理功能不一定是直接的演化適應，天擇本身也會留下個別差異，而且疾患可能是邊界模糊的概念，因此反對以此劃清界線。
+  sources:
+    - { label: "Lilienfeld 與 Marino（1995）對有害功能失常的批評", url: "https://doi.org/10.1037/0021-843x.104.3.411" }
+exam: 常給情境，要求分別判斷是否「有害」與是否「功能失常」。只符合其中一項就不算疾患。
+terms: [有害功能失常, 心理疾患, 價值判斷]
+difficulty: 核心
+readScope: 摘要

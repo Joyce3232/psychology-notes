@@ -1,0 +1,23 @@
+subject: general
+chapter: 11
+authors: Mischel, W., Shoda, Y., & Rodriguez, M. L.
+year: 1989
+title: "Delay of Gratification in Children"
+venue: "Science, 244(4907), 933–938"
+doi: 10.1126/science.2658056
+url: https://doi.org/10.1126/science.2658056
+oneLine: 能等待較大獎賞的四歲孩子，青少年時的表現平均較好，但這是相關而非因果。
+question: 孩子如何為了較好的結果忍住眼前的誘惑？這種能力和日後發展有沒有關聯？
+method: 整合同一研究計畫的成果，包括學前兒童延宕滿足的實驗，以及追蹤到青少年期的相關資料。實驗部分檢視注意力與想法如何影響等待。
+result: 在某些實驗情境中等得較久的四歲孩子，進入青少年期後學業表現較好，也較能應付挫折與壓力。實驗還找出了幫助孩子等待的認知與注意歷程。
+limits: 追蹤的部分是相關研究，等待時間長短可能反映家庭條件、認知能力或對大人的信任。摘要也說明，只有特定類型的延宕情境具有預測力。
+evidence:
+  status: 有爭議
+  reason: Watts 等人（2018）得到的相關約為原研究的一半，控制家庭背景與早期認知能力後再減少三分之二。Sperber 等人（2024）追蹤到 26 歲，發現棉花糖測驗不能可靠預測成人結果。注意策略有助等待的實驗發現，不是這兩篇檢驗的重點。
+  sources:
+    - { label: "Watts（2018）概念性重現", url: "https://doi.org/10.1177/0956797618761661" }
+    - { label: "Sperber（2024）追蹤到成年的預先註冊分析", url: "https://doi.org/10.1111/cdev.14129" }
+exam: 常考延宕滿足的定義，以及「預測」不等於「造成」。可提出至少一個第三變項來解釋相關。
+terms: [延宕滿足, 自我控制, 縱貫研究]
+difficulty: 入門
+readScope: 摘要

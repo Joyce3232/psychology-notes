@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 10
+authors: Petrosino, A., Turpin-Petrosino, C., Hollis-Peel, M. E., & Lavenberg, J. G.
+year: 2013
+title: "'Scared Straight' and other juvenile awareness programs for preventing juvenile delinquency"
+venue: "Cochrane Database of Systematic Reviews, 2013(4), CD002796"
+doi: 10.1002/14651858.cd002796.pub2
+url: https://doi.org/10.1002/14651858.cd002796.pub2
+oneLine: 帶少年參觀監獄「嚇一嚇」，反而可能讓犯罪變多。
+question: 安排非行少年或高風險兒少參觀監獄，能不能嚇阻日後犯罪？
+method: 系統性回顧，只納入隨機或準隨機分派、設有未處遇對照組的研究。共納入 9 項美國研究、946 名少年或年輕成人，其中 7 項有官方再犯資料可做統合分析。
+result: 參加者比什麼都不做的對照組更可能再犯，勝算比為 1.68（95% 信賴區間 1.20–2.36）。排除分派方式有問題或流失率高的研究後，方向仍相同。作者不建議以此預防犯罪。
+limits: 納入的研究都在美國，時間為 1967 至 1992 年，參加者幾乎都是男性。統合分析依賴官方紀錄，未能完整反映自陳犯罪。摘要也沒有確定變差的原因。
+evidence:
+  status: 獲支持
+  reason: 本回顧更新了 2002 年版，沒有找到新的合格試驗，敏感度分析的方向一致。Lipsey（2009）對少年矯治的統合分析也發現，成效較好的是治療取向的方案。
+  sources:
+    - { label: "Petrosino（2013）本篇系統性回顧", url: "https://doi.org/10.1002/14651858.cd002796.pub2" }
+    - { label: "Lipsey（2009）少年矯治有效因素", url: "https://doi.org/10.1080/15564880802612573" }
+exam: 常考「直覺上有效的方案為何要用對照組檢驗」，以及勝算比大於 1 在此代表再犯較多。
+terms: [監獄參訪嚇阻方案, 隨機對照試驗, 勝算比]
+difficulty: 進階
+readScope: 摘要

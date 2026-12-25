@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 5
+authors: Saffran, J. R., Aslin, R. N., & Newport, E. L.
+year: 1996
+title: "Statistical Learning by 8-Month-Old Infants"
+venue: "Science, 274(5294), 1926–1928"
+doi: 10.1126/science.274.5294.1926
+url: https://doi.org/10.1126/science.274.5294.1926
+oneLine: 只聽兩分鐘，八個月大的嬰兒就能用統計規律找出「詞」。
+question: 說話時詞與詞之間沒有明顯停頓，嬰兒如何知道一個詞在哪裡開始和結束？
+method: 實驗法。讓 8 個月大的嬰兒聽 2 分鐘連續的語音，其中唯一的線索是相鄰語音一起出現的統計關係，再測量他們能否區分「詞」與跨越詞界的組合。
+result: 嬰兒只靠相鄰語音的統計關係，就能從連續語音中切分出詞，顯示他們有很強的統計學習機制。
+limits: 使用簡化的人造語言，真實語言還有重音、語調、意義與多種長度的詞。能切分聲音，也不等於知道詞義或學會文法。
+evidence:
+  status: 獲支持
+  reason: Isbilen 與 Christiansen（2022）整合 25 年的研究，發現嬰兒對多種語音刺激都有穩定的統計學習；但也看到明顯的發表偏誤，而且多數研究使用過度簡化的材料。
+  sources:
+    - { label: "Isbilen（2022）語言統計學習統合分析", url: "https://doi.org/10.1111/cogs.13198" }
+exam: 常考轉移機率的概念，以及統計學習在先天論與學習論爭論中的意義。注意它說明的是詞的切分，不是完整的語言習得。
+terms: [統計學習, 轉移機率, 詞切分]
+difficulty: 核心
+readScope: 摘要

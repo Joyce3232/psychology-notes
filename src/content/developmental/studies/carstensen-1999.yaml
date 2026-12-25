@@ -1,0 +1,24 @@
+subject: developmental
+chapter: 10
+authors: Carstensen, L. L., Isaacowitz, D. M., & Charles, S. T.
+year: 1999
+title: "Taking time seriously: A theory of socioemotional selectivity"
+venue: "American Psychologist, 54(3), 165–181"
+doi: 10.1037/0003-066x.54.3.165
+url: https://doi.org/10.1037/0003-066x.54.3.165
+oneLine: 覺得時間有限時，人會把有情感意義的目標放在前面。
+question: 為什麼不同年齡的人會追求不同的社會目標？
+method: 理論性文章。提出社會情緒選擇理論，並整理年齡比較與改變時間知覺的研究證據。
+result: 社會動機分為獲得知識與調節情緒兩類。覺得時間開闊時，知識目標優先；覺得時間有限時，情緒目標優先。改變時間知覺後，年輕人與年長者的目標都會改變。
+limits: 年齡、健康與時間知覺在現實中糾結在一起，不易完全分開。社交圈縮小也可能來自喪偶、疾病或退休，不能全部解釋為主動選擇。
+evidence:
+  status: 獲支持
+  reason: Fung 等人（1999）發現時間受限時年輕人也偏好熟悉對象，Fung 與 Carstensen（2006）在重大事件後看到類似改變。但 Chu 與 Carstensen（2022）指出，自評未來時間有限不一定帶來較好的情緒，這部分結果並不一致。
+  sources:
+    - { label: "Fung（1999）時間知覺與社交偏好", url: "https://doi.org/10.1037/0882-7974.14.4.595" }
+    - { label: "Fung（2006）九一一與 SARS 前後的目標改變", url: "https://doi.org/10.1521/soco.2006.24.3.248" }
+    - { label: "Chu（2022）時間視野與情緒的再檢討", url: "https://doi.org/10.1093/geroni/igac059.750" }
+exam: 常考「關鍵是時間知覺而非年齡」，以及如何用它解釋長者社交圈縮小卻仍感滿足。
+terms: [社會情緒選擇理論, 時間知覺, 情緒調節]
+difficulty: 核心
+readScope: 摘要

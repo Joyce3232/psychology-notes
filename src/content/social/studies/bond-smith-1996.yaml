@@ -1,0 +1,22 @@
+subject: social
+chapter: 6
+authors: Bond, R., & Smith, P. B.
+year: 1996
+title: "Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task"
+venue: "Psychological Bulletin, 119(1), 111–137"
+doi: 10.1037/0033-2909.119.1.111
+url: https://doi.org/10.1037/0033-2909.119.1.111
+oneLine: 整合 133 項線段判斷研究，從眾程度會隨年代與文化改變。
+question: 使用 Asch 線段作業測到的從眾，會不會隨時代改變？又和個人主義、集體主義有沒有關係？
+method: 統合分析。蒐集來自 17 個國家的 133 項 Asch 型線段判斷研究，並用三項價值觀調查的資料，代表各國個人主義與集體主義的程度。
+result: 美國的研究顯示，從眾程度自 1950 年代以來下降。三項調查的文化指標都與從眾有關，集體主義國家的從眾程度通常較高。
+limits: 文化是以國家為單位估計，不能推論到個人，也不能證明集體主義直接造成從眾。各國的樣本、年代與施測方式也不完全相同。
+evidence:
+  status: 獲支持
+  reason: 這裡評的是「從眾效應普遍存在，但大小會變動」。Franzen 與 Mader（2023）重做 Asch 實驗，錯誤率為 33%，接近原始結果；提供獎金後降到 25%。這支持效應仍在且受條件影響，但沒有直接檢驗文化差異，也與「從眾持續下降」不完全一致。
+  sources:
+    - { label: "Franzen（2023）Asch 實驗的重現與延伸", url: "https://doi.org/10.1371/journal.pone.0294325" }
+exam: 常考文化差異的方向，也常考推論限制：國家層次的相關不能直接用來預測某一個人。
+terms: [從眾, 個人主義, 集體主義, 統合分析]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 6
+authors: Wells, G. L., Small, M., Penrod, S., Malpass, R. S., Fulero, S. M., & Brimacombe, C. A. E.
+year: 1998
+title: "Eyewitness identification procedures: Recommendations for lineups and photospreads"
+venue: "Law and Human Behavior, 22(6), 603–647"
+doi: 10.1023/a:1025750605807
+url: https://doi.org/10.1023/a:1025750605807
+oneLine: 把列隊指認當成實驗來設計，提出四項降低誤認的建議。
+question: 警方應如何安排列隊與照片指認，才能減少指認錯無辜者的風險？
+method: 文獻回顧與政策建議。美國心理與法律學會（美國心理學會第 41 分會）在 1996 年指派小組，整理相對判斷、「指認如同實驗」的類比，以及信心可塑性三個主題的研究。
+result: 小組提出四項建議：採用雙盲指認；事先告知目擊者，真正的行為人可能不在其中；依目擊者先前的描述挑選陪襯者；在指認當下就詢問並記錄信心。
+limits: 這是專家回顧，不是單一實驗。建議以美國的指認實務為背景，其他法域要依本地程序調整。提高門檻也可能讓部分正確指認減少，作者同樣討論了成本與效益。
+evidence:
+  status: 獲支持
+  reason: Wells 等人（2020）受同一學會委託更新這份報告，保留原有四項建議，並新增指認前訪談、須有證據基礎、全程錄影、避免重複指認、少用單獨指認等五項。
+  sources:
+    - { label: "Wells（2020）指認程序建議更新版", url: "https://doi.org/10.1037/lhb0000359" }
+exam: 常以情境題考「哪個步驟違反了建議」。要能說出每項建議在防範什麼：雙盲防暗示、告知防相對判斷、陪襯者防嫌疑人過於顯眼、立即記錄防信心膨脹。
+terms: [列隊指認, 雙盲指認, 相對判斷, 信心可塑性]
+difficulty: 核心
+readScope: 摘要

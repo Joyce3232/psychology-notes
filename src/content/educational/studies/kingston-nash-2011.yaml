@@ -1,0 +1,24 @@
+subject: educational
+chapter: 9
+authors: Kingston, N., & Nash, B.
+year: 2011
+title: "Formative Assessment: A Meta-Analysis and a Call for Research"
+venue: "Educational Measurement: Issues and Practice, 30(4), 28–37"
+doi: 10.1111/j.1745-3992.2011.00220.x
+url: https://doi.org/10.1111/j.1745-3992.2011.00220.x
+oneLine: 重新計算後，形成性評量的平均效果約為 0.20，比常見宣稱小。
+question: 常被引用的形成性評量效果量約 0.70，真的有研究支持嗎？
+method: 統合分析。檢視三百多個看似探討中小學形成性評量效果的研究，其中只有 13 個提供足夠資訊，共得到 42 個獨立效果量，再以隨機效果模型合併。
+result: 效果量中位數為 0.25，加權平均為 0.20。以教師專業發展或電腦系統實施的做法，效果似乎較高（約 0.30 與 0.28）。許多既有研究的設計有嚴重缺陷，結果無法解釋。
+limits: 能分析的研究很少。期刊後來刊登更正，因為八個科學研究被誤編為閱讀研究，原文各學科的比較數字不宜引用；更正後仍維持整體效果約 0.20 的結論。
+evidence:
+  status: 有爭議
+  reason: Lee 等人（2020）得到 0.29，同樣屬於小的正向效果。Briggs 等人（2012）則質疑本研究的選文與合併方式，認為真正的效果仍有很大的不確定性。
+  sources:
+    - { label: "Kingston（2015）原文更正啟事", url: "https://doi.org/10.1111/emip.12075" }
+    - { label: "Lee（2020）美國中小學形成性評量回顧", url: "https://doi.org/10.1080/08957347.2020.1732383" }
+    - { label: "Briggs（2012）對統合分析方法的評論", url: "https://doi.org/10.1111/j.1745-3992.2012.00251.x" }
+exam: 適合用來說明統合分析的品質取決於納入的研究。申論可拿它與 Black 和 Wiliam 的回顧對照。
+terms: [形成性評量, 統合分析, 效果量, 更正啟事]
+difficulty: 進階
+readScope: 摘要

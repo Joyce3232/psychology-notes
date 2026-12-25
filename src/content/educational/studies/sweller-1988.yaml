@@ -1,0 +1,23 @@
+subject: educational
+chapter: 5
+authors: Sweller, J.
+year: 1988
+title: "Cognitive Load During Problem Solving: Effects on Learning"
+venue: "Cognitive Science, 12(2), 257–285"
+doi: 10.1207/s15516709cog1202_4
+url: https://doi.org/10.1207/s15516709cog1202_4
+oneLine: "新手忙著解題時，可能沒有餘力學會這類題目的解法。"
+question: "為什麼做很多題目，不一定能幫新手建立解題所需的基模？"
+method: "結合理論分析、計算模型與實驗證據，檢視以手段—目的分析解題時的認知處理需求。"
+result: "專家與新手的主要差別在於特定領域的基模。手段—目的分析占用大量處理容量，使學習者沒有餘力形成基模，因此傳統解題練習未必是好的學習方法。"
+limits: "結論適用於缺少先備知識的學習者，不代表任何階段都不該做題目。這篇文章之後，理論才逐步區分不同類型的負荷。"
+evidence:
+  status: 獲支持
+  reason: "Tetzlaff 等人（2025）統合 60 項實驗，先備知識低的學習者在高協助教學下學得較好（d = 0.505），符合本文對新手的主張。de Jong（2010）則指出，認知負荷的概念界定與測量仍有問題。"
+  sources:
+    - { label: "Tetzlaff（2025）專家反轉效應統合分析", url: "https://doi.org/10.1016/j.learninstruc.2025.102142" }
+    - { label: "de Jong（2010）對認知負荷理論的檢討", url: "https://doi.org/10.1007/s11251-009-9110-0" }
+exam: "常考手段—目的分析為何妨礙新手學習，以及由此延伸的示範例題效應。要分清楚「解出題目」與「學會解法」。"
+terms: [認知負荷, 基模, 手段目的分析]
+difficulty: 核心
+readScope: 摘要

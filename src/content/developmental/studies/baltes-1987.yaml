@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 1
+authors: Baltes, P. B.
+year: 1987
+title: "Theoretical propositions of life-span developmental psychology: On the dynamics between growth and decline"
+venue: "Developmental Psychology, 23(5), 611–626"
+doi: 10.1037/0012-1649.23.5.611
+url: https://doi.org/10.1037/0012-1649.23.5.611
+oneLine: 發展不會停在成年，而且每個年齡都同時有得有失。
+question: 如果把發展看成一輩子的事，需要哪些基本主張？
+method: 理論性文章。作者整理畢生發展取向的一組觀點，並以智力發展為例說明；另外提出「測試極限」的研究策略，用來探討可塑性的範圍。
+result: 發展具有多方向性與可塑性，受歷史與其他環境脈絡影響，並且是成長（獲得）與衰退（喪失）持續互動的過程。任何發展變化都同時包含適應能力的增加與減少。
+limits: 這些主張是思考架構，範圍很廣，不容易用一個研究推翻。什麼算「得」、什麼算「失」，也要看個人與環境設定的標準。
+evidence:
+  status: 獲支持
+  reason: Hartshorne 與 Germine（2015）分析 48,537 名線上參與者及標準化測驗常模，發現各種認知能力的高峰年齡差異很大，支持「多方向性」。這項證據針對認知能力，不等於驗證了所有主張。
+  sources:
+    - { label: "Hartshorne（2015）認知能力高峰年齡研究", url: "https://doi.org/10.1177/0956797614567339" }
+exam: 常考畢生發展觀的特徵，例如多方向、可塑性、得失並存與歷史脈絡。可用流體與晶體智力的不同走向舉例。
+terms: [畢生發展觀, 可塑性, 多方向性]
+difficulty: 核心
+readScope: 摘要

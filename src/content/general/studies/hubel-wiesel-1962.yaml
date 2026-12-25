@@ -1,0 +1,23 @@
+subject: general
+chapter: 4
+authors: "Hubel, D. H., & Wiesel, T. N."
+year: 1962
+title: "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex"
+venue: "The Journal of Physiology, 160(1), 106–154"
+doi: "10.1113/jphysiol.1962.sp006837"
+url: "https://doi.org/10.1113/jphysiol.1962.sp006837"
+oneLine: "視覺皮質的細胞各有偏好，例如只對特定角度的線條反應。"
+question: "視覺皮質的單一神經元，對什麼樣的影像有反應？"
+method: "以麻醉的貓為對象，用微電極記錄視覺皮質單一神經元的活動，同時在貓眼前呈現不同位置、角度與移動方向的光線條紋。"
+result: "許多細胞對特定方位的線條反應最強。簡單細胞對位置要求嚴格，複雜細胞在一定範圍內都有反應。偏好相近的細胞會排列成柱狀結構。"
+limits: "資料來自麻醉的動物，刺激又很簡單，不能完整說明人在自然環境中如何辨認物體。「簡單細胞的輸出組成複雜細胞」是作者推測的階層模型。"
+evidence:
+  status: 獲支持
+  reason: "兩位作者 1968 年在猴子身上找到特性相近的簡單細胞與複雜細胞，也發現方位柱；Ringach（2002）測量獼猴簡單細胞的感受野，形式也與貓的結果相似。"
+  sources:
+    - { label: "Hubel（1968）猴子視覺皮質的感受野", url: "https://doi.org/10.1113/jphysiol.1968.sp008455" }
+    - { label: "Ringach（2002）獼猴簡單細胞的感受野", url: "https://doi.org/10.1152/jn.2002.88.1.455" }
+exam: "常考特徵偵測器的意義、簡單細胞與複雜細胞的差別，以及它如何支持由下而上的處理。"
+terms: [特徵偵測器, 感受野, 視覺皮質]
+difficulty: 核心
+readScope: 書目

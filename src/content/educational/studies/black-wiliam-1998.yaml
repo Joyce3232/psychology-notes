@@ -1,0 +1,24 @@
+subject: educational
+chapter: 9
+authors: Black, P., & Wiliam, D.
+year: 1998
+title: "Assessment and Classroom Learning"
+venue: "Assessment in Education: Principles, Policy & Practice, 5(1), 7–74"
+doi: 10.1080/0969595980050102
+url: https://doi.org/10.1080/0969595980050102
+oneLine: 把評量變成經常而有用的回饋，能促進學習。
+question: 課堂中的形成性評量能不能提升學習？它透過哪些做法發揮作用？
+method: 文獻回顧。作者整理課堂形成性評量的研究，討論學生的看法、自評、教師策略、精熟學習等系統性做法，以及回饋的理論。
+result: 作者認為，有數個研究提供堅實證據，顯示強化經常性回饋的教學改革能帶來可觀的學習進步。文章也強調學生在自我評量中的角色。
+limits: 這是敘述性回顧，納入的做法差異很大。後人常引用的單一效果量不能代表所有形成性評量，也不能只引用數字而忽略做法。
+evidence:
+  status: 獲支持
+  reason: 形成性評量有正向效果的方向獲得支持，但幅度可能比早期宣稱小。Kingston 與 Nash（2011）估計約 0.20，Lee 等人（2020）估計約 0.29；Bennett（2011）也指出它的定義不清，常見的效果宣稱來源可疑。
+  sources:
+    - { label: "Kingston（2011）形成性評量統合分析", url: "https://doi.org/10.1111/j.1745-3992.2011.00220.x" }
+    - { label: "Lee（2020）美國中小學形成性評量回顧", url: "https://doi.org/10.1080/08957347.2020.1732383" }
+    - { label: "Bennett（2011）形成性評量批判性回顧", url: "https://doi.org/10.1080/0969594x.2010.513678" }
+exam: 常考形成性評量的定義與要素。申論可先肯定其方向，再用後續統合分析說明效果大小的爭論。
+terms: [形成性評量, 回饋, 自我評量]
+difficulty: 核心
+readScope: 摘要

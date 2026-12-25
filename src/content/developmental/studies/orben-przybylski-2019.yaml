@@ -1,0 +1,24 @@
+subject: developmental
+chapter: 9
+authors: Orben, A., & Przybylski, A. K.
+year: 2019
+title: "The association between adolescent well-being and digital technology use"
+venue: "Nature Human Behaviour, 3(2), 173–182"
+doi: 10.1038/s41562-018-0506-1
+url: https://doi.org/10.1038/s41562-018-0506-1
+oneLine: 數位科技使用與青少年幸福感確實負相關，但平均來說非常小。
+question: 如果把各種合理的分析方式都試過，數位科技使用與青少年幸福感的關聯有多大？
+method: 次級資料分析。在三組大型社會調查（共 355,358 人）中使用規格曲線分析，檢視不同分析選擇下的相關結果。
+result: 關聯為負但很小，最多解釋幸福感變異的 0.4%。作者認為，放在整體脈絡來看，這樣的效果太小，不足以支持改變政策。
+limits: 相關資料無法判斷因果與方向。科技使用多以整體時間計算，未必分得出內容、用途或特別脆弱的孩子，平均值小不等於每個人都安全。
+evidence:
+  status: 有爭議
+  reason: 平均關聯很小得到多項研究呼應，但它的實際意義仍在爭論。Beyens 等人（2020）發現影響因人而異；Kelly 等人（2018）則在英國樣本中，發現長時間使用社群與較多憂鬱症狀有關，女孩更明顯。
+  sources:
+    - { label: "Beyens（2020）社群影響的個別差異", url: "https://doi.org/10.1038/s41598-020-67727-7" }
+    - { label: "Kelly（2018）英國世代研究：社群與憂鬱症狀", url: "https://doi.org/10.1016/j.eclinm.2018.12.005" }
+    - { label: "Vuorre（2021）關聯是否隨時間增強", url: "https://doi.org/10.1177/2167702621994549" }
+exam: 適合考效果量與統計顯著的差別，以及規格曲線分析如何減少選擇性分析。
+terms: [規格曲線分析, 效果量, 主觀幸福感]
+difficulty: 進階
+readScope: 摘要

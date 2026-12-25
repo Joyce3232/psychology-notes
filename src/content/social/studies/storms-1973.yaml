@@ -1,0 +1,23 @@
+subject: social
+chapter: 3
+authors: Storms, M. D.
+year: 1973
+title: "Videotape and the attribution process: Reversing actors' and observers' points of view"
+venue: "Journal of Personality and Social Psychology, 27(2), 165–175"
+doi: 10.1037/h0034782
+url: https://doi.org/10.1037/h0034782
+oneLine: 從旁觀角度看自己的錄影後，人比較會用性格解釋自己的行為。
+question: 行動者與觀察者的歸因差異，是不是來自兩者看到的畫面不同？
+method: 實驗法。每次由兩名行動者簡短交談，兩名觀察者在旁觀看。之後有些人不看錄影，有些人看與原本視角相同的錄影，有些人看相反視角的錄影，最後填寫歸因問卷。
+result: 沒看錄影或看到相同視角時，行動者比觀察者更常把行為歸於情境。視角對調後，看到自己的行動者，反而比觀察者更常歸於自己的性格。
+limits: 只測量短暫、輕鬆的初識對話，不能推論到衝突或重大事件。視角改變時，得到的訊息也可能一起改變。
+evidence:
+  status: 有爭議
+  reason: 視角會影響判斷的想法得到應用研究支持，Lassiter 等人（2002）發現偵訊錄影的拍攝角度會影響模擬陪審員的判斷。但 Malle（2006）的統合分析顯示，本研究想解釋的「行動者與觀察者差異」整體上幾乎不存在。
+  sources:
+    - { label: "Lassiter（2002）偵訊錄影的鏡頭視角偏誤", url: "https://doi.org/10.1037/0021-9010.87.5.867" }
+    - { label: "Malle（2006）行動者與觀察者差異統合分析", url: "https://doi.org/10.1037/0033-2909.132.6.895" }
+exam: 常考視角（知覺突顯性）如何解釋歸因差異，也可延伸到偵訊錄影應該拍誰。
+terms: [行動者與觀察者差異, 知覺突顯性, 鏡頭視角偏誤]
+difficulty: 核心
+readScope: 摘要

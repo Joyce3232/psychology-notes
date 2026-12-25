@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 3
+authors: Clark, D. M.
+year: 1986
+title: "A cognitive approach to panic"
+venue: "Behaviour Research and Therapy, 24(4), 461–470"
+doi: 10.1016/0005-7967(86)90011-2
+url: https://doi.org/10.1016/0005-7967(86)90011-2
+oneLine: 把正常的身體感覺解讀成大難臨頭，會引發恐慌的惡性循環。
+question: 恐慌發作是怎麼產生的？為什麼會突然升高？
+method: 理論文章。Clark 整理臨床觀察與既有研究，提出認知模式，並說明它對治療的意義。
+result: 模式主張，恐慌來自對身體感覺的災難化錯誤解讀，例如把心悸當成心臟病發。焦慮使身體感覺更強，又被當成危險的證據，形成循環。
+limits: 理論文章本身沒有證明解讀先於恐慌。有些發作發生在睡眠中或當事人說不出任何念頭，需要補充說明。
+evidence:
+  status: 獲支持
+  reason: Ohst 與 Tuschen-Caffier（2018）的統合分析顯示，恐慌症患者對身體感覺的災難化解讀，強於健康者與其他焦慮疾患者。不過只納入七個研究，而且組間差異不能單獨證明解讀是原因。
+  sources:
+    - { label: "Ohst（2018）災難化解讀統合分析", url: "https://doi.org/10.1371/journal.pone.0194493" }
+exam: 常要求畫出或寫出循環，並指出治療的切入點。關鍵詞是「身體感覺」與「災難化錯誤解讀」。
+terms: [災難化錯誤解讀, 恐慌症, 安全行為]
+difficulty: 核心
+readScope: 書目

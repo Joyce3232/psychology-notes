@@ -1,0 +1,22 @@
+subject: educational
+chapter: 4
+authors: Palincsar, A. S., & Brown, A. L.
+year: 1984
+title: "Reciprocal Teaching of Comprehension-Fostering and Comprehension-Monitoring Activities"
+venue: "Cognition and Instruction, 1(2), 117–175"
+doi: 10.1207/s1532690xci0102_1
+url: https://doi.org/10.1207/s1532690xci0102_1
+oneLine: "師生輪流帶討論，讓閱讀困難的學生學會監控自己的理解。"
+question: "教導學生摘要、提問、澄清與預測，能不能改善閱讀理解？"
+method: "兩項教學研究，對象是理解能力較弱的七年級學生。交互教學由師生輪流主持討論，練習四種活動。研究一與仿照一般課堂的介入比較；研究二改由志願教師在原有的閱讀小組實施。"
+result: "研究一中，交互教學的進步與維持都較好，摘要與提問的品質提高，效果也擴及課堂理解測驗、新作業與標準化理解成績。研究二重現了其中許多結果。"
+limits: "對象是特定類型的七年級學生，且四種活動一起教，無法得知哪一種最關鍵。教師引導討論的品質也會影響效果。"
+evidence:
+  status: 獲支持
+  reason: "Rosenshine 與 Meister（1994）回顧 16 項研究，效果偏向交互教學。使用研究者自編測驗時，效果量中位數為 .88，使用標準化測驗則為 .32，可見效果大小與測量工具有關。"
+  sources:
+    - { label: "Rosenshine（1994）交互教學研究回顧", url: "https://doi.org/10.3102/00346543064004479" }
+exam: "常考四種策略：摘要、提問、澄清、預測。也常要求用鷹架與責任轉移，解釋教師為何逐漸退出。"
+terms: [交互教學, 閱讀理解監控, 後設認知]
+difficulty: 核心
+readScope: 摘要

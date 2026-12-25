@@ -1,0 +1,23 @@
+subject: general
+chapter: 9
+authors: Steele, C. M., & Aronson, J.
+year: 1995
+title: "Stereotype threat and the intellectual test performance of African Americans"
+venue: "Journal of Personality and Social Psychology, 69(5), 797–811"
+doi: 10.1037/0022-3514.69.5.797
+url: https://doi.org/10.1037/0022-3514.69.5.797
+oneLine: 擔心印證負面刻板印象，可能讓人在困難測驗上表現變差。
+question: 當測驗被說成在診斷能力時，非裔美國學生的表現會不會因刻板印象的壓力而受影響？
+method: 四個實驗。前兩個實驗讓黑人與白人學生做困難的語文測驗，並改變測驗是否被說成能診斷能力；後兩個實驗檢查刻板印象是否被喚起，以及僅僅凸顯它的影響。分析時以先前的入學測驗分數作統計控制。
+result: 測驗被說成診斷能力時，黑人學生的表現低於白人學生；說成不診斷能力時，則沒有這種差距。即使測驗不具診斷性，凸顯刻板印象也可能損害表現。
+limits: 差距的比較控制了先前的測驗分數，不代表消除威脅後，群體的實際平均分數就會相同。實驗室情境也不同於真正影響升學的考試。
+evidence:
+  status: 有爭議
+  reason: 早期統合分析（Nguyen 與 Ryan，2008）得到平均約 0.26 的效果；Shewach 等人（2019）檢視較接近真實測驗的條件，估計效果介於可忽略到小，並發現不可忽視的發表偏誤。
+  sources:
+    - { label: "Nguyen（2008）刻板印象威脅統合分析", url: "https://doi.org/10.1037/a0012702" }
+    - { label: "Shewach（2019）接近真實測驗情境的統合分析", url: "https://doi.org/10.1037/apl0000420" }
+exam: 常考自變項（測驗是否說成診斷能力）與實驗解讀，並要求評論後續重現的狀況。
+terms: [刻板印象威脅, 測驗表現, 統計控制]
+difficulty: 核心
+readScope: 摘要

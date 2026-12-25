@@ -1,0 +1,22 @@
+subject: educational
+chapter: 10
+authors: Slavin, R. E.
+year: 1987
+title: "Ability Grouping and Student Achievement in Elementary Schools: A Best-Evidence Synthesis"
+venue: "Review of Educational Research, 57(3), 293"
+doi: 10.2307/1170460
+url: https://doi.org/10.2307/1170460
+oneLine: 小學整班依能力編班沒有好處，彈性的單科分組較有效。
+question: 小學的班際與班內能力分組，會不會提高學生成就？
+method: 最佳證據綜合法，結合統合分析與敘述性回顧，比較不同分組方式對小學生成就的影響。
+result: 把學生依能力編入固定班級，效果量中位數為 0。跨年級的閱讀分組（Joplin 計畫）為 +0.45，數學科的班內分組為 +0.34。分組只用於一兩科、經常重新評估，且老師依需要調整教學時，較可能有效。
+limits: 結論針對小學的學業成就，不能直接推到中學或自尊、同儕關係等結果。研究年代較早，當時課程與今日不同。
+evidence:
+  status: 獲支持
+  reason: Steenbergen-Hu 等人（2016）綜合 13 個能力分組的統合分析，同樣發現班內分組與跨年級單科分組有益，班際能力編班則幾乎沒有幫助。
+  sources:
+    - { label: "Steenbergen-Hu（2016）能力分組二階統合分析", url: "https://doi.org/10.3102/0034654316675417" }
+exam: 常考不同分組方式的結論差異。申論先界定是哪一種分組，再說明有效條件與標籤等風險。
+terms: [能力分組, 班際編班, 班內分組, 最佳證據綜合法]
+difficulty: 核心
+readScope: 摘要

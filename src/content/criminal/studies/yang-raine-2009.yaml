@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 2
+authors: Yang, Y., & Raine, A.
+year: 2009
+title: "Prefrontal structural and functional brain imaging findings in antisocial, violent, and psychopathic individuals: A meta-analysis"
+venue: "Psychiatry Research: Neuroimaging, 174(2), 81–88"
+doi: 10.1016/j.pscychresns.2009.03.012
+url: https://doi.org/10.1016/j.pscychresns.2009.03.012
+oneLine: 合併 43 項造影研究，反社會群體的前額葉結構與功能平均較低。
+question: 各項腦造影研究的結果並不一致，合起來看，前額葉差異站得住腳嗎？
+method: 統合分析，合併 43 項結構與功能腦造影研究，並檢驗樣本特性與研究方法是否影響結果。
+result: 反社會群體的前額葉結構與功能都顯著較低，集中在右側眼眶額葉皮質、右側前扣帶迴與左側背外側前額葉。多數樣本或方法特性沒有造成顯著差別。
+limits: 統合分析無法補救原研究的缺點，例如小樣本、物質使用或腦傷等混淆變項。納入的多是相關性資料，不能證明腦部差異造成犯罪。
+evidence:
+  status: 獲支持
+  reason: Ogilvie 等人（2011）合併 126 項研究，發現反社會群體在執行功能測驗上平均較差，屬中等程度的差異，與前額葉的發現方向一致。兩者都是群體層次的關聯。
+  sources:
+    - { label: "Ogilvie 等人（2011）執行功能與反社會行為統合分析", url: "https://doi.org/10.1111/j.1745-9125.2011.00252.x" }
+exam: 常考前額葉與衝動控制、決策的關係，以及統合分析的優點與限制。
+terms: [前額葉皮質, 統合分析, 執行功能]
+difficulty: 核心
+readScope: 摘要

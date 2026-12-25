@@ -1,0 +1,24 @@
+subject: educational
+chapter: 4
+authors: Kirschner, P. A., Sweller, J., & Clark, R. E.
+year: 2006
+title: "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching"
+venue: "Educational Psychologist, 41(2), 75–86"
+doi: 10.1207/s15326985ep4102_1
+url: https://doi.org/10.1207/s15326985ep4102_1
+oneLine: "對新手來說，放手讓他自己摸索，通常不如清楚的引導。"
+question: "為什麼引導很少的教學，學習效果往往不如引導充分的教學？"
+method: "理論與文獻回顧。作者以人類認知架構、專家與新手的差異和認知負荷，解釋過去的實證研究。"
+result: "作者主張，低度引導忽略了工作記憶的限制，因此效果與效率都較差。只有學習者的先備知識夠多、能自己提供「內在引導」時，外在引導的優勢才會減弱。"
+limits: "文章把發現式、問題導向與探究式教學歸在同一類，但這些教法的引導程度差別很大。它是立場鮮明的回顧，不是統合分析。"
+evidence:
+  status: 有爭議
+  reason: "「新手需要引導」廣受接受，爭論在於探究式教學算不算低度引導。Hmelo-Silver 等人（2007）指出這些教法其實有大量鷹架；de Jong 等人（2023）主張兩者結合，Sweller 等人（2024）則再度反駁。"
+  sources:
+    - { label: "Hmelo-Silver（2007）對 Kirschner 等人的回應", url: "https://doi.org/10.1080/00461520701263368" }
+    - { label: "de Jong（2023）主張結合探究與直接教學", url: "https://doi.org/10.1016/j.edurev.2023.100536" }
+    - { label: "Sweller（2024）對 de Jong 等人的再回應", url: "https://doi.org/10.1016/j.edurev.2023.100584" }
+exam: "申論常要求比較直接教學與探究式教學。把「引導程度」與「學習者先備知識」兩個條件寫清楚，比選邊站更完整。"
+terms: [直接教學, 低度引導, 先備知識]
+difficulty: 核心
+readScope: 摘要

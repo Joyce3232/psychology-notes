@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 9
+authors: Lovaas, O. I.
+year: 1987
+title: Behavioral treatment and normal educational and intellectual functioning in young autistic children
+venue: "Journal of Consulting and Clinical Psychology, 55(1), 3–9"
+doi: 10.1037/0022-006x.55.1.3
+url: https://doi.org/10.1037/0022-006x.55.1.3
+oneLine: 早期密集行為治療的里程碑研究，成效數字與倫理都引起長期爭論。
+question: 長期而密集的行為治療，能否改善自閉症幼兒的智力與學校適應？
+method: 比較密集行為治療組（19 名）與對照組（40 名）的幼兒，追蹤智商分數與小學一年級的就學安置。
+result: 論文報告，密集治療組有 47% 達到一般範圍的智商並順利完成一般班級的一年級課程，對照組為 2%。這些是原作者的指標，不代表自閉特質消失，也不等於生活品質。
+limits: 沒有採用完全隨機分派，樣本很小，結果難以一般化。當時的治療還包含大聲喝斥、拍打大腿等嫌惡手段，今日已不被專業倫理接受。以「看起來正常」為目標，也受到自閉社群批評。
+evidence:
+  status: 有爭議
+  reason: Reichow 等人（2018）的考科藍回顧認為，早期密集行為介入可能提升適應行為與智商，但證據品質低。Sandbank 等人（2020）的統合分析顯示，只看隨機試驗時，行為介入的正向效果未獲證實。
+  sources:
+    - { label: "Reichow（2018）考科藍系統性回顧", url: "https://doi.org/10.1002/14651858.cd009260.pub3" }
+    - { label: "Sandbank（2020）自閉症早期介入統合分析", url: "https://doi.org/10.1037/bul0000215" }
+exam: 可從方法（分派、樣本、結果指標）與倫理（嫌惡刺激、治療目標由誰決定）兩方面評析。
+terms: [早期密集行為介入, 應用行為分析, 研究倫理]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: educational
+chapter: 10
+authors: Sala, G., & Gobet, F.
+year: 2017
+title: "Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training"
+venue: "Current Directions in Psychological Science, 26(6), 515–520"
+doi: 10.1177/0963721417712760
+url: https://doi.org/10.1177/0963721417712760
+oneLine: 學下棋、音樂或練工作記憶，很難讓一般學業能力跟著提升。
+question: 棋藝、音樂和工作記憶訓練，能不能提高兒童的認知能力與學業表現？
+method: 三項統合分析，分別檢驗棋藝教學、音樂教學與工作記憶訓練對兒童認知與學業技能的效果，並比較研究設計品質的影響。
+result: 整體出現小到中等的效果，但設計品質越高，效果越小，例如設有活動對照組的研究。作者因此認為遠遷移很少發生。
+limits: 結論針對遷移到其他能力，不代表這些活動本身沒有價值，也不代表受訓者沒有學會該項技能。
+evidence:
+  status: 獲支持
+  reason: Sala 等人（2019）的二階統合分析發現，控制安慰劑效應與發表偏誤後，遠遷移效果為零。Melby-Lervåg 等人（2016）也發現，與活動對照組相比，工作記憶訓練沒有可信的遠遷移證據。
+  sources:
+    - { label: "Sala（2019）認知訓練遷移二階統合分析", url: "https://doi.org/10.1525/collabra.203" }
+    - { label: "Melby-Lervåg（2016）工作記憶訓練統合分析", url: "https://doi.org/10.1177/1745691616635612" }
+exam: 常考近遷移與遠遷移的判斷，以及活動對照組為什麼重要。也要會說明相關不等於因果，例如棋手較聰明不代表下棋使人變聰明。
+terms: [遠遷移, 近遷移, 工作記憶訓練, 活動對照組]
+difficulty: 核心
+readScope: 摘要

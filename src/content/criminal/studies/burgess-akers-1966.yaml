@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 3
+authors: Burgess, R. L., & Akers, R. L.
+year: 1966
+title: "A Differential Association-Reinforcement Theory of Criminal Behavior"
+venue: "Social Problems, 14(2), 128–147"
+doi: 10.1525/sp.1966.14.2.03a00020
+url: https://doi.org/10.1525/sp.1966.14.2.03a00020
+oneLine: 用增強原理說明「犯罪是學來的」究竟怎麼學。
+question: Sutherland 說犯罪是在與人互動中學會的，但學習的機制是什麼？
+method: 理論性文章。作者用操作制約的概念，重新改寫 Sutherland 的差別接觸理論。沒有蒐集新的受試者資料。
+result: 他們主張犯罪行為依操作制約的原理習得：在社會互動中，行為得到增強就會增加。這個版本後來由 Akers 發展成犯罪學的社會學習理論。
+limits: 理論本身不是檢驗。人在事前如何衡量獎懲、同儕是影響者還是被挑選的朋友，都要靠後續的實證研究回答。
+evidence:
+  status: 有爭議
+  reason: Pratt 等人（2010）的統合分析顯示，差別接觸與態度和犯罪的關聯相當強，但這篇論文最看重的差別增強，關聯頂多是中等。
+  sources:
+    - { label: "Pratt 等人（2010）社會學習理論統合分析", url: "https://doi.org/10.1080/07418820903379610" }
+exam: 常考它與 Sutherland 差別接觸理論的關係，以及如何用增強、懲罰分析一個偏差行為的例子。
+terms: [差別接觸, 差別增強, 操作制約]
+difficulty: 核心
+readScope: 書目

@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 7
+authors: Zanarini, M. C., Frankenburg, F. R., Reich, D. B., & Fitzmaurice, G.
+year: 2012
+title: "Attainment and Stability of Sustained Symptomatic Remission and Recovery Among Patients With Borderline Personality Disorder and Axis II Comparison Subjects: A 16-Year Prospective Follow-Up Study"
+venue: "American Journal of Psychiatry, 169(5), 476–483"
+doi: 10.1176/appi.ajp.2011.11101550
+url: https://doi.org/10.1176/appi.ajp.2011.11101550
+oneLine: 追蹤 16 年，多數邊緣型人格疾患患者症狀緩解，但生活功能較難完全恢復。
+question: 邊緣型人格疾患能不能好轉？好轉之後又能不能維持？
+method: 前瞻性縱貫研究。290 名邊緣型人格疾患住院病人與 72 名其他人格疾患病人，在首次評估後每兩年追蹤一次，共 8 次。
+result: 到第 16 年，邊緣型患者的緩解率依「需維持多久」的標準為 78–99%；兼顧社會與職業功能的復原率為 40–60%，低於對照組的 75–85%。邊緣型患者也較常復發或失去復原狀態。
+limits: 起點都是住院病人，症狀可能比社區中的患者嚴重。追蹤研究沒有操弄治療，不能說明好轉是由哪種治療造成。
+evidence:
+  status: 獲支持
+  reason: Gunderson 等人（2011）的 10 年追蹤同樣發現，85% 的邊緣型患者症狀緩解，但社會功能改善有限。兩個獨立樣本的結論一致。
+  sources:
+    - { label: "Gunderson（2011）邊緣型人格疾患 10 年追蹤", url: "https://doi.org/10.1001/archgenpsychiatry.2011.37" }
+exam: 常考緩解與復原的區別，以及這項研究如何挑戰「人格疾患不會改變」的看法。
+terms: [緩解, 復原, 縱貫研究]
+difficulty: 核心
+readScope: 摘要

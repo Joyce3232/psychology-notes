@@ -1,0 +1,22 @@
+subject: general
+chapter: 1
+authors: "Watson, J. B."
+year: 1913
+title: "Psychology as the behaviorist views it"
+venue: "Psychological Review, 20(2), 158–177"
+doi: "10.1037/h0074428"
+url: "https://doi.org/10.1037/h0074428"
+oneLine: "Watson 主張心理學應該研究行為，而且要用客觀方法。"
+question: "心理學要成為自然科學，該研究什麼、用什麼方法？"
+method: "理論主張文章，沒有收集新資料。Watson 批評當時以意識為對象、以內省為主要方法的心理學，並提出替代方案。"
+result: "他把心理學定位為客觀的實驗科學，目標是預測與控制行為。內省不再是必要方法，人與動物之間也不設明確的分界。"
+limits: "這是立場宣言，不能當成「行為主義已被證明正確」的證據。文中對意識的排除，也使思考與記憶等歷程難以納入研究。"
+evidence:
+  status: 有爭議
+  reason: "客觀測量行為的要求影響深遠；「不需要討論心智歷程」的主張則沒有成為定論。Robins 等人（1999）的分析顯示，行為取向的顯著程度下降，認知心理學在 1970 年代取而代之。"
+  sources:
+    - { label: "Robins（1999）心理學各學派消長的量化分析", url: "https://doi.org/10.1037/0003-066x.54.2.117" }
+exam: "常考行為主義的研究對象、目標（預測與控制行為），以及它反對內省法的理由。申論常要求與結構主義或認知取向比較。"
+terms: [行為主義, 內省法, 客觀觀察]
+difficulty: 入門
+readScope: 摘要

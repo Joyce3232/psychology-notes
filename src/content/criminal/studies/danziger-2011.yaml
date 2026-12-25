@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 9
+authors: Danziger, S., Levav, J., & Avnaim-Pesso, L.
+year: 2011
+title: "Extraneous factors in judicial decisions"
+venue: "Proceedings of the National Academy of Sciences, 108(17), 6889–6892"
+doi: 10.1073/pnas.1018033108
+url: https://doi.org/10.1073/pnas.1018033108
+oneLine: 假釋准許率在休息後回升，但「法官餓了」不是唯一的解釋。
+question: 與法律無關的因素，例如用餐休息，會不會影響司法決定？
+method: 觀察研究。研究者記錄有經驗的法官連續審理假釋案件的結果，以每天兩次用餐休息把一天分成三段，比較案件順序與准許率。
+result: 每一段開始時，有利決定約占 65%，隨後逐漸降到接近零，休息後又突然回到約 65%。
+limits: 這是觀察資料，不是隨機安排案件順序，不能確定原因是飢餓或疲勞。案件類型、審理時間與休息時機都可能造成同樣的圖形。
+evidence:
+  status: 有爭議
+  reason: Glöckner（2016）的模擬顯示，如果有利決定需要較長時間，而法官避免在休息前開始較長的案件，即使完全理性，也會產生大小相近的下降曲線，因此原效果可能被高估。
+  sources:
+    - { label: "Glöckner（2016）飢餓法官效應的模擬檢驗", url: "https://doi.org/10.1017/s1930297500004812" }
+exam: 常考相關與因果：准許率曲線是事實，飢餓是推論。能提出至少一個替代解釋，答案才完整。
+terms: [觀察研究, 替代解釋, 司法決策]
+difficulty: 進階
+readScope: 摘要

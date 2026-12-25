@@ -1,0 +1,22 @@
+subject: educational
+chapter: 5
+authors: Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J.
+year: 2003
+title: "The Expertise Reversal Effect"
+venue: "Educational Psychologist, 38(1), 23–31"
+doi: 10.1207/s15326985ep3801_4
+url: https://doi.org/10.1207/s15326985ep3801_4
+oneLine: "對新手有用的詳細說明，可能反而妨礙熟手。"
+question: "降低認知負荷的教學技巧，對不同程度的學習者都有效嗎？"
+method: "文獻回顧，整理教學技巧與學習者經驗程度產生交互作用的實證研究。"
+result: "對新手很有效的技巧，用在較有經驗的學習者身上可能失效，甚至有負面影響。作者把這種現象稱為專家反轉效應。"
+limits: "這裡的「專家」多半是指在該單元先備知識較多的學習者，不一定是真正的領域專家。實務上如何快速判斷何時該減少協助，仍是難題。"
+evidence:
+  status: 獲支持
+  reason: "Tetzlaff 等人（2025）統合 60 項實驗：低先備知識者適合高協助（d = 0.505），高先備知識者適合低協助（d = −0.428）。不過在較年幼的學生、人文與語言學習中，證據較不清楚。"
+  sources:
+    - { label: "Tetzlaff（2025）專家反轉效應統合分析", url: "https://doi.org/10.1016/j.learninstruc.2025.102142" }
+exam: "常以「程度」和「教學協助」的交互作用圖出題。正確應用是隨程度逐步減少示範，而不是一開始就不給協助。"
+terms: [專家反轉效應, 認知負荷, 逐步撤除]
+difficulty: 進階
+readScope: 摘要

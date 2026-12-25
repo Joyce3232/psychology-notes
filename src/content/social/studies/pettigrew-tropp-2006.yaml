@@ -1,0 +1,22 @@
+subject: social
+chapter: 8
+authors: Pettigrew, T. F., & Tropp, L. R.
+year: 2006
+title: "A meta-analytic test of intergroup contact theory"
+venue: "Journal of Personality and Social Psychology, 90(5), 751–783"
+doi: 10.1037/0022-3514.90.5.751
+url: https://doi.org/10.1037/0022-3514.90.5.751
+oneLine: 整合 515 項研究，群際接觸通常能降低偏見。
+question: 不同群體的人互相接觸，能不能降低偏見？Allport 的理想條件是不是缺一不可？
+method: 統合分析。納入 515 項研究、713 個獨立樣本，並檢驗參與者自我選擇、發表偏誤、研究嚴謹度與接觸條件的影響。
+result: 接觸通常會降低偏見，嚴謹的研究平均效果較大，且效果常能推廣到整個外團體。符合 Allport 的條件時效果更好，但這些條件較像一組互相配合的促進因素，並非必要條件。
+limits: 許多納入的研究是相關設計，沒有偏見的人本來就可能較願意接觸。作者也指出，需要更了解哪些負面因素會使接觸失效。
+evidence:
+  status: 獲支持
+  reason: Paluck 等人（2019）只看隨機分派且有延宕測量的 27 項研究，結論仍與「接觸通常降低偏見」一致。但針對種族或族群偏見的效果明顯較弱，也缺少針對成人的這類研究，政策推論需要保留。
+  sources:
+    - { label: "Paluck（2019）隨機分派研究的重新評估", url: "https://doi.org/10.1017/bpp.2018.25" }
+exam: 必考 Allport 的四個理想條件，並注意本研究的修正：條件是「促進」而非「必要」。
+terms: [接觸假說, 偏見, 統合分析]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: general
+chapter: 12
+authors: Bouchard, T. J., Lykken, D. T., McGue, M., Segal, N. L., & Tellegen, A.
+year: 1990
+title: "Sources of Human Psychological Differences: The Minnesota Study of Twins Reared Apart"
+venue: "Science, 250(4978), 223–228"
+doi: 10.1126/science.2218526
+url: https://doi.org/10.1126/science.2218526
+oneLine: 分開長大的同卵雙胞胎，在許多人格測量上仍然相當相像。
+question: 人與人之間的心理差異，有多少和遺傳差異有關？
+method: 雙生子研究。自 1979 年起，邀請一百多組嬰兒期就分開、在不同家庭長大的雙胞胎或三胞胎，接受為期一週的心理與生理評估，並和一起長大的同卵雙胞胎比較。
+result: 智商的變異約有 70% 與遺傳變異有關。在多項人格、氣質、興趣與社會態度測量上，分開長大的同卵雙胞胎，彼此相似的程度和一起長大的差不多。
+limits: 分開長大的雙胞胎很少見，也未必被隨機安排到差異很大的家庭。遺傳率描述的是特定群體的差異來源，不能說某個人的智商有 70% 來自基因。作者也強調，結果不減損教養與教育的價值。
+evidence:
+  status: 獲支持
+  reason: Vukasović 與 Bratko（2015）的統合分析估計，人格差異平均約 40% 與遺傳有關，支持遺傳影響存在。估計值隨方法而異：雙生子研究為 .47，家庭與收養研究為 .22，因此確切數字不宜看成固定常數。
+  sources:
+    - { label: "Vukasović（2015）人格遺傳率統合分析", url: "https://doi.org/10.1037/bul0000017" }
+exam: 常考遺傳率的正確解釋，以及比較「分開長大」與「一起長大」的同卵雙胞胎能推論什麼。
+terms: [遺傳率, 雙生子研究, 共享環境]
+difficulty: 核心
+readScope: 摘要

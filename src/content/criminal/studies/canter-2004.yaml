@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 8
+authors: Canter, D. V., Alison, L. J., Alison, E., & Wentink, N.
+year: 2004
+title: "The Organized/Disorganized Typology of Serial Murder: Myth or Model?"
+venue: "Psychology, Public Policy, and Law, 10(3), 293–320"
+doi: 10.1037/1076-8971.10.3.293
+url: https://doi.org/10.1037/1076-8971.10.3.293
+oneLine: 用 100 件案件檢驗「有組織／無組織」二分法，找不到兩個清楚的類型。
+question: 連續殺人的犯罪特徵，真的會分成有組織與無組織兩群嗎？
+method: 檔案研究。取 100 名美國連續殺人犯所犯的 100 件案件，記錄 39 項案件特徵是否同時出現，再用多向度量尺法檢查它們會不會聚成兩群。
+result: 沒有出現符合二分法的兩群特徵。多數案件都具有一組「有組織」特徵；「無組織」特徵少見得多，也沒有形成獨立的類型。
+limits: 資料取自既有案件紀錄，可能有遺漏或記錄偏差。樣本只有美國案件，每名行為人也只取一件，不能說明同一人跨案件是否一致。
+evidence:
+  status: 尚未確認
+  reason: 尚未找到其他團隊對同一個二分法的直接重現。相關證據是 Canter 與 Wentink（2004）檢驗另一套連續殺人分類，也只得到有限支持，但作者與本研究重疊。
+  sources:
+    - { label: "Canter（2004）檢驗 Holmes 分類法", url: "https://doi.org/10.1177/0093854804265179" }
+exam: 常考有組織／無組織分類的內容，以及它缺乏實證支持的理由：特徵沒有分成兩群，且有組織特徵普遍存在。
+terms: [有組織／無組織分類, 類型學, 多向度量尺法]
+difficulty: 進階
+readScope: 摘要

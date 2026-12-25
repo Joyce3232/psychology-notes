@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 4
+authors: Wynn, K.
+year: 1992
+title: "Addition and subtraction by human infants"
+venue: "Nature, 358(6389), 749–750"
+doi: 10.1038/358749a0
+url: https://doi.org/10.1038/358749a0
+oneLine: 五個月大的嬰兒，看到「1＋1＝1」似乎會覺得奇怪。
+question: 嬰兒對少量物品，是否已有加減的概念？
+method: 違反預期法。讓 5 個月大的嬰兒看到物品被加入或拿走，過程有一部分被遮住，再比較他們注視正確結果與錯誤結果的時間。
+result: 作者報告 5 個月大的嬰兒能算出少量物品簡單加減的結果，並主張人類具有真正的數量概念與先天的算術能力。
+limits: 注視較久可能表示預期被違反，也可能只是對物品數量變化或熟悉程度的反應，不能直接等於「會算數」。期刊另外刊出兩則更正（1992、1993 年），本站未能取得更正內容，引用細節時應查閱。
+evidence:
+  status: 有爭議
+  reason: Christodoulou 等人（2017）整合 12 項研究、550 名嬰兒，得到顯著的效果（d = 0.34），顯示現象大致可靠；但可能有中等程度的發表偏誤，而且嬰兒為何看得較久，機制仍不清楚。
+  sources:
+    - { label: "Christodoulou（2017）嬰兒算術統合分析", url: "https://doi.org/10.1037/dev0000330" }
+exam: 常與 Piaget 比較，用來說明傳統作業可能低估嬰兒。高分關鍵是區分「注視時間差異」與「先天算術能力」這兩個層次。
+terms: [違反預期法, 數量概念, 核心知識]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: social
+chapter: 8
+authors: Oswald, F. L., Mitchell, G., Blanton, H., Jaccard, J., & Tetlock, P. E.
+year: 2013
+title: "Predicting ethnic and racial discrimination: A meta-analysis of IAT criterion studies"
+venue: "Journal of Personality and Social Psychology, 105(2), 171–192"
+doi: 10.1037/a0032734
+url: https://doi.org/10.1037/a0032734
+oneLine: 內隱連結測驗預測歧視行為的能力，可能比早期估計弱得多。
+question: 內隱連結測驗的分數，能不能預測對種族或族群的歧視？它是否比直接詢問更有效？
+method: 統合分析。整理以內隱連結測驗和外顯偏見量表預測歧視指標的研究，涵蓋人際行為、對人的知覺、政策偏好、細微行為、反應時間與腦部活動六類效標。
+result: 除了腦部活動，內隱連結測驗對各類效標的預測都不佳，表現也沒有比簡單的外顯測量更好。
+limits: 各研究的歧視指標差異很大，許多是實驗室中的替代行為。預測個人行為的能力弱，也不等於社會中沒有歧視。
+evidence:
+  status: 有爭議
+  reason: Kurdi 等人（2019）納入 217 份研究報告，發現內隱與外顯測量各有小而獨特的預測力，且結果會隨研究方法大幅變動。兩方都看到關聯不大，但對它有沒有理論與實用價值的判斷不同。
+  sources:
+    - { label: "Kurdi（2019）內隱測驗與群際行為統合分析", url: "https://doi.org/10.1037/amp0000364" }
+    - { label: "Greenwald（2009）較早的預測效度統合分析", url: "https://doi.org/10.1037/a0015575" }
+exam: 適合用來考效標關聯效度，以及為何「分數有群體差異」不代表「能準確預測個人歧視」。
+terms: [內隱連結測驗, 預測效度, 歧視]
+difficulty: 進階
+readScope: 摘要

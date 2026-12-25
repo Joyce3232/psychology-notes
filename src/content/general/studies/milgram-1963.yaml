@@ -1,0 +1,24 @@
+subject: general
+chapter: 13
+authors: Milgram, S.
+year: 1963
+title: "Behavioral Study of obedience"
+venue: "The Journal of Abnormal and Social Psychology, 67(4), 371–378"
+doi: 10.1037/h0040525
+url: https://doi.org/10.1037/h0040525
+oneLine: 在實驗者要求下，多數受試者把（假的）電擊加到最高。
+question: 權威者要求傷害別人時，一般人會服從到什麼程度？
+method: 實驗室研究。受試者以為自己參加學習實驗，被要求在「學習者」答錯時，用 30 個開關的機器施加越來越強的電擊。學習者是同謀者，依變項是受試者拒絕繼續以前所用的最高電擊。
+result: 26 人完全服從，用到最高電擊；14 人在學習者抗議後的某個時點停止。許多人出現冒汗、顫抖、口吃等強烈緊張反應。
+limits: 這篇只有一種情境，沒有對照不同條件，無法單獨指出服從的原因。受試者受到欺騙並承受很大的壓力，倫理爭議至今仍是討論重點。
+evidence:
+  status: 獲支持
+  reason: Burger（2009）與 Doliński 等人（2017）採用較安全的部分重現，只做到關鍵的早期階段，服從程度與 Milgram 的結果相近。Haslam 等人（2014）整合 21 種情境，整體服從率為 43.6%，且隨距離、權威與同儕壓力大幅改變。因此高度服從的現象獲支持，「為何服從」仍有爭論。
+  sources:
+    - { label: "Burger（2009）部分重現", url: "https://doi.org/10.1037/a0010932" }
+    - { label: "Doliński（2017）波蘭的部分重現", url: "https://doi.org/10.1177/1948550617693060" }
+    - { label: "Haslam（2014）Milgram 各情境的整合分析", url: "https://doi.org/10.1371/journal.pone.0093927" }
+exam: 常考影響服從的情境因素與研究倫理（欺騙、退出權、事後說明）。40 人中 26 人完全服從，即 65%，只適用於這個情境。
+terms: [服從, 權威, 研究倫理]
+difficulty: 入門
+readScope: 摘要

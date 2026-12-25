@@ -1,0 +1,22 @@
+subject: general
+chapter: 6
+authors: Bandura, A., Ross, D., & Ross, S. A.
+year: 1961
+title: "Transmission of aggression through imitation of aggressive models"
+venue: "The Journal of Abnormal and Social Psychology, 63(3), 575–582"
+doi: 10.1037/h0045925
+url: https://doi.org/10.1037/h0045925
+oneLine: 看過大人攻擊充氣娃娃的孩子，換到新情境也會模仿。
+question: 兒童觀看成人的攻擊行為後，在示範者不在場的新情境中會不會模仿？
+method: 實驗法。兒童分別觀看攻擊性示範者、非攻擊性示範者，或沒有觀看示範者；之後在示範者不在場的房間裡，由觀察者記錄他們對玩具的行為。
+result: 觀看攻擊性示範的兒童，做出較多與示範者相似的肢體與語言攻擊。這顯示不需要直接給兒童增強，也能學到新的行為。
+limits: 對象是玩具，測量時間緊接在觀看之後，不能直接推論到對真人的暴力或長期影響。充氣娃娃本來就是用來打的，兒童也可能在猜測大人的期待。
+evidence:
+  status: 獲支持
+  reason: Bandura（1965）以影片示範再次看到模仿，並發現示範者受罰只減少表現，不減少學習。把結論推到媒體暴力與真實攻擊時，效果的大小與意義仍有學術爭論。
+  sources:
+    - { label: "Bandura（1965）示範者後果與模仿的實驗", url: "https://doi.org/10.1037/h0022070" }
+exam: 常考觀察學習與直接增強的區別、各組設計與自變項，以及為何不能直接推論「看暴力影片就會犯罪」。
+terms: [觀察學習, 示範, 攻擊行為]
+difficulty: 入門
+readScope: 書目

@@ -1,0 +1,23 @@
+subject: social
+chapter: 10
+authors: Dutton, D. G., & Aron, A. P.
+year: 1974
+title: "Some evidence for heightened sexual attraction under conditions of high anxiety"
+venue: "Journal of Personality and Social Psychology, 30(4), 510–517"
+doi: 10.1037/h0037031
+url: https://doi.org/10.1037/h0037031
+oneLine: 走過可怕吊橋的男性，較可能受女性訪員吸引。
+question: 恐懼或焦慮引起的生理喚起，會不會增加對他人的吸引力？
+method: 三個研究。先比較走過令人害怕的吊橋與較安穩橋梁的男性路人，由女性或男性訪員請他們填問卷、看圖說故事。第三個研究在實驗室操弄對電擊的預期。
+result: 遇見女性訪員時，吊橋組的故事含有較多性意象，也較常在事後嘗試聯絡她；遇見男性訪員時則沒有顯著差異。第三個研究中，預期自己將受電擊，會提高對女性同謀者的吸引力。
+limits: 走上不同橋梁的人沒有隨機分派，可能原本就有差異。受試者只有男性，並以異性吸引為前提，不能直接推論到所有人。
+evidence:
+  status: 有爭議
+  reason: Foster 等人（1998）的統合分析支持喚起會影響吸引力，但即使喚起來源很清楚也會發生，因此不能完全用錯誤歸因解釋。Kenrick 等人（1979）的四個實驗則沒有重現恐懼提高吸引力的結果。
+  sources:
+    - { label: "Foster（1998）喚起與吸引力統合分析", url: "https://doi.org/10.1037/0022-3514.74.1.86" }
+    - { label: "Kenrick（1979）四次重現失敗", url: "https://doi.org/10.1177/014616727900500312" }
+exam: 常和 Schachter 與 Singer 的情緒理論一起考。必須指出吊橋研究的自我選擇問題，以及為何加入第三個研究。
+terms: [喚起的錯誤歸因, 人際吸引, 自我選擇]
+difficulty: 核心
+readScope: 摘要

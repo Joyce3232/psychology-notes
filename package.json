@@ -9,6 +9,7 @@
     "preview": "astro preview",
     "check": "node scripts/check-content.mjs",
     "check:links": "node scripts/check-links.mjs",
+    "check:sources": "NODE_USE_ENV_PROXY=1 node scripts/check-sources.mjs",
     "verify": "node scripts/verify-studies.mjs"
   },
   "dependencies": {

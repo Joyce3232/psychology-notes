@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 4
+authors: Foa, E. B., Liebowitz, M. R., Kozak, M. J., Davies, S., Campeas, R., Franklin, M. E., Huppert, J. D., Kjernisted, K., Rowan, V., Schmidt, A. B., Simpson, H. B., & Tu, X.
+year: 2005
+title: "Randomized, Placebo-Controlled Trial of Exposure and Ritual Prevention, Clomipramine, and Their Combination in the Treatment of Obsessive-Compulsive Disorder"
+venue: "American Journal of Psychiatry, 162(1), 151–161"
+doi: 10.1176/appi.ajp.162.1.151
+url: https://doi.org/10.1176/appi.ajp.162.1.151
+oneLine: 心理治療、藥物與合併治療都勝過安慰劑。
+question: 暴露與不反應法、clomipramine 和兩者合併，對成人強迫症的效果如何？
+method: 三個中心的隨機安慰劑對照試驗，122 位成人門診患者分到四組。心理治療先密集進行 4 週，再加 8 次每週一次的維持療程；藥物治療為 12 週。
+result: 第 12 週時，三種治療都優於安慰劑。暴露與不反應法和合併治療沒有差異，兩者都優於單用藥物。開始治療者的反應率依序為 62%、70%、單用藥物 42%、安慰劑 8%。
+limits: 使用密集且由專家提供的療程，不一定等於一般門診。心理治療無法像藥丸一樣隱藏組別，樣本也不足以決定哪種治療適合哪個人。
+evidence:
+  status: 獲支持
+  reason: Reid 等人（2021）統合 36 個試驗，支持暴露治療優於心理安慰劑。不過與足量藥物相比時差異不明確，且正向結果多來自疑有研究者偏好的試驗，因此「優於藥物」這點較不確定。
+  sources:
+    - { label: "Reid（2021）暴露與不反應法統合分析", url: "https://doi.org/10.1016/j.comppsych.2021.152223" }
+exam: 常考四組設計與安慰劑組的作用。結論要寫清楚：合併治療在此研究沒有顯著優於單用暴露與不反應法。
+terms: [暴露與不反應法, 隨機分派, 安慰劑]
+difficulty: 核心
+readScope: 摘要

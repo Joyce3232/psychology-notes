@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 1
+authors: Bronfenbrenner, U.
+year: 1977
+title: "Toward an experimental ecology of human development"
+venue: "American Psychologist, 32(7), 513–531"
+doi: 10.1037/0003-066x.32.7.513
+url: https://doi.org/10.1037/0003-066x.32.7.513
+oneLine: 要了解一個人的發展，得把他生活的層層環境一起看進來。
+question: 發展研究應該如何納入人真正生活的環境，而不是只看實驗室裡的反應？
+method: 理論與方法論文章，不是單一實驗。作者用系統的觀點提出一系列命題，並主張在研究早期就使用設計嚴謹的實驗，包括自然發生的與人為安排的實驗。
+result: 發展是人與環境在一生中逐步互相調適的過程。環境除了當事人身處的場所，還包括包圍這些場所的正式與非正式社會脈絡。
+limits: 這是研究架構，本身沒有提供效果大小。各層環境的界線不易劃清，要在同一個研究裡完整檢驗也很困難；作者後來又修改了理論，不能把 1977 年的版本當成最終版。
+evidence:
+  status: 尚未確認
+  reason: 重視環境脈絡的觀點影響很大，但整套理論少有完整檢驗。Tudge 等人（2009）檢視 25 篇自稱以此理論為基礎的論文，除了 4 篇之外都使用過時的版本，造成概念混淆與檢驗不足。
+  sources:
+    - { label: "Tudge（2009）生態理論使用情形的檢視", url: "https://doi.org/10.1111/j.1756-2589.2009.00026.x" }
+exam: 常考各層系統的辨認，尤其是中系統與外系統。申論時可說明理論後期加入的歷程、個人、脈絡、時間四個要素。
+terms: [生態系統理論, 微系統, 鉅系統]
+difficulty: 入門
+readScope: 摘要

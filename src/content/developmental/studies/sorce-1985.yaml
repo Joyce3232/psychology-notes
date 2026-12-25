@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 3
+authors: Sorce, J. F., Emde, R. N., Campos, J. J., & Klinnert, M. D.
+year: 1985
+title: "Maternal emotional signaling: Its effect on the visual cliff behavior of 1-year-olds"
+venue: "Developmental Psychology, 21(1), 195–200"
+doi: 10.1037/0012-1649.21.1.195
+url: https://doi.org/10.1037/0012-1649.21.1.195
+oneLine: 不確定能不能過去時，一歲嬰兒會先看媽媽的表情。
+question: 嬰兒會不會主動尋找他人的表情，並用它決定自己的行動？
+method: 四個相關研究。把視覺懸崖的深側調到嬰兒猶豫、但不會明顯逃避的高度。當 12 個月大的嬰兒看向母親時，母親擺出指定的表情，再觀察嬰兒是否通過。
+result: 母親表現喜悅或感興趣時，多數嬰兒會通過；表現恐懼或生氣時，很少嬰兒通過；表現悲傷則介於中間。完全沒有深度時，很少嬰兒查看母親，看到恐懼表情的也只是遲疑，仍會通過。
+limits: 表情由母親刻意維持，與日常自然互動不同，而且只用在高度不明確的情境。通過與否也受動作經驗和氣質影響，不能只歸因於表情。
+evidence:
+  status: 獲支持
+  reason: Vaish 與 Striano（2004）同樣用視覺懸崖，發現母親的情緒線索會影響 12 個月大嬰兒的行動；不過聲音線索的作用比單獨的臉部表情更強。
+  sources:
+    - { label: "Vaish（2004）臉部與聲音線索比較", url: "https://doi.org/10.1111/j.1467-7687.2004.00344.x" }
+exam: 常考社會參照的定義與發生條件：情境要有不確定性。注意本研究的重點不是深度知覺，不要與 Gibson 和 Walk 混淆。
+terms: [社會參照, 視覺懸崖, 情緒溝通]
+difficulty: 核心
+readScope: 摘要

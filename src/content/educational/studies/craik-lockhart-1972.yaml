@@ -1,0 +1,23 @@
+subject: educational
+chapter: 3
+authors: Craik, F. I. M., & Lockhart, R. S.
+year: 1972
+title: "Levels of processing: A framework for memory research"
+venue: "Journal of Verbal Learning and Verbal Behavior, 11(6), 671–684"
+doi: 10.1016/s0022-5371(72)80001-x
+url: https://doi.org/10.1016/s0022-5371(72)80001-x
+oneLine: "記得多久，要看你怎麼處理訊息，不只看它存在哪裡。"
+question: "與其把記憶想成一個個儲存盒，能不能用處理訊息的深度來解釋記憶的好壞？"
+method: "理論性論文。作者檢討多重儲存模式的證據，提出「處理層次」作為研究記憶的另一種架構，並以既有研究說明。"
+result: "訊息可以從表面特徵（字形、聲音）處理到意義。處理得越深，留下的記憶痕跡越持久。單純維持性複誦只能把訊息留在意識中，不一定能增進長期保留。"
+limits: "論文沒有提供獨立測量「深度」的方法，容易變成循環論證：記得好就說處理得深。它也較少談提取情境的影響。"
+evidence:
+  status: 獲支持
+  reason: "Craik 與 Tulving（1975）以十個實驗顯示，判斷意義的作業通常比判斷字形留下更好的記憶，而且不只是因為花的時間較長。Craik（2002）回顧時承認，深度如何測量、編碼與提取如何配合，仍需要討論。"
+  sources:
+    - { label: "Craik（1975）處理深度的十個實驗", url: "https://doi.org/10.1037/0096-3445.104.3.268" }
+    - { label: "Craik（2002）處理層次觀點的回顧與檢討", url: "https://doi.org/10.1080/09658210244000135" }
+exam: "常考淺層與深層處理的例子，以及「循環論證」的批評。教學應用題要把活動設計成必須思考意義，例如解釋原因或舉出新例子。"
+terms: [處理層次, 深層處理, 維持性複誦]
+difficulty: 入門
+readScope: 書目

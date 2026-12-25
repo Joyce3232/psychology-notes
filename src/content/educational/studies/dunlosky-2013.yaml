@@ -1,0 +1,22 @@
+subject: educational
+chapter: 3
+authors: Dunlosky, J., Rawson, K. A., Marsh, E. J., Nathan, M. J., & Willingham, D. T.
+year: 2013
+title: "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology"
+venue: "Psychological Science in the Public Interest, 14(1), 4–58"
+doi: 10.1177/1529100612453266
+url: https://doi.org/10.1177/1529100612453266
+oneLine: "十種讀書方法評比：自我測驗與分散練習勝出，畫重點與重讀墊底。"
+question: "哪些容易上手的學習技巧，能在不同學生、教材與測驗上都有效？"
+method: "文獻回顧。作者逐一檢視 10 種學習技巧，從學習條件、學生特徵、教材與測驗作業四類變項，評估效果能推廣到多廣，再給予高、中、低的效用評等。"
+result: "練習測驗與分散練習獲得高效用評等。精緻化提問、自我解釋與交錯練習為中等。摘要、畫重點、關鍵字法、以心像讀課文與重讀則為低效用。"
+limits: "低效用不等於完全無效，有些只是適用條件較窄或證據不足。評等依據當時的文獻，新研究可能改變部分結論。"
+evidence:
+  status: 獲支持
+  reason: "Donoghue 與 Hattie（2021）用統合分析檢驗同樣十種技巧，仍以分散練習與練習測驗最有效，畫線與摘要最低。他們也提醒，多數研究測的是表層或事實性知識，推論到深層理解時要保守。"
+  sources:
+    - { label: "Donoghue（2021）十種學習技巧統合分析", url: "https://doi.org/10.3389/feduc.2021.581216" }
+exam: "常考哪兩種技巧屬於高效用，以及「重讀與畫重點」為何評價低。申論可把技巧改寫成具體的讀書計畫。"
+terms: [學習策略, 練習測驗, 交錯練習]
+difficulty: 入門
+readScope: 摘要

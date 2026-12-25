@@ -1,0 +1,24 @@
+subject: social
+chapter: 6
+authors: Freedman, J. L., & Fraser, S. C.
+year: 1966
+title: "Compliance without pressure: The foot-in-the-door technique"
+venue: "Journal of Personality and Social Psychology, 4(2), 195–202"
+doi: 10.1037/h0023552
+url: https://doi.org/10.1037/h0023552
+oneLine: 先答應一個小要求的人，之後比較可能答應大要求。
+question: 不增加壓力，只先取得一個小小的同意，能不能提高人們接受較大要求的機會？
+method: 兩個實驗。先向部分受試者提出小要求，之後再提出較大的要求，並與沒有先接觸小要求的情況比較。第一個實驗由同一人提出兩次要求，第二個實驗改由不同的人提出。
+result: 先答應小要求的人，之後較可能順從較大的要求。即使第二次要求由另一個人提出，效果仍然出現，因此不能只用「對同一個人不好意思」解釋。
+limits: 研究比較了幾組條件來找原因，但沒有直接測量自我知覺，心理機制仍是推論。後續研究的效果大小也很不一致。
+evidence:
+  status: 有爭議
+  reason: 效果可以重複得到，但不強。Beaman 等人（1983）的統合分析指出，近半數研究沒有效果或方向相反；Dillard 等人（1984）也得到小效果。Burger（1999）認為多種歷程同時作用，才會有時有效、有時無效。
+  sources:
+    - { label: "Beaman（1983）十五年研究的統合分析", url: "https://doi.org/10.1177/0146167283092002" }
+    - { label: "Dillard（1984）連續要求策略統合分析", url: "https://doi.org/10.1111/j.1468-2958.1984.tb00028.x" }
+    - { label: "Burger（1999）多重歷程回顧", url: "https://doi.org/10.1207/s15327957pspr0304_2" }
+exam: 常考要求的順序（先小後大）與自我知覺的解釋，並要求和以退為進法比較。第二個實驗換人提出要求的用意也值得注意。
+terms: [腳在門檻內, 順從, 自我知覺理論]
+difficulty: 入門
+readScope: 摘要

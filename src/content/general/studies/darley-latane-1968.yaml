@@ -1,0 +1,23 @@
+subject: general
+chapter: 13
+authors: Darley, J. M., & Latané, B.
+year: 1968
+title: "Bystander intervention in emergencies: Diffusion of responsibility"
+venue: "Journal of Personality and Social Psychology, 8(4, Pt. 1), 377–383"
+doi: 10.1037/h0025589
+url: https://doi.org/10.1037/h0025589
+oneLine: 以為還有別人在場時，個人會覺得責任較小，求援也較慢。
+question: 旁觀者沒有伸出援手，是因為冷漠，還是因為在場的其他人改變了他的反應？
+method: 實驗法。受試者透過聲音聽到有人癲癇發作（其實是安排好的），並相信只有自己聽到，或另有 1 個或 4 個看不見的人也聽到。測量他們多快通報。
+result: 以為有其他旁觀者時，受試者的個人責任感較低，通報也較慢。人格與背景測量大多無法預測是否幫忙。
+limits: 情境中看不到其他人，和能互相商量的真實現場不同。受試者被捲入逼真的假緊急事件，也有倫理上的顧慮。
+evidence:
+  status: 獲支持
+  reason: Fischer 等人（2011）的統合分析得到整體效果 g = -0.35，支持旁觀者效應；危險情境中效果較弱。Philpot 等人（2020）分析真實公共衝突的監視影像，十次中有九次至少有一人出手，人越多，有人幫忙的機會越高。前者談個人，後者談整群人，兩者可以同時成立。
+  sources:
+    - { label: "Fischer（2011）旁觀者效應統合分析", url: "https://doi.org/10.1037/a0023304" }
+    - { label: "Philpot（2020）三國監視影像研究", url: "https://doi.org/10.1037/amp0000469" }
+exam: 常考責任分散的定義，以及如何把求助說得具體（指定某個人做某件事）來降低它。
+terms: [旁觀者效應, 責任分散, 助人行為]
+difficulty: 入門
+readScope: 摘要

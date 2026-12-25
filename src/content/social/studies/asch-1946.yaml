@@ -1,0 +1,22 @@
+subject: social
+chapter: 2
+authors: Asch, S. E.
+year: 1946
+title: "Forming impressions of personality"
+venue: "The Journal of Abnormal and Social Psychology, 41(3), 258–290"
+doi: 10.1037/h0055756
+url: https://doi.org/10.1037/h0055756
+oneLine: 只把特質清單中的「溫暖」換成「冷淡」，整體印象就明顯不同。
+question: 人如何把一串零散的特質整合成對某人的整體印象？每個特質的影響力都相同嗎？
+method: 一系列實驗。受試者聽到描述某個虛構人物的特質清單，再寫下印象並選擇適合的形容詞。各組的清單大致相同，只更換關鍵特質或改變特質的順序。
+result: 把「溫暖」換成「冷淡」會大幅改變印象，換成「有禮貌」與「粗魯」的影響較小。先呈現優點也比先呈現缺點容易得到較好的印象。Asch 認為，特質的意義會隨其他特質而改變。
+limits: 材料是簡短的詞語清單，和真實互動中得到的豐富訊息不同。以現代標準看，統計分析也很有限。
+evidence:
+  status: 有爭議
+  reason: Nauts 等人（2014）重做 Asch 的關鍵研究，沒有找到「溫暖普遍比能力優先」的證據，溫暖的作用高度依賴脈絡。被質疑的主要是後人常附加的「溫暖優先」解釋，結果反而接近 Asch 重視整體脈絡的觀點。
+  sources:
+    - { label: "Nauts（2014）Asch 研究的重現與回顧", url: "https://doi.org/10.1027/1864-9335/a000179" }
+exam: 常考中心特質與周邊特質、完形取向與訊息整合理論的比較，以及印象形成的初始效應。
+terms: [中心特質, 印象形成, 初始效應]
+difficulty: 入門
+readScope: 書目

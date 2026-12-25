@@ -1,0 +1,23 @@
+subject: educational
+chapter: 6
+authors: Ryan, R. M., & Deci, E. L.
+year: 2000
+title: "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being"
+venue: "American Psychologist, 55(1), 68–78"
+doi: 10.1037/0003-066x.55.1.68
+url: https://doi.org/10.1037/0003-066x.55.1.68
+oneLine: 自主、勝任、關係三種需求得到滿足，人比較願意主動投入。
+question: 什麼樣的社會環境會促進或妨礙自我激勵與健全的心理發展？
+method: 理論性回顧。作者整理自我決定論的研究，比較哪些環境因素會增強或削弱內在動機、自我調節與福祉。
+result: 研究結果使作者提出三種天生的心理需求，即勝任、自主與關係。需求得到滿足時，自我激勵與心理健康較好；受到阻礙時，動機與福祉下降。作者也討論它在教育、醫療、工作與運動等領域的意義。
+limits: 由理論創建者撰寫的回顧，沒有提供統合後的效果量。三種需求的相對重要性，以及是否適用於所有文化，需要另外檢驗。
+evidence:
+  status: 獲支持
+  reason: 涵蓋 144 個研究的統合分析顯示，三種需求都能預測學生的自主動機，其中勝任最強。另一項統合分析發現，內在動機與學業成功和福祉有關。兩者多屬相關資料，因果推論仍須謹慎。
+  sources:
+    - { label: "Bureau（2021）學生動機前因統合分析", url: "https://doi.org/10.3102/00346543211042426" }
+    - { label: "Howard（2021）學生動機與學習結果統合分析", url: "https://doi.org/10.1177/1745691620966789" }
+exam: 常考三種需求的名稱，並要求分析某種教學安排滿足或破壞哪一種需求。申論可搭配外在動機的自主程度說明。
+terms: [自我決定論, 自主, 勝任, 關係]
+difficulty: 核心
+readScope: 摘要

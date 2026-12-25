@@ -1,0 +1,22 @@
+subject: social
+chapter: 9
+authors: Berkowitz, L., & LePage, A.
+year: 1967
+title: "Weapons as aggression-eliciting stimuli"
+venue: "Journal of Personality and Social Psychology, 7(2, Pt. 1), 202–207"
+doi: 10.1037/h0025008
+url: https://doi.org/10.1037/h0025008
+oneLine: 被激怒的人看見武器時，在實驗中給出更多電擊。
+question: 與攻擊有關的物品，會不會讓已經準備攻擊的人做出更多攻擊反應？
+method: 實驗法。100 名男大學生先接受 1 次或 7 次電擊，以為是同伴所給，再有機會電擊對方。電擊鍵旁放著步槍與左輪手槍、羽球拍，或沒有任何物品。
+result: 接受 7 次電擊、情緒被激起，而且身旁有武器的人，給出的電擊最多。
+limits: 受試者都是男大學生，攻擊以電擊次數代表，與真實暴力不同。武器擺在實驗桌上，也可能讓人猜到研究目的，產生需求特徵。
+evidence:
+  status: 有爭議
+  reason: Benjamin 等人（2018）整合 78 項研究，發現武器會增加攻擊性想法、敵意解讀與攻擊，卻沒有明顯提高憤怒；但敏感度分析顯示，部分結果無法排除發表偏誤，效果可能被高估。
+  sources:
+    - { label: "Benjamin（2018）武器效應統合分析", url: "https://doi.org/10.1177/1088868317725419" }
+exam: 常考自變項有兩個（激怒程度與武器線索），以及武器效應如何修正「挫折直接造成攻擊」的說法。
+terms: [武器效應, 攻擊線索, 需求特徵]
+difficulty: 核心
+readScope: 摘要

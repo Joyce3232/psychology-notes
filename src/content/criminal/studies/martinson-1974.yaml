@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 10
+authors: Martinson, R.
+year: 1974
+title: "What works?—questions and answers about prison reform"
+venue: "The Public Interest, 35, 22–54"
+doi: null
+url: https://www.corrections.govt.nz/resources/research/the-effectiveness-of-correctional-treatment/historical-background
+oneLine: 被簡化成「矯治都沒用」的著名回顧，改變了矯治政策的討論。
+question: 監獄與社區的矯治方案，能不能降低再犯？
+method: 回顧性文章，整理過去的矯治成效評估研究，依教育、諮商、環境治療、社區監督等類型逐一討論。
+result: Martinson 認為，除了少數零星例外，當時已報告的矯治努力對再犯沒有明顯可見的效果。這個結論後來被濃縮成「沒有什麼有效」（nothing works）。
+limits: 當時許多評估研究品質不佳，方案執行也不完整，「沒有證據有效」不等於「證明無效」。文章把差異很大的方案放在一起看，也容易掩蓋部分有效的做法。Martinson 本人在 1979 年修正了看法。
+evidence:
+  status: 有爭議
+  reason: 後來的統合分析不支持「一律無效」。Andrews 等人（1990）發現，符合對象與需求的矯治有降低再犯的效果；Cullen（2005）回顧了學界如何推翻「沒有什麼有效」的說法。
+  sources:
+    - { label: "Andrews（1990）矯治成效統合分析", url: "https://doi.org/10.1111/j.1745-9125.1990.tb01330.x" }
+    - { label: "Cullen（2005）矯治理念如何重新受到重視", url: "https://doi.org/10.1111/j.0011-1348.2005.00001.x" }
+exam: 常考「nothing works」的來源、它對矯治理念的衝擊，以及後續統合分析如何回應。
+terms: [矯治, 再犯, 沒有什麼有效]
+difficulty: 進階
+readScope: 書目

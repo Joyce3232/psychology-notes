@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 5
+authors: Fazel, S., & Danesh, J.
+year: 2002
+title: "Serious mental disorder in 23 000 prisoners: a systematic review of 62 surveys"
+venue: "The Lancet, 359(9306), 545–550"
+doi: 10.1016/s0140-6736(02)07740-1
+url: https://doi.org/10.1016/s0140-6736(02)07740-1
+oneLine: 受刑人的重大心理疾患盛行率高於一般人，這是照護需求的警訊。
+question: 監獄中有多少人患有精神病性疾患、重鬱症或人格疾患？
+method: 系統性回顧。整理 12 個國家 62 項以訪談診斷、未經挑選的監獄樣本調查，共 22,790 名受刑人。
+result: 男性受刑人約 3.7% 有精神病性疾患、10% 有重鬱症、47% 有反社會型人格疾患；女性約 4.0%、12% 與 21%。精神病性疾患與重鬱症的比率是一般人口的數倍。
+limits: 各研究差異很大，反社會型人格疾患尤其明顯；它的診斷標準本來就包含違法行為，在監獄中偏高並不意外。數據只說明受刑人中有多少患者，不能倒過來推論患者會犯罪。樣本以西方國家為主。
+evidence:
+  status: 獲支持
+  reason: Fazel 與 Seewald（2012）擴大到 24 個國家、33,588 名受刑人，得到相近的精神病性疾患與重鬱症盛行率；中低收入國家的精神病性疾患比率較高。
+  sources:
+    - { label: "Fazel 與 Seewald（2012）受刑人重大心理疾患統合分析", url: "https://doi.org/10.1192/bjp.bp.111.096370" }
+exam: 常考「受刑人中患病的比率」與「患者中犯罪的比率」不可互換，並討論監獄的心理照護責任。
+terms: [盛行率, 系統性回顧, 反社會型人格疾患]
+difficulty: 核心
+readScope: 摘要

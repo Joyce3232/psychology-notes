@@ -1,0 +1,22 @@
+subject: social
+chapter: 3
+authors: Ross, L., Greene, D., & House, P.
+year: 1977
+title: "The \"false consensus effect\": An egocentric bias in social perception and attribution processes"
+venue: "Journal of Experimental Social Psychology, 13(3), 279–301"
+doi: 10.1016/0022-1031(77)90049-x
+url: https://doi.org/10.1016/0022-1031(77)90049-x
+oneLine: 不論自己怎麼選，人都傾向認為多數人會做同樣的選擇。
+question: 人在估計他人的選擇時，會不會以自己的選擇為標準？這又如何影響對他人的看法？
+method: 一系列研究。受試者閱讀假想情境並做選擇，再估計有多少人會做相同選擇；另有研究請學生決定是否願意掛著廣告牌在校園走動，再估計他人的決定。
+result: 選擇某選項的人，比沒有選的人更高估該選項的普遍程度。受試者也傾向認為，做出相反選擇的人透露了較多的性格特徵。
+limits: 測量的是相對高估，不代表每個人的估計都高於實際比例。參與者主要是美國大學生。
+evidence:
+  status: 獲支持
+  reason: Krueger 與 Clement（1994）的三個實驗顯示，即使受試者學過這種偏誤、得到回饋或看到其他人的回答，仍會過度依賴自己的答案。有討論的是它有多少屬於真正的偏誤，因為缺少資料時，用自己推估他人有其合理性。
+  sources:
+    - { label: "Krueger（1994）錯誤共識效應的頑固性", url: "https://doi.org/10.1037/0022-3514.67.4.596" }
+exam: 常考定義的關鍵是「比較不同選擇者的估計」，不是單純估計錯誤。也常要求與從眾、自利偏誤區分。
+terms: [錯誤共識效應, 自我中心偏誤, 社會知覺]
+difficulty: 核心
+readScope: 書目

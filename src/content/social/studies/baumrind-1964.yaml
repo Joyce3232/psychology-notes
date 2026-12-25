@@ -1,0 +1,22 @@
+subject: social
+chapter: 1
+authors: Baumrind, D.
+year: 1964
+title: "Some thoughts on ethics of research: After reading Milgram's \"Behavioral Study of Obedience.\""
+venue: "American Psychologist, 19(6), 421–423"
+doi: 10.1037/h0040128
+url: https://doi.org/10.1037/h0040128
+oneLine: 對 Milgram 服從研究的早期倫理批評，要求研究者重視參與者的尊嚴與福祉。
+question: 心理學家為了研究目的，可以讓參與者承受多少壓力？研究者對他們負有什麼責任？
+method: 評論文章。Baumrind 在閱讀 Milgram 的服從研究後，從參與者的立場討論研究倫理，沒有蒐集新的資料。
+result: 作者主張，參與者有權期待研究者關心他們的福祉。若程序使人失去尊嚴、自尊或對理性權威的信任，長期可能最有害，如果非採用不可，也需要最周全的補救。她也認為研究目標很少真的必須犧牲參與者的福祉。
+limits: 這是規範性的論證，文中對長期傷害的判斷沒有附上追蹤資料。如何衡量知識價值與參與者風險，仍需要逐案判斷。
+evidence:
+  status: 有爭議
+  reason: 保護參與者的要求已成為研究倫理的共識，有爭論的是 Milgram 研究的倫理問題出在哪裡。Haslam 等人（2014）分析耶魯檔案後指出，許多參與者事後表示高興參加，並認為更大的問題是研究者用崇高的目標合理化傷害他人。
+  sources:
+    - { label: "Haslam（2014）Milgram 參與者檔案分析", url: "https://doi.org/10.1111/bjso.12074" }
+exam: 常與 Milgram 研究一起考，要求從知情同意、退出權、欺瞞與釋疑等面向評論。申論時不要只寫「有壓力」，要指出違反哪項原則及可行的改善。
+terms: [研究倫理, 欺瞞, 釋疑]
+difficulty: 入門
+readScope: 摘要

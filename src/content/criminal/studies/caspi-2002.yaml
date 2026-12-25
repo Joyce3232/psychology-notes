@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 2
+authors: Caspi, A., McClay, J., Moffitt, T. E., Mill, J., Martin, J., Craig, I. W., Taylor, A., & Poulton, R.
+year: 2002
+title: "Role of Genotype in the Cycle of Violence in Maltreated Children"
+venue: "Science, 297(5582), 851–854"
+doi: 10.1126/science.1072290
+url: https://doi.org/10.1126/science.1072290
+oneLine: 童年受虐的影響，可能因 MAOA 基因型不同而有差別。
+question: 為什麼有些受虐兒童長大後出現反社會問題，有些卻沒有？
+method: 縱貫研究。從出生追蹤一大群男孩到成年，檢驗童年受虐與 MAOA 基因的功能性多型性是否對反社會行為有交互作用。MAOA 是分解神經傳導物質的酵素。
+result: 基因型調節了受虐的影響。同樣受虐，帶有高活性 MAOA 基因型的人較少發展出反社會問題。
+limits: 只研究男性。受虐不是由研究者操弄，可能伴隨其他風險。候選基因研究容易出現不易重現的結果。這個基因型很常見，不是「暴力基因」，不能用來預測個人。
+evidence:
+  status: 有爭議
+  reason: Byrd 與 Manuck（2014）的統合分析在男性身上支持這個交互作用，女性的結果則較弱且不一致。單一基因的影響有限，用於個人判斷並沒有根據。
+  sources:
+    - { label: "Byrd 與 Manuck（2014）MAOA 與受虐統合分析", url: "https://doi.org/10.1016/j.biopsych.2013.05.004" }
+exam: 基因與環境交互作用的經典例子。要說明「基因的作用取決於環境」，並批評「戰士基因」這類說法。
+terms: [基因與環境交互作用, MAOA, 候選基因]
+difficulty: 進階
+readScope: 摘要

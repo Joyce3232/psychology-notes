@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 5
+authors: Berko, J.
+year: 1958
+title: "The Child's Learning of English Morphology"
+venue: "WORD, 14(2–3), 150–177"
+doi: 10.1080/00437956.1958.11659661
+url: https://doi.org/10.1080/00437956.1958.11659661
+oneLine: 孩子從沒聽過 wug，卻知道兩隻叫 wugs。
+question: 兒童學語言是把每個詞形背下來，還是掌握了可以類推的規則？
+method: 俗稱 wug 測驗。給兒童看圖並介紹自創的假字，再請他們完成句子，看能不能加上正確的複數、過去式等詞尾。
+result: 學齡前與小一兒童能替從未聽過的字加上合適的詞尾，表示他們不只是重複聽過的詞形；較特殊的規則則比較難。
+limits: 對象是學英語的兒童，不能直接推論到詞形變化很少的華語。看圖回答假字的情境也與日常說話不同，答錯可能只是不熟悉作業。
+evidence:
+  status: 獲支持
+  reason: 兒童能把詞形變化類推到新字，這一點在 Blything 等人（2018）的假動詞研究中也看得到。不過該研究發現，類推程度與真實動詞的相似性有關，支持類比機制，而不需要抽象的形式規則，因此「規則」的解釋仍有爭論。
+  sources:
+    - { label: "Blything（2018）兒童過去式假動詞研究", url: "https://doi.org/10.1111/cogs.12581" }
+exam: 必考為何要用假字：排除兒童只是背過答案。常用來反駁「語言完全靠模仿與增強」的說法。
+terms: [wug 測驗, 詞素, 過度規則化]
+difficulty: 入門
+readScope: 書目

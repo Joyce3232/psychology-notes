@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 8
+authors: Colby, A., Kohlberg, L., Gibbs, J., Lieberman, M., Fischer, K., & Saltzstein, H. D.
+year: 1983
+title: "A Longitudinal Study of Moral Judgment"
+venue: "Monographs of the Society for Research in Child Development, 48(1/2), 1–124"
+doi: 10.2307/1165935
+url: https://doi.org/10.2307/1165935
+oneLine: 追蹤二十年，道德推理依序往上發展，沒有人跳過階段。
+question: 道德判斷是否真的依照固定順序的階段發展？
+method: 20 年縱貫研究。58 名男孩在第一次訪談時為 10、13、16 歲，之後每 3 到 4 年追蹤，共 6 個測量時點，以 9 個假設性道德兩難進行訪談並盲評。
+result: 受試者依預期順序發展，沒有人跳過階段，相鄰測量間只有 4% 出現退步。道德判斷與年齡、社經地位、智力及教育程度呈正相關，計分也有良好信度。
+limits: 樣本全是男孩，無法代表女性與其他文化。研究者檢驗的是自己的理論與計分系統，而且測量的是對假設情境的推理，不是實際行為。
+evidence:
+  status: 獲支持
+  reason: Snarey（1985）檢視 45 項跨文化研究，大致支持階段的固定順序，但發現高階段偏向複雜的都市社會與中產階級。因此獲支持的是「順序」，較高階段是否普遍適用仍有爭議。
+  sources:
+    - { label: "Snarey（1985）跨文化道德發展回顧", url: "https://doi.org/10.1037/0033-2909.97.2.202" }
+exam: 常考依「理由」判斷階段，以及縱貫設計如何檢驗「不跳階、少退步」。批評面要會寫性別、文化與判斷行為落差。
+terms: [道德兩難, 道德發展階段, 縱貫研究]
+difficulty: 核心
+readScope: 摘要

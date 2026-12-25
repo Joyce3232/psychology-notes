@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 4
+authors: Cohen, L. E., & Felson, M.
+year: 1979
+title: "Social Change and Crime Rate Trends: A Routine Activity Approach"
+venue: "American Sociological Review, 44(4), 588–608"
+doi: 10.2307/2094589
+url: https://doi.org/10.2307/2094589
+oneLine: 生活作息改變了犯罪機會，犯罪率就可能跟著改變。
+question: 第二次世界大戰後，美國許多社會條件改善，犯罪率為何反而上升？
+method: 理論加上總體資料分析。作者把美國戰後日常活動的變化與犯罪率趨勢放在一起檢視。
+result: 直接接觸的掠奪性犯罪，需要有動機的犯罪者、合適的目標、缺乏有能力的監控者，三者在同一時間地點會合。人們離家活動增加，又有更多輕便值錢的物品，機會便增加，犯罪者人數不必變多。
+limits: 理論把犯罪動機視為既定，不解釋動機從何而來。總體趨勢的關聯不能直接推論到個人，也不能據此責怪被害者。
+evidence:
+  status: 獲支持
+  reason: Pratt 與 Cullen（2005）的統合分析給予中等程度的支持。Farrell 等人（2011）認為車輛防盜裝置的進步有助於汽車竊盜減少，與機會觀點相符。
+  sources:
+    - { label: "Pratt 與 Cullen（2005）總體犯罪理論統合分析", url: "https://doi.org/10.1086/655357" }
+    - { label: "Farrell 等人（2011）犯罪下降與保全假說", url: "https://doi.org/10.1177/0022427810391539" }
+exam: 必背三要素，並能用在具體情境：指出哪個要素改變，再提出對應的預防方法。
+terms: [日常活動理論, 有能力的監控者, 犯罪機會]
+difficulty: 入門
+readScope: 書目

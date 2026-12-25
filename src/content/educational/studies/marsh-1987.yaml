@@ -1,0 +1,23 @@
+subject: educational
+chapter: 10
+authors: Marsh, H. W.
+year: 1987
+title: "The big-fish-little-pond effect on academic self-concept"
+venue: "Journal of Educational Psychology, 79(3), 280–295"
+doi: 10.1037/0022-0663.79.3.280
+url: https://doi.org/10.1037/0022-0663.79.3.280
+oneLine: 能力相同的學生，在平均程度較高的學校裡，常覺得自己比較不會讀書。
+question: 學校同儕的平均能力，會如何影響學生對自己學業能力的看法？
+method: 相關研究。比較就讀不同平均能力學校的學生，並在考慮個人能力後，分析學校平均能力與學業自我概念的關係。
+result: 個人能力越高，學業自我概念通常越好；但在個人能力相當時，學校平均能力越高，學業自我概念反而較低。Marsh 用與身邊同學的比較來解釋這個現象。
+limits: 學生不是隨機分到各校，難以完全排除其他差異。學業自我概念較低，也不等於實際成績一定較差。
+evidence:
+  status: 獲支持
+  reason: Seaton 等人（2009）在 41 個國家都觀察到負向關係，其中 38 國達顯著。Fang 等人（2018）統合 33 個研究，平均效果為 β = -0.28，並發現在亞洲與高中生身上較強。
+  sources:
+    - { label: "Seaton（2009）41 國大魚小池效應研究", url: "https://doi.org/10.1037/a0013838" }
+    - { label: "Fang（2018）大魚小池效應統合分析", url: "https://doi.org/10.3389/fpsyg.2018.01569" }
+exam: 常考「個人能力」與「學校平均能力」對自我概念的不同方向，並用社會比較解釋。注意依變項是自我概念，不是成績。
+terms: [大魚小池效應, 學業自我概念, 社會比較]
+difficulty: 核心
+readScope: 書目

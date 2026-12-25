@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 6
+authors: Steblay, N. M.
+year: 1992
+title: "A meta-analytic review of the weapon focus effect"
+venue: "Law and Human Behavior, 16(4), 413–424"
+doi: 10.1007/bf02352267
+url: https://doi.org/10.1007/bf02352267
+oneLine: 現場出現武器時，目擊者較難記清楚持有者的樣子。
+question: 武器在場，是否會降低目擊者日後辨認行為人的能力？
+method: 統合分析，合併 19 項比較「有武器」與「沒有武器」情境的檢驗。
+result: 有武器時指認的正確率較低，整體差異達顯著。對列隊指認的效果小（0.13），對外貌特徵描述的效果中等（0.55）。
+limits: 早期研究數量不多，效果大小隨測量方式而不同。這是平均趨勢，不能用來判定某一位目擊者的證詞必定錯誤。
+evidence:
+  status: 獲支持
+  reason: Fawcett 等人的統合分析再次發現武器在場的影響（g = 0.53），且實驗室、模擬與真實情境沒有明顯差別；效果會隨保留時間、觀看時間與威脅程度而變。
+  sources:
+    - { label: "Fawcett（2011）武器焦點統合分析", url: "https://doi.org/10.1080/1068316x.2011.599325" }
+exam: 常考武器焦點屬於估計變項，以及「威脅喚起」與「物品不尋常」兩種解釋。注意指認與特徵描述的效果大小不同。
+terms: [武器焦點效應, 估計變項, 統合分析]
+difficulty: 核心
+readScope: 摘要

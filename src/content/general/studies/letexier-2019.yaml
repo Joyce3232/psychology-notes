@@ -1,0 +1,23 @@
+subject: general
+chapter: 13
+authors: Le Texier, T.
+year: 2019
+title: "Debunking the Stanford Prison Experiment"
+venue: "American Psychologist, 74(7), 823–839"
+doi: 10.1037/amp0000401
+url: https://doi.org/10.1037/amp0000401
+oneLine: 檔案顯示，史丹佛監獄實驗的「獄警」事先得到了如何對待囚犯的指示。
+question: 史丹佛監獄實驗真的能證明，角色與情境會自然使普通人變得殘酷嗎？
+method: 檔案研究與訪談。作者檢視實驗留下的檔案資料，並訪談 15 名當年的參與者。這篇是對既有研究的查證，沒有重做實驗。
+result: 資料蒐集不完整且有偏差；獄警得到明確的對待囚犯指示，卻未被告知自己也是受試者；實驗參考了學生先前做過的監獄活動；參與者很少完全投入情境。需求特徵因此是重要的替代解釋。
+limits: 訪談的是多年後的回憶，檔案也需要詮釋。指出原實驗證據薄弱，不表示情境對人沒有影響，也不表示真實監獄沒有問題。
+evidence:
+  status: 獲支持
+  reason: 狀態評的是「原實驗的證據有嚴重缺陷」這個主張。Haslam 等人（2019）檢視檔案後，同樣發現實驗者直接鼓勵獄警表現強硬。原研究者 Zimbardo 與 Haney（2020）不接受這些批評，仍主張實驗展示了去人性化環境的力量。
+  sources:
+    - { label: "Haslam（2019）檔案分析與認同領導", url: "https://doi.org/10.1037/amp0000443" }
+    - { label: "Zimbardo（2020）原研究者的回應", url: "https://doi.org/10.1037/amp0000593" }
+exam: 適合用來回答「如何批判經典研究」：指出需求特徵、實驗者介入、缺少控制組，並區分結論與證據。
+terms: [需求特徵, 社會角色, 史丹佛監獄實驗]
+difficulty: 核心
+readScope: 摘要

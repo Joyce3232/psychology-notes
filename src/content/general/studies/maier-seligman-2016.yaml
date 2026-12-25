@@ -1,0 +1,22 @@
+subject: general
+chapter: 14
+authors: Maier, S. F., & Seligman, M. E. P.
+year: 2016
+title: "Learned helplessness at fifty: Insights from neuroscience"
+venue: "Psychological Review, 123(4), 349–367"
+doi: 10.1037/rev0000033
+url: https://doi.org/10.1037/rev0000033
+oneLine: 原作者承認當年的解釋弄反了：學來的是控制，不是無助。
+question: 五十年後的神經科學證據，是否支持「無助是學來的」這個原始解釋？
+method: 理論性回顧。整理習得無助的神經機制研究，重新檢驗 1967 年的理論。這不是一個新的單獨實驗。
+result: 長時間嫌惡刺激會活化背縫核的血清素系統，引起被動反應，這是不必學習的預設反應。偵測到自己能控制時，內側前額葉會抑制背縫核，因此動物學到的是控制。對控制的預期也可能由相關迴路形成。
+limits: 機制主要建立在動物研究上。作者說明，把它延伸到憂鬱治療仍屬推測。
+evidence:
+  status: 尚未確認
+  reason: Baratta 等人（2023）的回顧繼續支持這個修正，並補充學會控制能帶來長期韌性。不過作者群包含 Maier 與 Seligman 本人，本站尚未收錄獨立團隊對整套理論的檢驗。
+  sources:
+    - { label: "Baratta（2023）從無助到可控制性的回顧", url: "https://doi.org/10.3389/fpsyt.2023.1170417" }
+exam: 適合說明科學理論如何自我修正。作答時要分清楚：被推翻的是解釋，1967 年觀察到的行為差異仍在。
+terms: [習得無助, 控制感, 內側前額葉]
+difficulty: 進階
+readScope: 摘要

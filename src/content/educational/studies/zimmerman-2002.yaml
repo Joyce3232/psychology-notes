@@ -1,0 +1,23 @@
+subject: educational
+chapter: 7
+authors: Zimmerman, B. J.
+year: 2002
+title: "Becoming a Self-Regulated Learner: An Overview"
+venue: "Theory Into Practice, 41(2), 64–70"
+doi: 10.1207/s15430421tip4102_2
+url: https://doi.org/10.1207/s15430421tip4102_2
+oneLine: 會學習的人，會在事前規劃、過程監控、事後反思之間不斷循環。
+question: 自我調整的學習者有哪些特徵？這些歷程如何組成一個可以教的架構？
+method: 概念性回顧，寫給教育工作者閱讀，整理自我調整學習的組成歷程與教學意義。它不是單一實驗。
+result: 自我調整學習可看成預想、表現與自我反思三個階段的循環，涵蓋目標設定、策略運用、自我觀察、自我評估與歸因等歷程。這些歷程可以透過教學與練習培養，並非天生固定的特質。
+limits: 三階段是方便分析的架構，實際學習時各階段常常交錯。文章是概述，本身沒有估計教學介入的效果大小。
+evidence:
+  status: 獲支持
+  reason: Panadero（2017）比較六種自我調整學習模式，認為它們組成一致而可用於教學的架構，但效果會隨教育階段而不同。一項土耳其研究的統合分析也發現策略與成績有正向關係，不過納入研究的設計混雜且差異大。
+  sources:
+    - { label: "Panadero（2017）六種自我調整學習模式回顧", url: "https://doi.org/10.3389/fpsyg.2017.00422" }
+    - { label: "Ergen（2017）自我調整策略與成績統合分析", url: "https://doi.org/10.14689/ejer.2017.69.4" }
+exam: 常考三個階段的順序與各自內容。情境題會描述學生行為，要求判斷屬於哪一階段或缺少哪個歷程。
+terms: [自我調整學習, 預想階段, 表現階段, 自我反思階段]
+difficulty: 核心
+readScope: 書目

@@ -1,0 +1,23 @@
+subject: general
+chapter: 8
+authors: Wason, P. C.
+year: 1960
+title: "On the failure to eliminate hypotheses in a conceptual task"
+venue: "Quarterly Journal of Experimental Psychology, 12(3), 129–140"
+doi: 10.1080/17470216008416717
+url: https://doi.org/10.1080/17470216008416717
+oneLine: 猜規則時，人們常只找支持自己想法的例子。
+question: 人在推想規則時，會只收集支持的證據，還是也會主動尋找能推翻自己想法的證據？
+method: 實驗作業。29 名年輕成人提出例子來找出隱藏的規則。作業刻意設計成只靠支持性證據，幾乎一定會得到錯誤的結論。
+result: 只有 6 人沒有先說錯就找到正確規則；13 人提出一次錯誤結論，9 人提出兩次以上，1 人沒有得到結論。多次答錯的人，未能或不願檢驗自己的假設。
+limits: 人數少，作業人工化，而且規則特別寬鬆，使「找支持例子」格外容易失敗。日常問題未必如此。
+evidence:
+  status: 有爭議
+  reason: Nickerson（1998）回顧了確認偏誤在多種情境中的證據；但 Klayman 與 Ha（1987）認為，許多現象更適合稱為「正向檢驗策略」，它在實際條件下可以是有效的方法。
+  sources:
+    - { label: "Nickerson（1998）確認偏誤文獻回顧", url: "https://doi.org/10.1037/1089-2680.2.2.175" }
+    - { label: "Klayman（1987）以正向檢驗策略重新解釋", url: "https://doi.org/10.1037/0033-295x.94.2.211" }
+exam: 常考確認偏誤的定義與「2、4、6」作業，並要求說明為何要找反例才能檢驗假設。
+terms: [確認偏誤, 假設檢驗, 正向檢驗策略]
+difficulty: 核心
+readScope: 摘要

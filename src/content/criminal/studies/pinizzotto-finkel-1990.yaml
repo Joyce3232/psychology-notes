@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 8
+authors: Pinizzotto, A. J., & Finkel, N. J.
+year: 1990
+title: "Criminal personality profiling: An outcome and process study"
+venue: "Law and Human Behavior, 14(3), 215–233"
+doi: 10.1007/bf01352750
+url: https://doi.org/10.1007/bf01352750
+oneLine: 剖繪人員在性犯罪案答得較好，在兇殺案卻沒有同樣的優勢。
+question: 專業剖繪人員是否比其他人更準？他們的思考過程是否不同？
+method: 比較剖繪人員、刑警、心理學家與學生四組。各組閱讀兩件已結案的案件（一件性犯罪、一件兇殺），撰寫剖繪報告，並回答行為人特徵的問題，再與已知答案比對。
+result: 剖繪人員寫的報告較豐富、較詳細，也較有效。在性犯罪案的答題上，他們於多項指標顯著優於其他三組；兇殺案則沒有類似結果。剖繪人員處理資料的方式，與其他組沒有質的差別。
+limits: 只用了兩件案件，無法知道結果能否推論到其他案件。紙本作業也不同於真實偵查，而且報告寫得詳細不等於對破案有幫助。
+evidence:
+  status: 有爭議
+  reason: Snook 等人（2007）的統合分析認為剖繪人員的優勢很有限，且資料有方法缺陷；Kocsis 等人（2008）回顧準實驗研究，則主張專家明顯優於非專家。雙方對同一批證據的解讀不同。
+  sources:
+    - { label: "Snook（2007）犯罪剖繪統合分析", url: "https://doi.org/10.1177/0093854806296925" }
+    - { label: "Kocsis（2008）剖繪準確度回顧", url: "https://doi.org/10.1080/15228930802282006" }
+exam: 常考「結果」與「歷程」兩個研究問題的答案，以及兩件案件的結果不一致，為何限制了結論。
+terms: [犯罪剖繪, 結果效度, 外在效度]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 4
+authors: Merton, R. K.
+year: 1938
+title: "Social Structure and Anomie"
+venue: "American Sociological Review, 3(5), 672–682"
+doi: 10.2307/2084686
+url: https://doi.org/10.2307/2084686
+oneLine: 社會鼓吹成功、卻沒有給每個人合法的路，就會產生偏差的壓力。
+question: 為什麼有些社會結構會對人產生偏差的壓力？
+method: 理論性文章，沒有蒐集受試者資料。Merton 分析文化推崇的目標與社會認可的手段，並歸納人們的適應方式。
+result: 當文化強調金錢成功，合法機會卻分配不均時，便產生緊張。個人的適應方式有五種：順從、創新、儀式主義、退縮、反叛。其中「創新」是接受目標、改用不被認可的手段。
+limits: 理論較適合解釋以金錢為目的的犯罪，較難說明衝動性暴力或有錢人的犯罪，也沒有說明為何同樣受挫的人多數不犯罪。把它簡化成「窮人會犯罪」是誤讀。
+evidence:
+  status: 有爭議
+  reason: Baumer 與 Gustafson（2007）發現，重視金錢成功又不重視合法手段的地區，工具性犯罪率較高，但也認為理論需要修正。Pratt 與 Cullen（2005）的統合分析則把脫序與緊張理論評為中等支持。
+  sources:
+    - { label: "Baumer 與 Gustafson（2007）脫序理論檢驗", url: "https://doi.org/10.1111/j.1745-9125.2007.00090.x" }
+    - { label: "Pratt 與 Cullen（2005）總體犯罪理論統合分析", url: "https://doi.org/10.1086/655357" }
+exam: 高頻考點是五種適應方式的目標與手段配對，常以情境題要求判斷「創新」或「儀式主義」。
+terms: [脫序, 緊張理論, 創新, 儀式主義]
+difficulty: 入門
+readScope: 書目

@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 2
+authors: Kessler, R. C., Berglund, P., Demler, O., Jin, R., Merikangas, K. R., & Walters, E. E.
+year: 2005
+title: "Lifetime Prevalence and Age-of-Onset Distributions of DSM-IV Disorders in the National Comorbidity Survey Replication"
+venue: "Archives of General Psychiatry, 62(6), 593–602"
+doi: 10.1001/archpsyc.62.6.593
+url: https://doi.org/10.1001/archpsyc.62.6.593
+oneLine: 心理疾患很常見，而且多半在年輕時就開始。
+question: 美國成人一生中有多少人符合 DSM-IV 疾患？通常幾歲開始？
+method: 具全國代表性的面對面家戶調查，2001 至 2003 年訪問 9,282 位 18 歲以上、使用英語的受訪者，採用完全結構化的診斷晤談。
+result: 任一疾患的終生盛行率為 46.4%，其中焦慮疾患 28.8%、情緒疾患 20.8%。在所有終生個案中，一半在 14 歲前開始，四分之三在 24 歲前開始。焦慮疾患發病年齡的中位數為 11 歲，情緒疾患為 30 歲。
+limits: 依靠回憶判定發病年齡，並限於美國的英語使用者。使用的是 DSM-IV，而且訪談工具與臨床晤談不完全相同。
+evidence:
+  status: 獲支持
+  reason: 「常見且多在年輕時發病」獲得跨國資料支持，但數值會變動。McGrath 等人（2023）在 29 國發現，終生盛行率約三成，到 75 歲前的風險約一半；Solmi 等人（2021）估計 14 歲前發病者約三分之一，低於本研究的一半。
+  sources:
+    - { label: "McGrath（2023）29 國發病年齡與累積風險", url: "https://doi.org/10.1016/s2215-0366(23)00193-1" }
+    - { label: "Solmi（2021）192 個研究的發病年齡統合分析", url: "https://doi.org/10.1038/s41380-021-01161-7" }
+exam: 常考「一半在 14 歲前、四分之三在 24 歲前」，以及終生盛行率的定義。別把這個比例說成「一半的青少年有疾患」。
+terms: [終生盛行率, 發病年齡, 流行病學]
+difficulty: 入門
+readScope: 摘要

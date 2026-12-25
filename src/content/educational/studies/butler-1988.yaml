@@ -1,0 +1,23 @@
+subject: educational
+chapter: 9
+authors: Butler, R.
+year: 1988
+title: "Enhancing and undermining intrinsic motivation: The effects of task-involving and ego-involving evaluation on interest and performance"
+venue: "British Journal of Educational Psychology, 58(1), 1–14"
+doi: 10.1111/j.2044-8279.1988.tb00874.x
+url: https://doi.org/10.1111/j.2044-8279.1988.tb00874.x
+oneLine: 只給評語最能維持興趣與表現，加上分數後優勢就不見了。
+question: 分數、個別評語，以及兩者並用，會如何影響學生的興趣與表現？
+method: 實驗法。十二班五、六年級學生以班級為單位隨機分到三種回饋：只給分數、只給個別評語、兩者都給。分析對象為隨機選出的 132 名高、低成就學生，測量前測、介入期間與不再預期評量時的興趣和表現。
+result: 只給評語時，興趣與表現整體最高，不再預期會有評語時也是如此。只給分數和兩者並用的結果相近，大多不利。例外是高成就學生在預期還會有分數時，仍維持高興趣與聚斂思考表現。
+limits: 以班級為單位分派，班級數不多。作業是研究用的有趣任務，不等於一整學期的正式課程與升學評量。
+evidence:
+  status: 獲支持
+  reason: Koenka 等人（2019）的統合分析發現，與評語相比，只給分數的成績與動機較差；但與沒有回饋相比，分數能提高成績。Lipnevich 與 Smith（2009）也發現，單獨給詳細回饋最有效，而分數的影響會因是否伴隨稱讚而改變。
+  sources:
+    - { label: "Koenka（2019）分數與評語統合分析", url: "https://doi.org/10.1080/01443410.2019.1659939" }
+    - { label: "Lipnevich（2009）差異化回饋實驗", url: "https://doi.org/10.1037/a0017841" }
+exam: 常考三種回饋的結果排序，並要求用任務投入與自我投入解釋。別把結論寫成「分數完全沒有用」。
+terms: [任務投入, 自我投入, 回饋, 內在動機]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 4
+authors: Braga, A. A., Turchan, B., Papachristos, A. V., & Hureau, D. M.
+year: 2019
+title: "Hot spots policing of small geographic areas effects on crime"
+venue: "Campbell Systematic Reviews, 15(3), e1046"
+doi: 10.1002/cl2.1046
+url: https://doi.org/10.1002/cl2.1046
+oneLine: 警力集中在犯罪熱點，能小幅減少犯罪，而且不一定把犯罪趕到隔壁。
+question: 把警力集中在犯罪熱點有效嗎？犯罪會不會只是移到附近？
+method: 系統性回顧與統合分析。納入 65 項研究、78 個檢驗，其中 27 項是隨機實驗，38 項是準實驗，對照組維持一般警務。
+result: 78 個檢驗中有 62 個報告犯罪或失序明顯減少。整體平均效果小但顯著，隨機設計的效果更小、仍為正向。周邊地區較常見的是預防效益擴散，而不是犯罪轉移。
+limits: 「熱點警務」包含巡邏、問題導向等不同做法，不能視為單一方法。這篇回顧的重點是犯罪結果，不能據此判斷攔查對居民信任或特定族群的影響。
+evidence:
+  status: 獲支持
+  reason: 同一研究團隊的 Braga 與 Weisburd（2020）改用另一種效果量計算，仍得到顯著的犯罪減少，估計幅度約 16%。最好有更多獨立團隊檢驗。
+  sources:
+    - { label: "Braga 與 Weisburd（2020）熱點警務效果再估計", url: "https://doi.org/10.1007/s10940-020-09481-7" }
+exam: 常考犯罪轉移與效益擴散的定義，以及為什麼「小而顯著」的效果仍要連同成本與副作用一起評估。
+terms: [犯罪熱點, 犯罪轉移, 效益擴散, 系統性回顧]
+difficulty: 核心
+readScope: 摘要

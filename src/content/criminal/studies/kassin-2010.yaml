@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 7
+authors: Kassin, S. M., Drizin, S. A., Grisso, T., Gudjonsson, G. H., Leo, R. A., & Redlich, A. D.
+year: 2010
+title: "Police-induced confessions: Risk factors and recommendations"
+venue: "Law and Human Behavior, 34(1), 3–38"
+doi: 10.1007/s10979-009-9188-6
+url: https://doi.org/10.1007/s10979-009-9188-6
+oneLine: 整理虛偽自白的風險因素，強烈建議偵訊全程錄音錄影。
+question: 哪些人、哪些偵訊做法容易導致虛偽自白？制度上可以怎麼防範？
+method: 白皮書形式的文獻回顧，綜合警察實務、自白證據的法律、心理學原理，以及多種方法的法庭心理學研究。
+result: 個人風險包括青少年、智能障礙、心理疾病與某些人格特質；情境風險包括偵訊過長、出示不實證據與淡化罪責。無辜者也可能因為相信清白自會證明，而放棄權利。作者強烈建議偵訊必須全程電子記錄。
+limits: 以美國的法律與偵訊實務為主，部分權利與做法和台灣不同。真實案件中虛偽自白的總數無從得知，已平反的案件也不是隨機樣本。
+evidence:
+  status: 獲支持
+  reason: Kassin 等人（2025）更新這份報告，延續原有風險因素，並擴充建議，例如限制對質式偵訊、採用有科學基礎的訪談模式、為少年與脆弱成人安排律師在場。更新版與原版有多位相同作者。
+  sources:
+    - { label: "Kassin（2025）警察誘發自白回顧 2.0", url: "https://doi.org/10.1037/lhb0000593" }
+exam: 申論常要求把風險因素分成「個人」與「情境」兩類，並提出對應的制度改善。記得說明心理疾病是「較易受影響」，不代表供述一定不實。
+terms: [虛偽自白, 淡化策略, 不實證據, 全程錄影]
+difficulty: 進階
+readScope: 摘要

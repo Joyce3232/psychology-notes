@@ -1,0 +1,23 @@
+subject: social
+chapter: 2
+authors: Bargh, J. A., Chen, M., & Burrows, L.
+year: 1996
+title: "Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action"
+venue: "Journal of Personality and Social Psychology, 71(2), 230–244"
+doi: 10.1037/0022-3514.71.2.230
+url: https://doi.org/10.1037/0022-3514.71.2.230
+oneLine: 主張接觸「老年」相關詞後走路會變慢，但直接重現並不順利。
+question: 特質概念或刻板印象在不知不覺中活化後，會不會直接改變人的行為？
+method: 三個實驗。研究者用促發程序活化「粗魯／有禮」、老年刻板印象或非裔美國人的刻板印象，再觀察受試者打斷實驗者的情形、離開時的走路速度，或對惱人要求的反應。
+result: 原始報告指出，接觸粗魯概念的人更快、更常打斷實驗者；接觸老年刻板印象的人走路較慢；閾下接觸非裔美國人刻板印象的人，面對惱人要求時反應較有敵意。作者認為社會行為可以自動產生。
+limits: 後續研究指出，實驗者的預期可能參與了結果，受試者也可能察覺促發的內容。涉及種族的實驗反映的是當時社會中的刻板印象，不是對該群體的描述。
+evidence:
+  status: 重現不佳
+  reason: Doyen 等人（2012）以自動計時與較大樣本重做走路速度實驗，沒有得到促發效果，只有當實驗者預期受試者變慢時才出現。Weingarten 等人（2016）的統合分析則發現詞語促發對行為平均仍有小幅影響，因此整個領域尚有爭論，但這個著名實驗不宜當作定論。
+  sources:
+    - { label: "Doyen（2012）走路速度實驗的重現", url: "https://doi.org/10.1371/journal.pone.0029081" }
+    - { label: "Weingarten（2016）詞語促發行為統合分析", url: "https://doi.org/10.1037/bul0000030" }
+exam: 舊教材常直接引用「走路變慢」作為自動化行為的證據。作答時應同時寫出重現問題，並區分判斷促發與行為促發。
+terms: [行為促發, 刻板印象, 自動化歷程]
+difficulty: 核心
+readScope: 摘要

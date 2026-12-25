@@ -1,0 +1,22 @@
+subject: social
+chapter: 4
+authors: Markus, H.
+year: 1977
+title: "Self-schemata and processing information about the self"
+venue: "Journal of Personality and Social Psychology, 35(2), 63–78"
+doi: 10.1037/0022-3514.35.2.63
+url: https://doi.org/10.1037/0022-3514.35.2.63
+oneLine: 在某方面有清楚自我看法的人，處理相關訊息更有效率。
+question: 人是否有關於自己的認知結構？它會怎麼影響自我相關訊息的處理？
+method: 比較研究。依受試者（女學生）在某個領域是否具有自我基模加以選組，再比較各組在多種認知作業上的表現。
+result: 有自我基模的人，較容易判斷訊息是否符合自己，較容易提取相關的行為例子，也更有信心預測自己未來的行為，並較不接受與自我看法相反的訊息。
+limits: 組別是依既有特徵選出，不是隨機分派，因此無法確定是基模造成差異。樣本只有女學生，測量的領域也有限。
+evidence:
+  status: 獲支持
+  reason: Symons 與 Johnson（1997）的統合分析確認，把訊息連結到自己會提升記憶，並認為原因在於自我是發展完整、常被使用的知識結構。這支持自我結構影響訊息處理的核心主張，但沒有直接檢驗本研究的所有結果。
+  sources:
+    - { label: "Symons（1997）自我參照效應統合分析", url: "https://doi.org/10.1037/0033-2909.121.3.371" }
+exam: 常考自我基模的定義與四類證據（判斷、提取例子、預測行為、抗拒相反訊息），也常與自我參照效應連結。
+terms: [自我基模, 自我概念, 自我參照效應]
+difficulty: 核心
+readScope: 摘要

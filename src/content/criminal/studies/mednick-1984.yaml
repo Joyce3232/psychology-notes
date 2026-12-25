@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 2
+authors: Mednick, S. A., Gabrielli, W. F., & Hutchings, B.
+year: 1984
+title: "Genetic Influences in Criminal Convictions: Evidence from an Adoption Cohort"
+venue: "Science, 224(4651), 891–894"
+doi: 10.1126/science.6719119
+url: https://doi.org/10.1126/science.6719119
+oneLine: 被收養者的財產犯罪定罪，與生父母的定罪有關聯。
+question: 如果孩子由沒有血緣的家庭養大，他的定罪紀錄和生父母還有關聯嗎？
+method: 收養研究。比較 14,427 名被收養者與其生父母、養父母的法院定罪紀錄，也比較被不同家庭收養的手足。
+result: 被收養者與生父母在財產犯罪的定罪上有統計顯著的關聯，暴力犯罪則沒有。被收養者與養父母的定罪沒有顯著關聯。分開收養的手足，定罪狀況也傾向一致。
+limits: 測量的是法院定罪，不等於所有犯罪行為。收養機構可能把孩子安排到與原生家庭相似的環境，產前與收養前的經驗也難以完全排除。關聯不代表有「犯罪基因」。
+evidence:
+  status: 獲支持
+  reason: 瑞典的大型收養研究（Kendler 等人，2013）同樣發現生父母犯罪與被收養者的風險有關，但也發現收養環境有影響，而且認為暴力與非暴力犯罪的遺傳風險可能部分不同，與本研究的部分結果不一致。
+  sources:
+    - { label: "Kendler 等人（2013）瑞典全國收養研究", url: "https://doi.org/10.1017/s0033291713002638" }
+    - { label: "Rhee 與 Waldman（2002）雙生子與收養研究統合分析", url: "https://doi.org/10.1037/0033-2909.128.3.490" }
+exam: 常考收養研究的邏輯（與生父母相似指向遺傳，與養父母相似指向環境）、財產與暴力犯罪結果的不同，以及「選擇性安置」的限制。
+terms: [收養研究, 行為遺傳學, 選擇性安置]
+difficulty: 核心
+readScope: 摘要

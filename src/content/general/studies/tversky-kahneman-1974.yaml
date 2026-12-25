@@ -1,0 +1,23 @@
+subject: general
+chapter: 8
+authors: Tversky, A., & Kahneman, D.
+year: 1974
+title: "Judgment under uncertainty: Heuristics and biases"
+venue: "Science, 185(4157), 1124–1131"
+doi: 10.1126/science.185.4157.1124
+url: https://doi.org/10.1126/science.185.4157.1124
+oneLine: 人用幾種省力的捷思估計機率，多半管用，卻會犯可預測的錯。
+question: 在不確定的情況下，人們依靠什麼方法判斷機率與數值？
+method: 理論性回顧，整理作者先前的一系列判斷實驗，並非單一實驗。
+result: 作者提出三種捷思：代表性、可得性，以及從定錨值調整。它們很省力，通常也有效，但會造成系統性且可預測的錯誤。
+limits: 三種捷思的描述較籠統，不易預測何時會用哪一種。許多題目是書面問題，與有經驗、有回饋的真實決策不同。
+evidence:
+  status: 獲支持
+  reason: 偏誤現象本身可以重現，例如 Many Labs 計畫（Klein 等，2014）涵蓋的定錨效應；但 Gigerenzer（1996）批評，捷思的概念模糊，而且用來判定「錯誤」的標準過窄，理論解釋仍有爭論。
+  sources:
+    - { label: "Klein（2014）Many Labs 多實驗室重現計畫", url: "https://doi.org/10.1027/1864-9335/a000178" }
+    - { label: "Gigerenzer（1996）對捷思與偏誤取向的批評", url: "https://doi.org/10.1037/0033-295x.103.3.592" }
+exam: 必考三種捷思的辨識。看到「像不像」想代表性，「容易想到」想可得性，「先給一個數字」想定錨。
+terms: [捷思, 代表性捷思, 可得性捷思, 定錨]
+difficulty: 核心
+readScope: 摘要

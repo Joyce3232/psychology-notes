@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 8
+authors: Canter, D., & Larkin, P.
+year: 1993
+title: "The environmental range of serial rapists"
+venue: "Journal of Environmental Psychology, 13(1), 63–69"
+doi: 10.1016/s0272-4944(05)80215-4
+url: https://doi.org/10.1016/s0272-4944(05)80215-4
+oneLine: 從系列性侵案的地點分布，提出「掠奪者」與「通勤者」兩種移動模式。
+question: 系列性侵犯的作案地點與住處，在空間上有沒有規律？
+method: 檔案研究。研究者使用已破獲的系列性侵案，分析各犯罪地點與行為人住處的相對位置，並以相距最遠的兩個案發地點為直徑畫圓，檢查住處是否落在圓內。
+result: 多數行為人的住處落在犯罪地點圍成的範圍內，較符合以住處為中心向外活動的「掠奪者」模式，而不是前往另一區域作案的「通勤者」模式。
+limits: 只能使用已破獲且有完整地點紀錄的案件，未破獲者可能不同。資料來自英國，都市型態與交通會影響結果。圓圈內仍有大片區域，不等於找到住處。
+evidence:
+  status: 有爭議
+  reason: Meaney（2004）用澳洲資料支持兩種模式的概念區分，也發現性犯罪者較常呈掠奪者模式；但竊盜犯較常是通勤者，顯示不能把同一規律套用到所有犯罪與地區。
+  sources:
+    - { label: "Meaney（2004）通勤者與掠奪者", url: "https://doi.org/10.1002/jip.12" }
+exam: 常考掠奪者與通勤者的定義，以及圓圈假設的用途與限制。注意它推估的是「地點」，不是人格。
+terms: [地理剖繪, 掠奪者模式, 通勤者模式, 圓圈假設]
+difficulty: 進階
+readScope: 書目

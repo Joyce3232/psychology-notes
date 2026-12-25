@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 5
+authors: Hare, R. D.
+year: 1980
+title: "A research scale for the assessment of psychopathy in criminal populations"
+venue: "Personality and Individual Differences, 1(2), 111–119"
+doi: 10.1016/0191-8869(80)90028-8
+url: https://doi.org/10.1016/0191-8869(80)90028-8
+oneLine: 為心理病態建立可重複使用的評量標準，是後來 PCL-R 的前身。
+question: 研究者各用各的標準判斷心理病態，能不能發展出一致的評量工具？
+method: 量表發展研究。以 Cleckley 對心理病態的描述為基礎，在受刑人樣本中發展檢核表，由受過訓練的評分者依資料評定，而不是由受評者自己填答。
+result: 提出供研究使用的心理病態檢核表，後來修訂為廣泛使用的 PCL-R。這類工具同時涵蓋人際情感特質與衝動、反社會的生活型態。
+limits: 量表在受刑人中發展，不宜直接套用到一般人或拿來替身邊的人貼標籤。把過去的犯罪行為算進分數，再用分數預測犯罪，會有循環的疑慮。
+evidence:
+  status: 有爭議
+  reason: Leistico 等人（2008）合併 95 項研究，發現檢核表分數與反社會行為有中等關聯。Skeem 等人（2011）則提醒，不該把量表等同於心理病態本身，心理病態者也不是必然危險、無法改變。
+  sources:
+    - { label: "Leistico 等人（2008）Hare 量表統合分析", url: "https://doi.org/10.1007/s10979-007-9096-6" }
+    - { label: "Skeem 等人（2011）心理病態證據與政策回顧", url: "https://doi.org/10.1177/1529100611426706" }
+exam: 常考心理病態與反社會型人格疾患的差別，以及「測量工具不等於構念」。
+terms: [心理病態, 心理病態檢核表, 構念效度]
+difficulty: 核心
+readScope: 書目

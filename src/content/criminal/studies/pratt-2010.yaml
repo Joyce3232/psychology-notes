@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 3
+authors: Pratt, T. C., Cullen, F. T., Sellers, C. S., Winfree, L. T., Madensen, T. D., Daigle, L. E., Fearn, N. E., & Gau, J. M.
+year: 2010
+title: "The Empirical Status of Social Learning Theory: A Meta-Analysis"
+venue: "Justice Quarterly, 27(6), 765–802"
+doi: 10.1080/07418820903379610
+url: https://doi.org/10.1080/07418820903379610
+oneLine: 社會學習理論的四個成分中，同儕接觸與態度的證據最強。
+question: 四十多年來的研究合起來看，社會學習理論獲得多少支持？
+method: 統合分析，彙整檢驗社會學習理論各項變項的實證研究，並比較不同研究設計與統計模型的效果大小。
+result: 差別接觸和支持犯罪的定義（反社會態度）與犯罪偏差的關聯相當強；差別增強與模仿的關聯頂多中等。效果大小會隨研究設計和模型設定而不同。
+limits: 許多研究請受訪者自己報告朋友的行為，可能把自己的行為投射到朋友身上。關聯強也可能部分來自「物以類聚」。
+evidence:
+  status: 獲支持
+  reason: Gallupe 等人（2019）合併社會網絡的縱貫研究，發現同儕影響與挑選相似朋友兩種歷程都存在，支持同儕關聯不完全只是選擇造成的。
+  sources:
+    - { label: "Gallupe 等人（2019）同儕選擇與影響統合分析", url: "https://doi.org/10.1007/s10940-018-9384-y" }
+exam: 常考四個成分的名稱與證據強弱，以及「同儕影響」與「同儕選擇」怎麼區分。
+terms: [社會學習理論, 差別接觸, 同儕選擇, 統合分析]
+difficulty: 進階
+readScope: 摘要

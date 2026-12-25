@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 6
+authors: Trubetskoy, V., Pardiñas, A. F., Qi, T., Panagiotaropoulou, G., Awasthi, S., Bigdeli, T. B., et al.
+year: 2022
+title: Mapping genomic loci implicates genes and synaptic biology in schizophrenia
+venue: "Nature, 604(7906), 502–508"
+doi: 10.1038/s41586-022-04434-5
+url: https://doi.org/10.1038/s41586-022-04434-5
+oneLine: 大型基因體研究找到 287 個與思覺失調症有關的位置，多指向神經元與突觸。
+question: 哪些常見的基因變異與思覺失調症有關？它們指向什麼生物歷程？
+method: 兩階段全基因體關聯研究，最多納入 76,755 名思覺失調症患者與 243,649 名對照者，再用精細定位與功能基因體資料找出可能的關鍵基因。
+result: 共發現 287 個相關的基因體位置，關聯集中在興奮性與抑制性神經元表現的基因。研究者列出 120 個較可能有作用的基因，許多與突觸的組織、分化和傳導有關。
+limits: 這是統計關聯，每個常見變異的作用都很小，不能用來替個人診斷或預測誰會患病。從基因位置到實際致病機制，仍需要後續實驗。
+evidence:
+  status: 獲支持
+  reason: Singh 等人（2022）用另一種方法研究罕見變異，找到 10 個風險基因，其中 GRIN2A 與本研究的發現重疊，同樣指向突觸與麩胺酸系統。
+  sources:
+    - { label: "Singh（2022）罕見編碼變異研究", url: "https://doi.org/10.1038/s41586-022-04556-w" }
+exam: 常考遺傳率的正確解釋：60–80% 是群體差異的估計，不是某個人有八成機率得病。也可用來佐證多基因觀點。
+terms: [全基因體關聯研究, 遺傳率, 突觸]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 4
+authors: Wimmer, H., & Perner, J.
+year: 1983
+title: "Beliefs about beliefs: Representation and constraining function of wrong beliefs in young children's understanding of deception"
+venue: "Cognition, 13(1), 103–128"
+doi: 10.1016/0010-0277(83)90004-5
+url: https://doi.org/10.1016/0010-0277(83)90004-5
+oneLine: 幼兒要到學齡前後期，才懂得別人會依錯誤的想法行動。
+question: 兒童何時能理解，別人的信念可以和事實不同？
+method: 錯誤信念作業。故事主角把巧克力放在一個地方，離開後巧克力被移到別處。研究者問兒童，主角回來時會去哪裡找。
+result: 年紀較小的幼兒多半依實際位置回答，年紀較大的幼兒較能依主角的錯誤信念回答，顯示這種理解在學齡前逐漸出現。
+limits: 作業需要理解故事、記住位置並抑制自己知道的答案，答錯未必表示完全不懂別人的想法。單一作業也不能代表整個心智理論。
+evidence:
+  status: 獲支持
+  reason: Wellman 等人（2001）整合 178 項研究，發現學齡前兒童的表現由低於機率水準進步到高於機率水準。Liu 等人（2008）在華語兒童也看到相似的發展方向，但時間早晚因地區而異。
+  sources:
+    - { label: "Wellman（2001）錯誤信念統合分析", url: "https://doi.org/10.1111/1467-8624.00304" }
+    - { label: "Liu（2008）華語與北美兒童統合分析", url: "https://doi.org/10.1037/0012-1649.44.2.523" }
+exam: 常考判斷題：主角不知道物品被移動，因此正確答案是「原來的位置」。答成現在的位置，表示混淆了自己的知識與他人的信念。
+terms: [心智理論, 錯誤信念作業, 表徵]
+difficulty: 核心
+readScope: 書目

@@ -1,0 +1,23 @@
+subject: social
+chapter: 10
+authors: Hazan, C., & Shaver, P.
+year: 1987
+title: "Romantic love conceptualized as an attachment process"
+venue: "Journal of Personality and Social Psychology, 52(3), 511–524"
+doi: 10.1037/0022-3514.52.3.511
+url: https://doi.org/10.1037/0022-3514.52.3.511
+oneLine: 用依附理論理解成人愛情，不同依附風格有不同的戀愛經驗。
+question: 嬰兒與照顧者的依附，能不能幫助我們理解成人之間的浪漫關係？
+method: 兩個問卷研究。把嬰兒的安全、逃避、焦慮／矛盾三種依附，改寫成適合成人戀愛的描述，並詢問愛情經驗、對自己與關係的看法，以及和父母的關係。
+result: 三種風格在成人中的相對比例，與嬰兒研究大致相近。不同風格的人，戀愛經驗、對自己與他人的心理模式、與父母關係的回憶，都有符合理論的差異。
+limits: 用簡短自陳把人分成三類，資訊較粗略；童年經驗也靠回憶。相關設計不能證明童年依附決定了成年後的愛情。
+evidence:
+  status: 獲支持
+  reason: 成人依附與關係品質有關的主張得到支持：Li 與 Chan（2012）整合 73 項研究，發現焦慮與逃避都和較差的關係品質有關。但童年依附只有中等程度的延續；Pinquart 等人（2013）在超過 15 年的間隔中，沒有發現顯著的穩定性。
+  sources:
+    - { label: "Li（2012）成人依附與關係品質統合分析", url: "https://doi.org/10.1002/ejsp.1842" }
+    - { label: "Pinquart（2013）依附穩定性統合分析", url: "https://doi.org/10.1080/14616734.2013.746257" }
+exam: 常考三種依附風格的情境判斷，並要求說明「有關聯」不等於「童年決定一生」。
+terms: [成人依附, 內在運作模式, 自陳問卷]
+difficulty: 核心
+readScope: 摘要

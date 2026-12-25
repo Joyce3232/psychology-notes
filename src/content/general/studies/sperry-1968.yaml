@@ -1,0 +1,23 @@
+subject: general
+chapter: 3
+authors: "Sperry, R. W."
+year: 1968
+title: "Hemisphere deconnection and unity in conscious awareness"
+venue: "American Psychologist, 23(10), 723–733"
+doi: "10.1037/h0026839"
+url: "https://doi.org/10.1037/h0026839"
+oneLine: "胼胝體被切斷後，左右腦各自接收的訊息難以互通。"
+question: "兩個大腦半球失去主要連結後，知覺、語言與意識會怎麼改變？"
+method: "以裂腦病人為對象的研究報告。這些病人為了控制嚴重癲癇而接受胼胝體切開手術。研究者把刺激短暫呈現在左或右視野，或讓病人單手觸摸物品，再觀察口語與手部反應。"
+result: "出現在右視野的訊息送到左半球，病人通常說得出來。出現在左視野的訊息送到右半球，病人常說沒看到，左手卻能選出正確物品。"
+limits: "病人很少，又有長期癲癇，不能完全代表一般人的腦。日常生活中兩個半球能透過眼睛移動等方式取得相同訊息，因此病人的行為通常看起來很一致。"
+evidence:
+  status: 有爭議
+  reason: "半球之間視覺訊息無法直接比較的現象，在 Pinto 等人（2017）的兩位病人身上再次出現；但這兩位病人用口語或任一隻手都能回應整個視野的刺激，作者因此反對「兩個意識」的說法。Volz 等人（2018）則認為，半球間互相提供線索也可以解釋。"
+  sources:
+    - { label: "Pinto（2017）裂腦病人的知覺與意識", url: "https://doi.org/10.1093/brain/aww358" }
+    - { label: "Volz（2018）半球間線索的替代解釋", url: "https://doi.org/10.1093/brain/awx359" }
+exam: "常考推論題：左視野 → 右半球 → 說不出來，但左手能選；右視野 → 左半球 → 說得出來。注意是「視野」，不是「眼睛」。"
+terms: [裂腦, 胼胝體, 側化]
+difficulty: 核心
+readScope: 書目

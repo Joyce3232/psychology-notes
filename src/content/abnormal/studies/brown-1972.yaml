@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 6
+authors: Brown, G. W., Birley, J. L. T., & Wing, J. K.
+year: 1972
+title: "Influence of Family Life on the Course of Schizophrenic Disorders: A Replication"
+venue: "British Journal of Psychiatry, 121(562), 241–258"
+doi: 10.1192/bjp.121.3.241
+url: https://doi.org/10.1192/bjp.121.3.241
+oneLine: 返家後面對較多批評與過度涉入的病人，較容易復發。
+question: 家人對病人表露的情緒，能不能預測出院後的復發？早期研究的發現能否重現？
+method: 前瞻性追蹤研究。病人住院期間，研究者訪談同住家人，從談話內容與語氣評定情緒表露；病人返家後再追蹤是否復發。
+result: 家人的情緒表露（批評、敵意、過度情感涉入）較高時，病人出院後的復發率較高，重現了研究團隊先前的發現。
+limits: 家庭互動沒有經過隨機分派，屬於相關證據。病人的症狀也可能使家人更焦慮、更常批評，影響可以是雙向的，不能解讀成家人造成疾患。
+evidence:
+  status: 獲支持
+  reason: Butzlaff 與 Hooley（1998）整合 27 篇研究，確認情緒表露能穩定預測思覺失調症復發；它對情緒疾患與飲食疾患的預測效果甚至更大，因此並非思覺失調症獨有。
+  sources:
+    - { label: "Butzlaff（1998）情緒表露與復發的統合分析", url: "https://doi.org/10.1001/archpsyc.55.6.547" }
+exam: 常考情緒表露的內涵，以及「影響病程」和「造成疾患」的差別。申論可接著說明家庭介入為何能預防復發。
+terms: [情緒表露, 復發, 前瞻性研究]
+difficulty: 核心
+readScope: 書目

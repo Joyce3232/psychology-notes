@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 10
+authors: Franklin, J. C., Ribeiro, J. D., Fox, K. R., Bentley, K. H., Kleiman, E. M., Huang, X., et al.
+year: 2017
+title: "Risk factors for suicidal thoughts and behaviors: A meta-analysis of 50 years of research"
+venue: "Psychological Bulletin, 143(2), 187–232"
+doi: 10.1037/bul0000084
+url: https://doi.org/10.1037/bul0000084
+oneLine: 五十年的研究顯示，單一風險因素幾乎無法準確預測自殺。
+question: 已知的風險因素，能多準確地預測未來的自殺意念與行為？
+method: 統合分析過去 50 年的 365 篇縱貫研究，共 3,428 個風險因素的效果量。
+result: 整體預測只比隨機猜測略好，沒有任何一類因素能準確預測，預測力 50 年來也沒有進步。過去研究很少檢驗多個因素的共同作用。
+limits: 結論受限於既有研究的作法，多為單一因素、間隔很長的測量。預測力弱不表示這些因素不重要，也不表示關懷與防治沒有用。
+evidence:
+  status: 獲支持
+  reason: 「難以預測個人」獲得支持。Belsher 等人（2019）回顧 64 個預測模型，發現它們對個別未來事件的陽性預測值極低。作者建議改用機器學習，目前也還沒有解決這個問題。
+  sources:
+    - { label: "Belsher（2019）自殺預測模型系統性回顧", url: "https://doi.org/10.1001/jamapsychiatry.2019.0174" }
+exam: 常考風險因素與警訊的差別，以及低基本率事件為何難以預測。實務上的意涵是：依個人當下的需要提供協助，不要只靠風險分級。
+terms: [風險因素, 基本率, 陽性預測值]
+difficulty: 進階
+readScope: 摘要

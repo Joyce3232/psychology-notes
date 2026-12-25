@@ -1,0 +1,24 @@
+subject: general
+chapter: 8
+authors: Chomsky, N.
+year: 1959
+title: "A review of B. F. Skinner's Verbal Behavior"
+venue: "Language, 35(1), 26–58"
+doi: 10.2307/411334
+url: https://doi.org/10.2307/411334
+oneLine: 一篇書評，把語言學習的討論從增強推向人類的語言能力。
+question: 刺激、反應與增強這些概念，能不能充分解釋人類的語言？
+method: 理論評論，沒有收集新資料。Chomsky 逐一檢視 Skinner 1957 年《Verbal Behavior》一書的概念與論證。
+result: Chomsky 認為，把實驗室的「刺激」「增強」等詞用到語言上，意義變得模糊，也無法說明人為何能說出並理解從未聽過的句子。他主張必須考慮學習者自身的能力。
+limits: 這是論證而非實驗，不能直接證明天賦的內容。支持 Skinner 的學者認為，書評誤解了他的部分主張。
+evidence:
+  status: 有爭議
+  reason: 書評對認知取向的興起影響很大，但它的主張仍受質疑。Palmer（2006）認為書評誤解 Skinner；Pullum 與 Scholz（2002）檢視支持天賦論的「刺激貧乏」論證，認為所選的四個例子都不成立；Saffran 等人（1996）則顯示嬰兒具有強大的統計學習能力。
+  sources:
+    - { label: "Palmer（2006）為 Skinner 的語言觀辯護", url: "https://doi.org/10.1007/bf03392134" }
+    - { label: "Pullum（2002）檢視刺激貧乏論證", url: "https://doi.org/10.1515/tlir.19.1-2.9" }
+    - { label: "Saffran（1996）八個月大嬰兒的統計學習實驗", url: "https://doi.org/10.1126/science.274.5294.1926" }
+exam: 常考行為取向與天賦取向的比較，以及「創造性」為何難以只用模仿與增強解釋。
+terms: [語言習得, 普遍語法, 語言行為]
+difficulty: 進階
+readScope: 書目

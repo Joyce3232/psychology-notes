@@ -1,0 +1,24 @@
+subject: developmental
+chapter: 9
+authors: Gardner, M., & Steinberg, L.
+year: 2005
+title: "Peer Influence on Risk Taking, Risk Preference, and Risky Decision Making in Adolescence and Adulthood: An Experimental Study"
+venue: "Developmental Psychology, 41(4), 625–635"
+doi: 10.1037/0012-1649.41.4.625
+url: https://doi.org/10.1037/0012-1649.41.4.625
+oneLine: 有同齡夥伴在場時，青少年比成人更容易變得冒險。
+question: 同儕在場會不會增加冒險？這種影響是否隨年齡不同？
+method: 實驗法。306 人分成青少年（13 到 16 歲）、青年（18 到 22 歲）與成人（24 歲以上），隨機分配為單獨或與 2 名同齡者一起，完成兩份問卷與一項冒險作業。
+result: 冒險行為與冒險決策隨年齡下降。與同伴一起時，受試者更冒險，也更看重好處；同儕對冒險行為與決策的影響，在青少年與青年身上大於成人。
+limits: 實驗作業不等於真實的危險行為，也不能分辨影響來自同儕在場還是言語鼓勵。這篇論文在 2012 年另有更正啟事，引用細節時應一併查閱。
+evidence:
+  status: 有爭議
+  reason: Smith 等人（2014）也發現相信有同儕觀看會增加冒險。但 Reynolds 等人（2013）只在同儕鼓勵時看到增加，Lorenz 與 Kray（2022）甚至發現同儕觀看使冒險減少，效果可能依作業與情境而定。
+  sources:
+    - { label: "Smith（2014）同儕觀看與賭博作業", url: "https://doi.org/10.1037/a0035696" }
+    - { label: "Reynolds（2013）同儕在場與鼓勵的比較", url: "https://doi.org/10.1007/s11121-013-0439-x" }
+    - { label: "Lorenz（2022）同儕觀看降低冒險", url: "https://doi.org/10.1007/s10964-022-01608-2" }
+exam: 常考隨機分配的自變項（單獨或有同伴）、年齡與同儕的交互作用，以及如何解釋青少年冒險。
+terms: [同儕影響, 冒險行為, 交互作用]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 3
+authors: Sampson, R. J., & Laub, J. H.
+year: 1990
+title: "Crime and Deviance over the Life Course: The Salience of Adult Social Bonds"
+venue: "American Sociological Review, 55(5), 609–627"
+doi: 10.2307/2095859
+url: https://doi.org/10.2307/2095859
+oneLine: 童年偏差有延續性，但成年後穩定的工作與婚姻連結和犯罪減少有關。
+question: 童年的偏差行為會一直延續嗎？成年後的社會連結能改變方向嗎？
+method: 縱貫資料的重新分析。兩位作者重建 Glueck 夫婦早年蒐集的資料，比較童年有偏差與沒有偏差的兩群男性，從童年追蹤到 32 歲。
+result: 童年偏差與成年後的犯罪、酗酒、失業、離婚等多種困難有關。儘管如此，工作穩定和對婚姻的強烈依附，仍與較少的成年犯罪和偏差有關。
+limits: 樣本是特定年代的男性，難以直接推論到女性與今日社會。人不是被隨機分配去結婚或就業，較願意改變的人可能本來就較容易建立穩定關係。
+evidence:
+  status: 有爭議
+  reason: Skardhamar 等人（2015）回顧 58 項研究，多數發現婚姻與較少犯罪有關，但沒有一項能排除選擇效應，有些研究還顯示犯罪減少發生在結婚之前。
+  sources:
+    - { label: "Skardhamar 等人（2015）婚姻與犯罪研究回顧", url: "https://doi.org/10.1086/681557" }
+exam: 常考「延續與改變並存」、非正式社會控制與轉捩點，並要求指出選擇效應這個替代解釋。
+terms: [非正式社會控制, 轉捩點, 中止犯罪, 選擇效應]
+difficulty: 核心
+readScope: 摘要

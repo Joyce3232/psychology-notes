@@ -1,0 +1,23 @@
+subject: social
+chapter: 4
+authors: Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M.
+year: 1998
+title: "Ego depletion: Is the active self a limited resource?"
+venue: "Journal of Personality and Social Psychology, 74(5), 1252–1265"
+doi: 10.1037/0022-3514.74.5.1252
+url: https://doi.org/10.1037/0022-3514.74.5.1252
+oneLine: 提出自我控制像有限資源、用過會暫時不足的著名假說。
+question: 做選擇、控制自己與主動行動，是否共用同一種有限的內在資源？
+method: 四個實驗。受試者先做需要自我控制或選擇的作業，例如忍住不吃巧克力而改吃小蘿蔔、做有意義的個人選擇、壓抑情緒，再測量後續作業的堅持或表現。
+result: 原始報告指出，先前動用自我控制的人，面對無解難題時較快放棄，或在可解的字謎上表現較差，也較傾向選擇被動的反應。作者推論這些行為共用一種有限資源。
+limits: 「資源」是由表現下降推論出來的，沒有直接測量。後續作業變差，也可能是動機、注意或情緒改變造成。
+evidence:
+  status: 重現不佳
+  reason: Hagger 等人（2016）的多實驗室重現得到接近零的效果，Vohs 等人（2021）的 36 個實驗室研究，主要分析也沒有找到顯著效果。這些研究用的是其他作業，不是原來的蘿蔔實驗，但都是檢驗相同的核心主張。
+  sources:
+    - { label: "Hagger（2016）23 個實驗室的重現", url: "https://doi.org/10.1177/1745691616652873" }
+    - { label: "Vohs（2021）36 個實驗室的檢驗", url: "https://doi.org/10.1177/0956797621989733" }
+exam: 常考「先後兩項作業」的研究設計。作答時要寫出重現爭議，並能提出動機或注意轉移等替代解釋。
+terms: [自我耗損, 自我控制, 有限資源模型]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: educational
+chapter: 7
+authors: Yeager, D. S., Hanselman, P., Walton, G. M., Murray, J. S., Crosnoe, R., Muller, C., Tipton, E., Schneider, B., Hulleman, C. S., Hinojosa, C. P., Paunesku, D., Romero, C., Flint, K., Roberts, A., Trott, J., Iachan, R., Buontempo, J., Yang, S. M., Carvalho, C. M., … Dweck, C. S.
+year: 2019
+title: "A national experiment reveals where a growth mindset improves achievement"
+venue: "Nature, 573(7774), 364–369"
+doi: 10.1038/s41586-019-1466-y
+url: https://doi.org/10.1038/s41586-019-1466-y
+oneLine: 不到一小時的線上課程能幫助較低成就的學生，但要看學校環境。
+question: 簡短的線上成長心態課程能否改善中學生的學業？在哪些學校較有效？
+method: 實驗法。研究以具全國代表性的美國中學生為樣本，提供不到一小時、說明智力可以發展的線上課程。分析事先註冊，資料由獨立單位蒐集處理，並以盲化的貝氏分析核對結果。
+result: 介入提高了較低成就學生的成績，也增加了全體學生修習進階數學課的比率。當學校的同儕規範與介入訊息一致時，成績才有改變。
+limits: 結果來自美國中學，不一定適用於其他教育制度。效果集中在特定學生與學校，不能說成對所有人都有效。
+evidence:
+  status: 有爭議
+  reason: 本研究的設計嚴謹，但整體文獻的解讀不一。Macnamara 與 Burgoyne（2023）認為高品質研究的平均效果不顯著；Tipton 等人（2023）則主張應分析效果在不同族群間的差異，並認為重新分析後在目標族群仍有意義的效果。
+  sources:
+    - { label: "Macnamara（2023）成長心態介入統合分析", url: "https://doi.org/10.1037/bul0000352" }
+    - { label: "Tipton（2023）對異質性分析的評論", url: "https://doi.org/10.1037/bul0000384" }
+exam: 常考全國代表性樣本與預先註冊的優點，以及「調節變項」的概念，例如同儕規範如何改變介入的效果。
+terms: [成長心態, 預先註冊, 調節變項, 同儕規範]
+difficulty: 進階
+readScope: 摘要

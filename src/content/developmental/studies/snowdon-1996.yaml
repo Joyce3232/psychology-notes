@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 10
+authors: Snowdon, D. A., Kemper, S. J., Mortimer, J. A., Greiner, L. H., Wekstein, D. R., & Markesbery, W. R.
+year: 1996
+title: "Linguistic Ability in Early Life and Cognitive Function and Alzheimer's Disease in Late Life: Findings From the Nun Study"
+venue: "JAMA, 275(7), 528–532"
+doi: 10.1001/jama.1996.03530310034029
+url: https://doi.org/10.1001/jama.1996.03530310034029
+oneLine: 年輕時自傳的概念密度較低，與晚年較差的認知功能有關。
+question: 早年的語言能力，是否與晚年的認知功能及阿茲海默症有關？
+method: 長期追蹤的觀察研究。分析修女平均 22 歲時所寫自傳的概念密度與文法複雜度，約 58 年後評估 93 名 75 到 95 歲者的認知功能，並檢查 14 名過世者的腦部。
+result: 概念密度與文法複雜度低，和晚年認知分數低有關，其中概念密度的關聯較強且一致。14 名過世者中，早年概念密度低的人都有阿茲海默症病理，概念密度高的人都沒有。
+limits: 腦部檢查只有 14 人，百分之百的分野很可能受小樣本影響。研究無法判斷早年語言能力是保護因素，還是大腦早期差異的表現；修女的生活方式也不同於一般人。
+evidence:
+  status: 尚未確認
+  reason: Riley 等人（2005）在同一修女研究中，也發現低概念密度與認知缺損、較嚴重的腦部病理有關。但兩者來自同一群參與者，仍需其他族群的獨立重現，因果解釋也未確定。
+  sources:
+    - { label: "Riley（2005）修女研究的後續分析", url: "https://doi.org/10.1016/j.neurobiolaging.2004.06.019" }
+exam: 常與認知儲備一起出現。可練習寫出同質樣本的優點（環境相近）與缺點（難以推論），並區分預測與因果。
+terms: [認知儲備, 阿茲海默症, 概念密度]
+difficulty: 核心
+readScope: 摘要

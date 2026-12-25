@@ -1,0 +1,23 @@
+subject: educational
+chapter: 2
+authors: Barrish, H. H., Saunders, M., & Wolf, M. M.
+year: 1969
+title: "Good Behavior Game: Effects of individual contingencies for group consequences on disruptive behavior in a classroom"
+venue: "Journal of Applied Behavior Analysis, 2(2), 119–124"
+doi: 10.1901/jaba.1969.2-119
+url: https://doi.org/10.1901/jaba.1969.2-119
+oneLine: "把守規矩變成分組遊戲，用全組的獎勵減少干擾行為。"
+question: "讓個人行為影響全組的後果，能不能減少離座與隨意講話？"
+method: "在一個普通四年級班級進行，結合反轉設計與多基準線設計。先測基準線，再把全班分成兩隊；任何人離座或隨意講話，就在黑板上替該隊記一點，可能使全隊失去特權。先在數學課實施，再推到閱讀課。"
+result: "團體後果成功套用到兩節課，離座與講話行為因此減少。特權都是教室裡現成的，例如多一點下課時間、先排隊吃午餐或星星貼紙。"
+limits: "只有一個班級，也沒有長期追蹤。團體後果可能引來同儕壓力，讓某些學生被責怪，實施時要特別留意。"
+evidence:
+  status: 獲支持
+  reason: "後續研究支持好行為遊戲能改善行為，但效果大小依研究設計而不同。單一個案研究的統合分析顯示明顯改善，隨機試驗的統合分析則只得到小到中小的效果。"
+  sources:
+    - { label: "Bowman-Perrott（2016）好行為遊戲單一個案研究統合分析", url: "https://doi.org/10.1177/1098300715592355" }
+    - { label: "Smith（2019）好行為遊戲隨機試驗統合分析", url: "https://doi.org/10.1177/0145445519878670" }
+exam: "常考它屬於「互賴型團體後效」：全組一起得到後果，標準看全組表現。也常考多基準線設計如何排除時間因素。"
+terms: [好行為遊戲, 團體後效, 多基準線設計]
+difficulty: 入門
+readScope: 摘要

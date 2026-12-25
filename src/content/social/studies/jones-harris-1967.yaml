@@ -1,0 +1,23 @@
+subject: social
+chapter: 3
+authors: Jones, E. E., & Harris, V. A.
+year: 1967
+title: "The attribution of attitudes"
+venue: "Journal of Experimental Social Psychology, 3(1), 1–24"
+doi: 10.1016/0022-1031(67)90034-0
+url: https://doi.org/10.1016/0022-1031(67)90034-0
+oneLine: 明知作者的立場是被指定的，讀者仍認為文章反映作者的真實態度。
+question: 知道一個人的行為受到情境限制時，觀察者還會從行為推論他的態度嗎？
+method: 實驗法。受試者閱讀支持或反對古巴領導人卡斯楚的文章，並得知作者的立場是自由選擇或被指定，再估計作者的真實態度。
+result: 自由選擇時，受試者用文章的立場推論態度，合乎預期。但立場被指定時，受試者仍認為寫支持文章的人比寫反對文章的人更支持卡斯楚，只是差距縮小。
+limits: 受試者是當時的美國大學生，主題又帶有冷戰背景。文章內容本身可能透露作者的投入程度，因此推論態度未必完全不合理。
+evidence:
+  status: 獲支持
+  reason: Bauman 與 Skitka（2010）用同類程序調查具全國代表性的美國成人，仍看到對應偏誤，但只有 53% 的人出現。Miyamoto 與 Kitayama（2002）則發現，文章幾乎沒有診斷價值時，日本受試者沒有這種偏誤，顯示它不是人人皆然。
+  sources:
+    - { label: "Bauman（2010）全國代表性樣本的對應偏誤", url: "https://doi.org/10.1080/01973533.2010.495654" }
+    - { label: "Miyamoto（2002）美日對應偏誤比較", url: "https://doi.org/10.1037/0022-3514.83.5.1239" }
+exam: 常考自變項（文章立場、有無選擇）與關鍵結果（無選擇時仍推論態度），以及它如何支持對應偏誤。
+terms: [對應偏誤, 態度歸因, 基本歸因謬誤]
+difficulty: 入門
+readScope: 書目

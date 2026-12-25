@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 9
+authors: Hviid, A., Hansen, J. V., Frisch, M., & Melbye, M.
+year: 2019
+title: "Measles, Mumps, Rubella Vaccination and Autism: A Nationwide Cohort Study"
+venue: "Annals of Internal Medicine, 170(8), 513–520"
+doi: 10.7326/m18-2101
+url: https://doi.org/10.7326/m18-2101
+oneLine: 追蹤 65 萬名丹麥兒童，接種 MMR 疫苗不會提高自閉症風險。
+question: 麻疹、腮腺炎、德國麻疹混合疫苗（MMR）會不會提高自閉症風險？高風險的孩子會不會例外？
+method: 全國世代研究。以丹麥人口登記資料追蹤 657,461 名兒童，比較接種與未接種者，並校正年齡、手足自閉症史等因素。
+result: 接種者相對於未接種者的自閉症風險比為 0.93（95% 信賴區間 0.85–1.02），沒有增加。有自閉症手足等高風險次群體，以及接種後的特定期間，也沒有發現風險上升。
+limits: 屬於觀察性研究，仍可能有未測量的干擾因素；研究也沒有逐一審閱個別病歷。
+evidence:
+  status: 獲支持
+  reason: Taylor 等人（2014）的統合分析納入超過 125 萬名兒童的世代資料，同樣沒有發現疫苗與自閉症有關。
+  sources:
+    - { label: "Taylor（2014）疫苗與自閉症統合分析", url: "https://doi.org/10.1016/j.vaccine.2014.04.085" }
+exam: 常考世代研究的邏輯與風險比的解讀，信賴區間包含 1 表示沒有顯著差異。也常用來說明「時間上先後發生」不等於因果。
+terms: [世代研究, 風險比, 自閉症類群障礙症]
+difficulty: 核心
+readScope: 摘要

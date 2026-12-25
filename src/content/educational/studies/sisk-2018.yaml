@@ -1,0 +1,23 @@
+subject: educational
+chapter: 7
+authors: Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., & Macnamara, B. N.
+year: 2018
+title: "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses"
+venue: "Psychological Science, 29(4), 549–571"
+doi: 10.1177/0956797617739704
+url: https://doi.org/10.1177/0956797617739704
+oneLine: 成長心態與成績的關聯、介入對成績的效果，平均都很弱。
+question: 成長心態與學業成就的關聯有多強？提升成長心態的介入能提高成績嗎？
+method: 兩項統合分析。第一項有 273 個效果量、共 365,915 人，檢驗心態與成績的關聯；第二項有 43 個效果量、共 57,155 人，檢驗介入對成績的影響。
+result: 兩項分析的整體效果都弱。部分結果顯示，低社經地位或學業上有風險的學生，可能從介入中獲益。
+limits: 平均值會掩蓋不同學生、學校與介入方式的差異。第一項分析處理的是相關，不能說明心態造成成績高低。
+evidence:
+  status: 獲支持
+  reason: Macnamara 與 Burgoyne（2023）納入更多研究，同樣得到很小的整體效果（d = 0.05），校正發表偏誤後不顯著。Burnette 等人（2023）則在目標族群且執行確實時估計為 d = 0.14，並強調效果差異很大。平均效果小的結論一致，是否值得針對特定學生推行仍有討論。
+  sources:
+    - { label: "Macnamara（2023）成長心態介入統合分析", url: "https://doi.org/10.1037/bul0000352" }
+    - { label: "Burnette（2023）成長心態介入統合分析", url: "https://doi.org/10.1037/bul0000368" }
+exam: 適合用來練習解讀統合分析，常考「關聯」與「介入效果」的區別，以及平均效果小不等於對每個人都沒有效果。
+terms: [統合分析, 成長心態, 效果量, 異質性]
+difficulty: 進階
+readScope: 摘要

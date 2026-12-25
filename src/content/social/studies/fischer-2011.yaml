@@ -1,0 +1,23 @@
+subject: social
+chapter: 9
+authors: Fischer, P., Krueger, J. I., Greitemeyer, T., Vogrincic, C., Kastenmüller, A., Frey, D., Heene, M., Wicher, M., & Kainbacher, M.
+year: 2011
+title: "The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies"
+venue: "Psychological Bulletin, 137(4), 517–537"
+doi: 10.1037/a0023304
+url: https://doi.org/10.1037/a0023304
+oneLine: 旁觀者效應確實存在，但在危險的緊急情況中會減弱。
+question: 旁觀者效應有多大？在危險程度、加害者是否在場等不同條件下，會不會改變？
+method: 統合分析。整合 1960 年代到 2010 年的旁觀者研究，共 105 個獨立效果量、超過 7,700 名受試者，並檢驗多種調節變項。
+result: 整體而言，他人在場會降低個人助人的可能，g = -0.35。若情境被視為危險、加害者在場，或介入的代價是身體上的，效果會減弱。旁觀者彼此認識，或能提供實際支援時，也會減弱。
+limits: 許多資料來自刻意安排的實驗情境，旁觀者常是被要求保持消極的同謀者。研究測的是個人的助人機會，不等於被害者最後有沒有得到幫助。
+evidence:
+  status: 獲支持
+  reason: 效應與其調節條件都有統合證據。Philpot 等人（2020）分析 219 起真實公共衝突的監視影像，約九成有至少一人介入，而且旁觀者越多，有人介入的機會越高。這補充了團體層次的結果，並未直接推翻個人層次的效應。
+  sources:
+    - { label: "Philpot（2020）跨國監視影像研究", url: "https://doi.org/10.1037/amp0000469" }
+    - { label: "Levine（2019）暴力防治中的旁觀者回顧", url: "https://doi.org/10.1111/sipr.12063" }
+exam: 常考旁觀者效應的調節變項，以及「個人助人機率」與「至少一人助人機率」的差別。
+terms: [旁觀者效應, 責任分散, 調節變項]
+difficulty: 核心
+readScope: 摘要

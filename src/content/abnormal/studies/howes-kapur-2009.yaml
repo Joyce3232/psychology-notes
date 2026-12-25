@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 6
+authors: Howes, O. D., & Kapur, S.
+year: 2009
+title: "The Dopamine Hypothesis of Schizophrenia: Version III—The Final Common Pathway"
+venue: "Schizophrenia Bulletin, 35(3), 549–562"
+doi: 10.1093/schbul/sbp006
+url: https://doi.org/10.1093/schbul/sbp006
+oneLine: 多種風險因素最後都匯集到紋狀體多巴胺過度活躍，引發精神病症狀。
+question: 多巴胺假說要怎麼修正，才能容納基因、環境與腦造影的新證據？
+method: 選擇性文獻回顧。作者整理神經化學造影、遺傳、環境風險、延伸表現型與動物研究五類證據，提出整合的新版假說。
+result: 作者主張，產科併發症、壓力與創傷、藥物使用和基因等風險，會共同使紋狀體突觸前的多巴胺功能升高，讓不重要的刺激顯得格外重要（異常顯著性），進而導致精神病症狀。現有藥物作用在這項異常的下游。
+limits: 屬於選擇性而非系統性回顧。假說主要解釋精神病症狀，對負性與認知症狀的說明較弱，也難以說明為何部分病人對多巴胺藥物反應不佳。
+evidence:
+  status: 有爭議
+  reason: 突觸前多巴胺功能升高得到 Howes 等人（2012）44 篇造影研究的統合分析支持；「各種風險都匯集到多巴胺」則仍有疑問。McCutcheon 等人（2020）指出，少有風險基因直接牽涉多巴胺系統，麩胺酸也可能扮演重要角色。
+  sources:
+    - { label: "Howes（2012）多巴胺造影研究統合分析", url: "https://doi.org/10.1001/archgenpsychiatry.2012.169" }
+    - { label: "McCutcheon（2020）多巴胺與麩胺酸回顧", url: "https://doi.org/10.1002/wps.20693" }
+exam: 常考三個版本的演變：整體過多、皮質下過多而前額葉不足、突觸前功能升高的最後共同路徑。
+terms: [多巴胺假說, 異常顯著性, 紋狀體]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 1
+authors: Szasz, T. S.
+year: 1960
+title: "The myth of mental illness"
+venue: "American Psychologist, 15(2), 113–118"
+doi: 10.1037/h0046535
+url: https://doi.org/10.1037/h0046535
+oneLine: 主張「心理疾病」是比喻，把生活難題說成疾病會掩蓋價值判斷。
+question: 「心理疾病」和身體疾病是同一種東西嗎？使用這個詞有什麼後果？
+method: 概念與哲學論證，沒有收集實證資料。Szasz 比較身體疾病與所謂心理疾病的判斷標準，分析診斷背後的社會規範。
+result: Szasz 認為，身體疾病以身體結構與功能的偏差來判斷，心理疾病則以心理社會、倫理與法律規範來判斷。因此他把後者看成「生活中的難題」，反對用醫學語言包裝價值衝突。
+limits: 論證建立在很窄的「疾病」定義上，許多身體疾病也曾經或仍然只靠症狀認定。它也難以處理嚴重受苦、需要治療的人；否認「疾病」這個詞，不等於否認痛苦存在。
+evidence:
+  status: 有爭議
+  reason: 這是概念立場，無法用單一實驗證實。Benning（2016）逐一檢討其三大主題：心理疾病不存在、個人責任不受影響，以及診斷的政治性質，顯示這些主張至今仍受討論與批評。
+  sources:
+    - { label: "Benning（2016）Szasz 主要觀點的批判回顧", url: "https://doi.org/10.1192/pb.bp.115.053249" }
+exam: 常考 Szasz 的核心比喻「生活中的難題」，以及和 Wakefield 混合論的比較。注意他反對的是疾病概念，沒有否認人會受苦。
+terms: [反精神醫學, 心理疾患, 價值判斷]
+difficulty: 核心
+readScope: 書目

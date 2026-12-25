@@ -1,0 +1,23 @@
+subject: general
+chapter: 9
+authors: Flynn, J. R.
+year: 1987
+title: "Massive IQ gains in 14 nations: What IQ tests really measure"
+venue: "Psychological Bulletin, 101(2), 171–191"
+doi: 10.1037/0033-2909.101.2.171
+url: https://doi.org/10.1037/0033-2909.101.2.171
+oneLine: 只隔一個世代，14 國的智力測驗分數就大幅上升。
+question: 不同世代的智力測驗分數有沒有變化？如果有，測驗究竟在測什麼？
+method: 整理 14 個國家不同世代的智力測驗資料，比較分數的變化。
+result: 一個世代的增幅介於 5 到 25 分，有些最大的增幅出現在減少文化影響的測驗與流體智力測驗。Flynn 認為，強大的環境因素造成了上升，並主張測驗測到的是與智力有關、但因果連結較弱的東西。
+limits: 各國資料的抽樣與測驗不同。分數上升不等於整體智力同幅上升，原因也無法由這些資料直接確定。期刊其後刊登過本文的更正。
+evidence:
+  status: 獲支持
+  reason: Pietschnig 與 Voracek（2015）統合 31 國資料，確認長期的上升，但近幾十年增幅趨緩。Bratsberg 與 Rogeberg（2018）在挪威資料中看到先升後降，並指出兩者都能由同一家庭內的差異重現。分數上升的意義與原因仍在討論。
+  sources:
+    - { label: "Pietschnig（2015）百年智力分數上升的統合分析", url: "https://doi.org/10.1177/1745691615577701" }
+    - { label: "Bratsberg（2018）挪威弗林效應的上升與反轉", url: "https://doi.org/10.1073/pnas.1718793115" }
+exam: 常考弗林效應的定義、為何支持環境的影響，以及測驗常模為何需要更新。
+terms: [弗林效應, 常模, 流體智力]
+difficulty: 核心
+readScope: 摘要

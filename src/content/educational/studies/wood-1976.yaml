@@ -1,0 +1,22 @@
+subject: educational
+chapter: 4
+authors: Wood, D., Bruner, J. S., & Ross, G.
+year: 1976
+title: "The role of tutoring in problem solving"
+venue: "Journal of Child Psychology and Psychiatry, 17(2), 89–100"
+doi: 10.1111/j.1469-7610.1976.tb00381.x
+url: https://doi.org/10.1111/j.1469-7610.1976.tb00381.x
+oneLine: "「鷹架」一詞的經典出處：大人如何幫孩子完成還做不到的事。"
+question: "成人在一對一指導時做了哪些事，讓幼兒解決原本無法獨力解決的問題？"
+method: "觀察研究。一位指導者帶領 3 到 5 歲的幼兒，把積木組成金字塔。指導者先讓孩子嘗試，再依孩子的表現決定要示範、提示或退後，研究者記錄雙方的互動。"
+result: "指導的方式隨年齡與孩子的表現而變。作者把協助整理成六種功能：引起興趣、簡化任務、維持方向、指出關鍵特徵、控制挫折、示範。"
+limits: "只使用一種積木作業，重點在描述互動，不是比較有無鷹架的成效。一對一情境也很難直接搬到一個老師面對全班的教室。"
+evidence:
+  status: 獲支持
+  reason: "van de Pol 等人（2010）回顧十年研究，把隨機應變、逐步撤除與責任轉移列為鷹架的核心特徵，並指出現有成效研究顯示鷹架有效。不過成效研究數量少，測量也是一大難題。"
+  sources:
+    - { label: "van de Pol（2010）鷹架研究十年回顧", url: "https://doi.org/10.1007/s10648-010-9127-6" }
+exam: "常考鷹架的六種功能與「逐步撤除」。注意「鷹架」由 Wood、Bruner 與 Ross 提出，不是 Vygotsky 自己的用語。"
+terms: [鷹架, 近側發展區, 逐步撤除]
+difficulty: 核心
+readScope: 書目

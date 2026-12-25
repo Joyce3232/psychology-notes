@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 1
+authors: Engel, G. L.
+year: 1977
+title: "The Need for a New Medical Model: A Challenge for Biomedicine"
+venue: "Science, 196(4286), 129–136"
+doi: 10.1126/science.847460
+url: https://doi.org/10.1126/science.847460
+oneLine: 疾病不能只看生物因素，還要納入心理與社會。
+question: 當時主流的生物醫學模式，足以理解疾病與照顧病人嗎？
+method: 理論性文章。Engel 檢討生物醫學模式的限制，提出替代架構，沒有進行實驗。
+result: 他認為主流模式沒有替疾病的社會、心理與行為面向留下位置，因此提出生物心理社會模式，作為研究、教學與實際照護的藍圖。
+limits: 這是架構而非可直接否證的理論，沒有指明各層因素如何互動、何時哪個較重要。
+evidence:
+  status: 有爭議
+  reason: 模式已廣泛影響臨床教育。Borrell-Carrió 等人（2004）認為它的價值在引導照護，但不是新的科學定律；Ghaemi（2009）則批評它已流於什麼都納入的折衷主義。
+  sources:
+    - { label: "Borrell-Carrió（2004）提出 25 年後的檢討與辯護", url: "https://doi.org/10.1370/afm.245" }
+    - { label: "Ghaemi（2009）對模式的批評", url: "https://doi.org/10.1192/bjp.bp.109.063859" }
+exam: 常考三個層面的名稱，並要求套用到個案。申論可補上批評：缺少加權規則，容易流於清單。
+terms: [生物心理社會模式, 生物醫學模式, 折衷主義]
+difficulty: 入門
+readScope: 摘要

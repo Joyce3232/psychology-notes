@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 5
+authors: Steadman, H. J., Mulvey, E. P., Monahan, J., Robbins, P. C., Appelbaum, P. S., Grisso, T., Roth, L. H., & Silver, E.
+year: 1998
+title: "Violence by People Discharged From Acute Psychiatric Inpatient Facilities and by Others in the Same Neighborhoods"
+venue: "Archives of General Psychiatry, 55(5), 393–401"
+doi: 10.1001/archpsyc.55.5.393
+url: https://doi.org/10.1001/archpsyc.55.5.393
+oneLine: 沒有物質濫用症狀時，出院病人的暴力比率和鄰居沒有顯著差別。
+question: 精神科出院病人是否比住在同一社區的其他人更暴力？
+method: 追蹤研究。1,136 名 18 到 40 歲的急性精神科出院病人，出院後一年內每 10 週評估一次暴力，並參考知情者、警方與醫院紀錄。其中一個地點另訪問 519 名同社區居民作比較，回報過去 10 週的暴力。
+result: 在沒有物質濫用症狀的人當中，病人與鄰居的暴力盛行率沒有顯著差異。物質濫用症狀在兩組都明顯提高暴力比率，而病人中有這類症狀的比例較高。暴力對象多為家人朋友，且多發生在家中。
+limits: 只有一個地點有鄰居對照組，且對照組只訪問一次。參與者是 18 到 40 歲的急性住院者，不能代表所有心理疾患患者。
+evidence:
+  status: 獲支持
+  reason: Elbogen 與 Johnson（2009）用全美代表性樣本，也發現重大心理疾患本身不能獨立預測日後暴力。但 Fazel 等人（2009）發現精神病性疾患在沒有物質濫用時風險仍略高，合併物質濫用時才大幅升高，兩者結論並不完全相同。
+  sources:
+    - { label: "Elbogen 與 Johnson（2009）暴力與心理疾患縱貫研究", url: "https://doi.org/10.1001/archgenpsychiatry.2008.537" }
+    - { label: "Fazel 等人（2009）思覺失調症與暴力統合分析", url: "https://doi.org/10.1371/journal.pmed.1000120" }
+exam: 常考對照組為何要選同一社區的居民（控制環境因素），以及物質濫用在其中的角色。
+terms: [對照組, 物質濫用, 污名]
+difficulty: 核心
+readScope: 摘要

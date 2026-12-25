@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 1
+authors: Sameroff, A.
+year: 2010
+title: "A Unified Theory of Development: A Dialectic Integration of Nature and Nurture"
+venue: "Child Development, 81(1), 6–22"
+doi: 10.1111/j.1467-8624.2009.01378.x
+url: https://doi.org/10.1111/j.1467-8624.2009.01378.x
+oneLine: 先天與後天會互相塑造，不必選邊站。
+question: 能不能用一個架構，整合先天與後天對發展的影響？
+method: 理論性文章。作者回顧先天論與後天論在發展科學中輪流占上風的歷史，再用辯證的觀點說明個人與脈絡如何互相連結。
+result: 作者提出一個統合理論，把個人改變、脈絡、調節與表徵四種發展模式放在一起，用來解釋個體差異與發展軌跡。
+limits: 理論涵蓋的層面很多，提供的是整合方向，沒有給出可以直接計算的預測。要實際檢驗，需要長期而且同時測量個人與環境的資料。
+evidence:
+  status: 尚未確認
+  reason: 「基因與環境相互依賴」有研究支持，例如 Meaney（2010）回顧早期照顧如何影響基因表現；但這只支持理論的一部分，四種模式的整體架構仍缺少直接檢驗。
+  sources:
+    - { label: "Meaney（2010）表觀遺傳與基因環境交互作用回顧", url: "https://doi.org/10.1111/j.1467-8624.2009.01381.x" }
+exam: 適合用在「先天與後天」的申論題，說明兩者如何隨時間互相影響，並避免只寫「各占一半」。
+terms: [先天與後天, 交流模式, 發展軌跡]
+difficulty: 進階
+readScope: 摘要

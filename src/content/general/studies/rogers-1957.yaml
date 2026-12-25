@@ -1,0 +1,23 @@
+subject: general
+chapter: 1
+authors: "Rogers, C. R."
+year: 1957
+title: "The necessary and sufficient conditions of therapeutic personality change"
+venue: "Journal of Consulting Psychology, 21(2), 95–103"
+doi: "10.1037/h0045357"
+url: "https://doi.org/10.1037/h0045357"
+oneLine: "Rogers 提出：治療關係本身具備某些條件，就能帶來改變。"
+question: "哪些心理條件對建設性的人格改變既是必要的，也是充分的？"
+method: "理論文章。Rogers 從自己多年的心理治療經驗整理出可以定義、可以檢驗的條件，沒有在文中進行實驗。"
+result: "他認為關鍵在治療關係，特別是治療者的真誠一致、無條件正向關懷與同理的了解，而且當事人至少要能感受到後兩者。"
+limits: "條件來自臨床經驗的歸納。「必要且充分」是很強的主張：只要有人缺少某條件仍改善，或具備條件卻沒有改善，就會受到挑戰。"
+evidence:
+  status: 有爭議
+  reason: "治療關係的重要性獲得支持：Elliott 等人（2018）的統合分析發現，治療者同理與治療成效有中等程度的正相關。但相關不能證明因果，也不能證明這些條件已經「充分」。Wampold（2015）則支持同理等共同因素對療效的重要性。"
+  sources:
+    - { label: "Elliott（2018）同理與治療成效統合分析", url: "https://doi.org/10.1037/pst0000175" }
+    - { label: "Wampold（2015）心理治療共同因素回顧", url: "https://doi.org/10.1002/wps.20238" }
+exam: "常考三項治療者條件的名稱與意義，也常考「必要」和「充分」的差別。"
+terms: [人本主義, 無條件正向關懷, 同理心, 真誠一致]
+difficulty: 入門
+readScope: 書目

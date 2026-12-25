@@ -1,0 +1,22 @@
+subject: educational
+chapter: 1
+authors: Hattie, J., & Timperley, H.
+year: 2007
+title: "The Power of Feedback"
+venue: "Review of Educational Research, 77(1), 81–112"
+doi: 10.3102/003465430298487
+url: https://doi.org/10.3102/003465430298487
+oneLine: "回饋的影響很大，但給錯方式也可能有反效果。"
+question: "回饋對學習的影響有多大？什麼樣的回饋才有效？"
+method: "概念分析加上文獻回顧。作者先釐清回饋的意義，再整理回饋影響學習與成就的證據，最後提出一個說明有效回饋的模式。"
+result: "回饋是影響學習的重要因素之一，不過效果可能為正，也可能為負，要看回饋的類型與給法。作者也討論了給回饋的時機，以及正向與負向回饋的作用。"
+limits: "文章整合許多不同類型的回饋研究，平均值會掩蓋很大的差異。不能只憑「回饋有效」就推論任何評語或分數都有幫助。"
+evidence:
+  status: 獲支持
+  reason: "Wisniewski 等人（2020）統合 435 篇研究，得到中等的平均效果（d = 0.48），也發現研究間差異很大，回饋所含的資訊內容是重要的影響因素。這支持「回饋有效但要看類型」的主張。"
+  sources:
+    - { label: "Wisniewski（2020）教育回饋統合分析", url: "https://doi.org/10.3389/fpsyg.2019.03087" }
+exam: "常考三個回饋問題（要去哪裡、現在如何、下一步是什麼）與四個層次（作業、歷程、自我調整、自我）。只稱讚「你好聰明」屬於自我層次，通常對學習幫助較小。"
+terms: [回饋, 形成性評量, 自我調整]
+difficulty: 入門
+readScope: 摘要

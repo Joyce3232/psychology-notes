@@ -1,0 +1,23 @@
+subject: general
+chapter: 5
+authors: "Aserinsky, E., & Kleitman, N."
+year: 1953
+title: "Regularly occurring periods of eye motility, and concomitant phenomena, during sleep"
+venue: "Science, 118(3062), 273–274"
+doi: "10.1126/science.118.3062.273"
+url: "https://doi.org/10.1126/science.118.3062.273"
+oneLine: "睡眠中會規律出現眼球快速轉動的時段，而且與作夢有關。"
+question: "人在睡眠中的眼球活動有沒有規律？它與作夢有什麼關係？"
+method: "睡眠實驗室觀察。研究者整夜記錄睡眠者的眼球活動與其他生理訊號，並在有或沒有眼動時叫醒他們，詢問是否作夢。"
+result: "睡眠中會反覆出現快速眼動的時段。在這些時段被叫醒的人，較常報告正在作夢；其他時段則較少。"
+limits: "作夢只能靠醒來後的口頭報告得知，報告可能不完整。眼動與作夢相關，不等於兩者是同一件事。"
+evidence:
+  status: 獲支持
+  reason: "Dement 與 Kleitman（1957）說明，快速眼動與夢境回憶的關係在後續研究中得到確認，並做了更嚴格的檢驗。但 Nielsen（2000）回顧指出，從 NREM 睡眠叫醒時，平均也約有 50% 會報告心理活動。"
+  sources:
+    - { label: "Dement（1957）眼動與作夢關係的檢驗", url: "https://doi.org/10.1037/h0048189" }
+    - { label: "Nielsen（2000）REM 與 NREM 睡眠的心理活動回顧", url: "https://doi.org/10.1017/s0140525x0000399x" }
+exam: "常考 REM 睡眠的發現方法，以及「REM 等於作夢」為何過度簡化。"
+terms: [快速眼動睡眠, 睡眠階段, 夢]
+difficulty: 入門
+readScope: 書目

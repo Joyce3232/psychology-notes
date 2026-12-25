@@ -1,0 +1,23 @@
+subject: general
+chapter: 15
+authors: Caspi, A., Sugden, K., Moffitt, T. E., Taylor, A., Craig, I. W., Harrington, H., McClay, J., Mill, J., Martin, J., Braithwaite, A., & Poulton, R.
+year: 2003
+title: "Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene"
+venue: "Science, 301(5631), 386–389"
+doi: 10.1126/science.1083968
+url: https://doi.org/10.1126/science.1083968
+oneLine: 曾被視為基因與環境交互作用的代表，後來卻無法穩定重現。
+question: 為什麼同樣遇到壓力，有些人會憂鬱，有些人不會？血清素轉運體基因是不是原因之一？
+method: 前瞻性縱貫研究。追蹤一個具代表性的出生世代，比較 5-HTT 基因不同型的人，在經歷壓力生活事件後的憂鬱情形。
+result: 論文報告，帶有一或兩個短型等位基因的人，遇到壓力事件後，憂鬱症狀、憂鬱診斷與自殺相關狀況都多於兩個長型的人。作者解釋為基因調節了壓力的影響。
+limits: 基因型無法隨機分派。單一候選基因的作用通常很小，早期樣本要偵測交互作用並不容易，容易得到偽陽性。
+evidence:
+  status: 重現不佳
+  reason: Risch 等人（2009）整合 14 項研究，沒有發現該基因與壓力的交互作用，但壓力事件本身和憂鬱有關。Border 等人（2019）用大型樣本檢驗 18 個候選基因，也沒有找到清楚證據。失敗的是這個特定基因的假說，並非遺傳或環境的影響。
+  sources:
+    - { label: "Risch（2009）統合分析", url: "https://doi.org/10.1001/jama.2009.878" }
+    - { label: "Border（2019）大型樣本檢驗", url: "https://doi.org/10.1176/appi.ajp.2018.18070881" }
+exam: 舊題常用它說明基因與環境的交互作用。概念可以談，例子要註明後來重現不佳。
+terms: [基因環境交互作用, 候選基因, 素質壓力模式]
+difficulty: 進階
+readScope: 摘要

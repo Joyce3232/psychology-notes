@@ -1,0 +1,23 @@
+subject: social
+chapter: 7
+authors: Zajonc, R. B.
+year: 1965
+title: "Social Facilitation: A solution is suggested for an old unresolved social psychological problem"
+venue: "Science, 149(3681), 269–274"
+doi: 10.1126/science.149.3681.269
+url: https://doi.org/10.1126/science.149.3681.269
+oneLine: 有人在場會強化優勢反應，所以熟的更順、生的更糟。
+question: 為什麼有些研究發現他人在場會提高表現，有些卻發現會降低表現？
+method: 理論性回顧。Zajonc 重新整理早期以人和動物進行的觀眾與共同行動研究，用驅力理論的概念解釋互相矛盾的結果。這不是一個單獨的實驗。
+result: Zajonc 主張，他人在場會提高喚起，使人更容易做出優勢反應。作業簡單或熟練時，優勢反應多半正確，表現變好；作業困難或生疏時，優勢反應常是錯的，表現變差。
+limits: 「單純在場就夠了」受到挑戰，其他學者認為評價擔憂或分心也很重要。實際效果通常不大，喚起也不是每次都會升高。
+evidence:
+  status: 有爭議
+  reason: Bond 與 Titus（1983）整合 241 項研究，發現他人在場會加快簡單作業、減慢並降低複雜作業的表現，但效果小，只有做複雜作業時生理喚起才升高。Halfmann 等人（2020）重現著名的蟑螂實驗時，只得到抑制，沒有得到助長。
+  sources:
+    - { label: "Bond（1983）241 項研究的統合分析", url: "https://doi.org/10.1037/0033-2909.94.2.265" }
+    - { label: "Halfmann（2020）蟑螂實驗的預先註冊重現", url: "https://doi.org/10.1177/0956797620902101" }
+exam: 必考「優勢反應」一詞，以及作業難度如何決定助長或抑制。常用新手與熟手在觀眾面前的表現出情境題。
+terms: [社會助長, 優勢反應, 喚起]
+difficulty: 核心
+readScope: 書目

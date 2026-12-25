@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 10
+authors: Andrews, D. A., Zinger, I., Hoge, R. D., Bonta, J., Gendreau, P., & Cullen, F. T.
+year: 1990
+title: "Does Correctional Treatment Work? A Clinically Relevant and Psychologically Informed Meta-Analysis"
+venue: "Criminology, 28(3), 369–404"
+doi: 10.1111/j.1745-9125.1990.tb01330.x
+url: https://doi.org/10.1111/j.1745-9125.1990.tb01330.x
+oneLine: 矯治有沒有效，要看是否對準風險、需求與學習方式。
+question: 符合心理學原則的矯治，是否比單純處罰或不適當的服務更能降低再犯？
+method: 統合分析，從少年與成人矯治研究取得 154 個效果值（phi 係數），依是否符合風險、需求、回應三原則，分類比較。
+result: 適當的矯治服務平均效果為 0.30，未能歸類的服務為 0.13，不適當的服務為 −0.06，只有刑事制裁而無服務為 −0.07。效果在少年與成人、隨機與非隨機研究中都出現，但在機構內較弱。
+limits: 研究者自己判斷哪些方案「適當」，分類可能受理論立場影響。作者也是相關理論的提倡者。原始研究的品質不一。
+evidence:
+  status: 有爭議
+  reason: Lipsey（2009）也發現治療取向、服務高風險對象與執行品質和較好的成效有關。但 Fazel 等人（2024）檢視 26 項統合分析後，認為三原則的支持程度不一致，整體證據品質不佳，且可能有作者偏誤。
+  sources:
+    - { label: "Lipsey（2009）少年矯治有效因素", url: "https://doi.org/10.1080/15564880802612573" }
+    - { label: "Fazel（2024）RNR 模式傘狀回顧", url: "https://doi.org/10.1016/j.jcrimjus.2024.102197" }
+exam: 必考 RNR 三原則，並能用案例配對。記得結果的方向：純制裁的平均效果略為負向，表示再犯沒有減少。
+terms: [風險原則, 需求原則, 回應原則, 犯因性需求]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: social
+chapter: 5
+authors: Vaidis, D. C., Sleegers, W. W. A., van Leeuwen, F., DeMarree, K. G., Sætrevik, B., et al.
+year: 2024
+title: "A Multilab Replication of the Induced-Compliance Paradigm of Cognitive Dissonance"
+venue: "Advances in Methods and Practices in Psychological Science, 7(1)"
+doi: 10.1177/25152459231213375
+url: https://doi.org/10.1177/25152459231213375
+oneLine: 近五千人的合作重現，沒有找到認知失調最關鍵的「選擇自由」效果。
+question: 自由選擇寫反態度文章的人，是否真的比沒有選擇的人改變更多態度？
+method: 多實驗室重現，參考 Croyle 與 Cooper 的實驗一設計。19 個國家、39 個實驗室的 4,898 人，分別在高選擇下寫反態度文章、低選擇下寫反態度文章，或高選擇下寫中性文章。
+result: 高選擇與低選擇兩組的態度沒有顯著差異，核心假設未獲支持。但寫反態度文章的人，和寫中性文章的人相比，態度有顯著差異。結果不受資料排除方式、實驗室差異與態度測量方式影響。
+limits: 檢驗的是誘導順從中的一種程序，不能代表努力辯護、自由選擇等其他程序。選擇感與失調感受是否操弄得足夠強，也值得討論。
+evidence:
+  status: 有爭議
+  reason: Pauer 等人（2024）重新分析同一批資料，改用受試者自己回報的選擇感，發現只有自覺選擇自由高的人，寫反態度文章後態度才跟著改變。這符合原始理論，但屬於事後的相關分析，不能取代隨機操弄的結果。因此爭論在於「選擇不重要」，還是「操弄沒有真正改變選擇感」。
+  sources:
+    - { label: "Pauer（2024）同批資料的選擇感再分析", url: "https://doi.org/10.1177/25152459241265002" }
+exam: 適合用來更新認知失調的申論：先說明 1959 年的發現，再指出「選擇」的效果沒有重現，並避免推論整個理論已被推翻。
+terms: [多實驗室重現, 誘導順從, 選擇自由]
+difficulty: 進階
+readScope: 摘要

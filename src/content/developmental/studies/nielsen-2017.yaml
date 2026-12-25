@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 1
+authors: Nielsen, M., Haun, D., Kärtner, J., & Legare, C. H.
+year: 2017
+title: "The persistent sampling bias in developmental psychology: A call to action"
+venue: "Journal of Experimental Child Psychology, 162, 31–38"
+doi: 10.1016/j.jecp.2017.04.017
+url: https://doi.org/10.1016/j.jecp.2017.04.017
+oneLine: 多數兒童發展研究，其實只研究了世界上一小部分的兒童。
+question: 發展心理學的研究樣本，能代表全世界的兒童嗎？
+method: 檢視高影響係數發展心理學期刊所刊登論文的樣本來源，並討論對理論與知識傳播的影響。
+result: 論文資料嚴重偏向 WEIRD 人口，也就是西方、受過教育、工業化、富裕、民主社會的人。學界長期依賴便利取樣，看不出明顯轉向多元樣本。
+limits: 只檢視部分高影響係數期刊，未必反映其他語言或地區性期刊。樣本偏誤也不代表每個既有發現都是錯的，仍需逐一檢驗能否推論到其他文化。
+evidence:
+  status: 獲支持
+  reason: Singh 等人（2023）分析四種期刊在 2011 至 2022 年間的 1,682 篇嬰兒研究，發現社會人口資料經常漏報，有報告的則持續偏向北美與西歐的白人嬰兒。
+  sources:
+    - { label: "Singh（2023）嬰兒研究樣本代表性分析", url: "https://doi.org/10.1111/infa.12545" }
+    - { label: "Moriguchi（2021）發展科學的參與者與作者來源分析", url: "https://doi.org/10.1002/icd.2256" }
+exam: 常考 WEIRD 的意義、便利取樣與外在效度。看到「所有兒童都會……」的結論時，可用本研究提出質疑。
+terms: [WEIRD 樣本, 便利取樣, 外在效度]
+difficulty: 入門
+readScope: 摘要

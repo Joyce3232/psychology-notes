@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 9
+authors: Marcia, J. E.
+year: 1966
+title: "Development and validation of ego-identity status"
+venue: "Journal of Personality and Social Psychology, 3(5), 551–558"
+doi: 10.1037/h0023281
+url: https://doi.org/10.1037/h0023281
+oneLine: 用「探索」與「承諾」兩個標準，把認同發展變成可以測量的四種狀態。
+question: Erikson 所說的認同危機，能不能用可操作的標準加以分類與驗證？
+method: 訪談與測驗研究。訪談 86 名大學男生在職業與意識形態上是否經歷危機、是否作出承諾，分為四種認同狀態，再比較他們在壓力作業、目標設定、權威態度與自尊上的表現。
+result: 認同程度較高者，在有壓力的概念作業中表現最好。遵從父母期望的一群（早閉）設定過高的目標，也較認同權威式價值。自尊操弄則未能區分各狀態。
+limits: 樣本全為大學男生，職業與意識形態也只涵蓋部分認同領域。一次訪談只能看到當時狀態，不能說明每個人依固定順序改變。
+evidence:
+  status: 獲支持
+  reason: Kroger 等人（2009）的統合分析顯示，縱貫追蹤中往成熟方向改變的人（.36）多於倒退者（.15），支持架構的發展意義；但約半數維持不變，許多人到青年期仍未達成。
+  sources:
+    - { label: "Kroger（2009）認同狀態改變統合分析", url: "https://doi.org/10.1016/j.adolescence.2009.11.002" }
+exam: 必考用探索與承諾判斷四種狀態。最容易錯的是把早閉當成達成，或把延期當成迷失。
+terms: [自我認同, 認同早閉, 認同延期]
+difficulty: 核心
+readScope: 摘要

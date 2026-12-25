@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 6
+authors: Nelson, C. A., Zeanah, C. H., Fox, N. A., Marshall, P. J., Smyke, A. T., & Guthrie, D.
+year: 2007
+title: "Cognitive Recovery in Socially Deprived Young Children: The Bucharest Early Intervention Project"
+venue: "Science, 318(5858), 1937–1940"
+doi: 10.1126/science.1143921
+url: https://doi.org/10.1126/science.1143921
+oneLine: 機構中的幼兒搬進寄養家庭後，認知表現改善，越早安置越好。
+question: 早期在機構中受到社會剝奪的幼兒，改由寄養家庭照顧後，認知發展能否恢復？
+method: 隨機對照試驗。住在機構的幼兒被隨機分配為繼續機構照顧或安置到寄養家庭，並與從未住過機構的兒童比較，認知發展追蹤到 54 個月大。
+result: 留在機構的兒童，認知表現明顯低於寄養組與從未住機構的兒童。寄養組在 42 與 54 個月時的改善，以最早安置的兒童最明顯。
+limits: 安置年齡並非隨機分配，敏感期的推論因此較弱。結果來自特定時期的機構環境，不能直接推論到所有托育或安置服務；讓部分兒童留在機構也引發研究倫理討論。
+evidence:
+  status: 獲支持
+  reason: 同一批參與者追蹤到 18 歲時，寄養組智力仍較高（Humphreys 等人，2022）。但 Wade 等人（2019）發現，部分注意與執行功能的落差持續到青少年期，復原並不完整。
+  sources:
+    - { label: "Humphreys（2022）寄養介入追蹤至 18 歲", url: "https://doi.org/10.1073/pnas.2119318119" }
+    - { label: "Wade（2019）記憶與執行功能追蹤到 16 歲", url: "https://doi.org/10.1073/pnas.1809145116" }
+exam: 常考隨機分配為何能支持因果推論，以及「越早安置越好」如何支持敏感期。申論可加上弱勢兒童研究的倫理。
+terms: [早期剝奪, 敏感期, 隨機對照試驗]
+difficulty: 進階
+readScope: 摘要

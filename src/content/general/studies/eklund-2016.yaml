@@ -1,0 +1,23 @@
+subject: general
+chapter: 3
+authors: "Eklund, A., Nichols, T. E., & Knutsson, H."
+year: 2016
+title: "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates"
+venue: "Proceedings of the National Academy of Sciences, 113(28), 7900–7905"
+doi: "10.1073/pnas.1602413113"
+url: "https://doi.org/10.1073/pnas.1602413113"
+oneLine: "常用的 fMRI 統計方法，可能把雜訊判定成腦區活化。"
+question: "常用的 fMRI 分析軟體，實際的偽陽性率真的有控制在 5% 嗎？"
+method: "用真實的靜息態資料進行共 300 萬次隨機的組別分析。因為資料中沒有真正的任務效果，「顯著」結果就能用來估計偽陽性率。比較對象是 SPM、FSL、AFNI 三套軟體與一種無母數排列檢定。"
+result: "有母數方法在逐一體素的推論上偏保守，但在團塊（cluster）推論上，偽陽性率無法維持在設定的 5%。主要原因是空間自相關不符合假設的形狀。排列檢定在兩種推論上都接近設定值。"
+limits: "問題集中在特定的團塊推論做法，不能解讀成「所有 fMRI 研究都不可信」。作者後來發表更正，刪除了原先「約 40,000 篇研究受質疑」的說法，改為「一些」研究，並說明結論不變。"
+evidence:
+  status: 有爭議
+  reason: "偽陽性率偏高的問題受到承認，嚴重程度則有爭論。AFNI 的開發團隊 Cox 等人（2017）承認有膨脹現象，但認為原文強調最壞情況，誇大了問題，並提出改良方法。"
+  sources:
+    - { label: "Cox（2017）AFNI 團隊的回應與改良", url: "https://doi.org/10.1089/brain.2016.0475" }
+    - { label: "Eklund（2016）原文更正", url: "https://doi.org/10.1073/pnas.1612033113" }
+exam: "適合連結第 2 章的偽陽性與多重比較，說明彩色腦圖是統計結果，不是腦部的直接照片。"
+terms: [功能性磁振造影, 偽陽性, 多重比較]
+difficulty: 進階
+readScope: 摘要

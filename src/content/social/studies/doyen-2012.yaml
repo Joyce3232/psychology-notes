@@ -1,0 +1,22 @@
+subject: social
+chapter: 2
+authors: Doyen, S., Klein, O., Pichon, C.-L., & Cleeremans, A.
+year: 2012
+title: "Behavioral Priming: It's All in the Mind, but Whose Mind?"
+venue: "PLOS ONE, 7(1), e29081"
+doi: 10.1371/journal.pone.0029081
+url: https://doi.org/10.1371/journal.pone.0029081
+oneLine: 走路變慢的促發效果，只在實驗者相信會變慢時出現。
+question: 接觸老年刻板印象後走路變慢的結果能重現嗎？實驗者的預期扮演什麼角色？
+method: 兩個實驗。第一個用自動計時與比原研究更大的樣本重做。第二個操弄實驗者的信念，讓一半的實驗者以為受試者被促發後會走得較慢，另一半以為相反。
+result: 第一個實驗沒有出現促發效果。第二個實驗中，只有在實驗者相信受試者會變慢時，才觀察到走路速度的差異。事後詢問也顯示，受試者可能察覺了促發的內容。
+limits: 研究只針對一種促發與一種行為，不能推論所有促發都無效。作者自己也認為，促發可能存在，只是運作機制和原本設想的不同。
+evidence:
+  status: 獲支持
+  reason: Gilder 與 Heerey（2018）在另一種社會促發作業中也發現，改變受試者行為的是實驗者的信念，不是促發條件，支持「實驗者預期會混淆促發研究」的主張。
+  sources:
+    - { label: "Gilder（2018）實驗者信念與社會促發", url: "https://doi.org/10.1177/0956797617737128" }
+exam: 可用來說明雙盲程序、實驗者期望效應與直接重現的重要性，也常與 Bargh 等人（1996）對照出題。
+terms: [實驗者期望效應, 直接重現, 雙盲程序]
+difficulty: 核心
+readScope: 摘要

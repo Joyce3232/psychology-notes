@@ -1,0 +1,24 @@
+subject: general
+chapter: 6
+authors: Watson, J. B., & Rayner, R.
+year: 1920
+title: "Conditioned emotional reactions"
+venue: "Journal of Experimental Psychology, 3(1), 1–14"
+doi: 10.1037/h0069608
+url: https://doi.org/10.1037/h0069608
+oneLine: 用一名嬰兒示範恐懼可以經由配對學來，也成為研究倫理的反面教材。
+question: 嬰兒原本不怕的東西，能不能透過制約變成害怕的對象？
+method: 單一個案的示範。研究者從一名男嬰約 11 個月大起，把他原本不怕的白老鼠與突然的巨大聲響配對，再觀察他對老鼠及其他毛茸茸物品的反應。
+result: 研究者報告，嬰兒後來看到白老鼠就出現害怕的反應，並認為恐懼也擴及其他相似物品。他們以此主張，複雜的情緒可由少數基本情緒經制約擴展而來。
+limits: 只有一名受試者，沒有對照組，反應靠研究者主觀判斷。研究刻意引發嬰兒恐懼且未加以消除，今天無法通過倫理審查。
+evidence:
+  status: 有爭議
+  reason: 恐懼會經由制約形成並類化，有其他人類研究支持；但 Harris（1979）指出，本研究的內容在後來的轉述中屢遭扭曲。嬰兒的真實身分也有不同說法，Powell 等人（2014）提出與先前不同的人選。
+  sources:
+    - { label: "Harris（1979）檢討小艾伯特故事如何被扭曲", url: "https://doi.org/10.1037/0003-066x.34.2.151" }
+    - { label: "Powell（2014）重新考證小艾伯特的身分", url: "https://doi.org/10.1037/a0036854" }
+    - { label: "Dymond（2015）人類恐懼類化系統性回顧", url: "https://doi.org/10.1016/j.beth.2014.10.001" }
+exam: 常考 US（巨響）、CS（白老鼠）、CR（看到老鼠害怕）的辨認、類化的例子，以及違反了哪些現代研究倫理。
+terms: [古典制約, 制約情緒反應, 類化]
+difficulty: 入門
+readScope: 摘要

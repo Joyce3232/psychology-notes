@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 4
+authors: Baron-Cohen, S., Leslie, A. M., & Frith, U.
+year: 1985
+title: "Does the autistic child have a “theory of mind”?"
+venue: "Cognition, 21(1), 37–46"
+doi: 10.1016/0010-0277(85)90022-8
+url: https://doi.org/10.1016/0010-0277(85)90022-8
+oneLine: 用莎莉與安妮的故事，探討自閉症兒童如何推論他人的想法。
+question: 自閉症兒童的社會溝通困難，是否與推論他人心智狀態有關？
+method: 比較自閉症、唐氏症與一般發展的兒童。用玩偶演出莎莉把彈珠放進籃子、離開後被安妮移走的情節，再問莎莉會去哪裡找。
+result: 自閉症組多數兒童沒有通過錯誤信念問題，另外兩組多數通過。因為唐氏症組也能通過，作者認為差異不能只用整體智能解釋。
+limits: 樣本小，而且只用一種依賴語言的作業。並非所有自閉症兒童都答錯，也不能把「這項作業未通過」說成「沒有同理心」或「不知道別人有心智」。
+evidence:
+  status: 有爭議
+  reason: Yirmiya 等人（1998）的統合分析支持組間平均差異，但智能障礙組也有困難，不是自閉症獨有。Gernsbacher 與 Yergeau（2019）進一步指出多項原始發現未能重現，作業間的關聯也不足，並批評這種說法造成傷害。
+  sources:
+    - { label: "Yirmiya（1998）心智理論組間比較統合分析", url: "https://doi.org/10.1037/0033-2909.124.3.283" }
+    - { label: "Gernsbacher（2019）對自閉症心智理論缺損說的批評", url: "https://doi.org/10.1037/arc0000067" }
+exam: 常考莎莉與安妮作業的程序，以及為何要有唐氏症對照組。申論時要說明群體平均差異不能套用到每一位自閉症者。
+terms: [心智理論, 莎莉與安妮作業, 自閉症類群障礙症]
+difficulty: 核心
+readScope: 書目

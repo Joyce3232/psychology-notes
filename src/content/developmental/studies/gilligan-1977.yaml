@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 8
+authors: Gilligan, C.
+year: 1977
+title: "In a Different Voice: Women's Conceptions of Self and of Morality"
+venue: "Harvard Educational Review, 47(4), 481–517"
+doi: 10.17763/haer.47.4.g6167429416hg5l0
+url: https://doi.org/10.17763/haer.47.4.g6167429416hg5l0
+oneLine: 以關懷與責任為重心的道德，被既有理論忽略了。
+question: 以 Kohlberg 為代表的發展理論，是否充分呈現女性對自我與道德的看法？
+method: 理論批判加上質性訪談。回顧心理學與文學資料，並分析面臨人工流產抉擇的女性如何說明自己的考量。
+result: Gilligan 認為既有理論沒有適當呈現女性的關切與經驗，因此提出另一條女性道德判斷的發展順序，並主張把這種聲音納入對成熟成人的理解。
+limits: 訪談對象處於特定的重大抉擇，且沒有以相同情境的男性作系統比較，不能據此推論所有女性或性別差異的大小。
+evidence:
+  status: 有爭議
+  reason: Jaffee 與 Hyde（2000）的統合分析發現，女性略偏關懷（d = -.28）、男性略偏正義（d = .19），差異都小，不足以支持兩種取向分屬兩性。關懷作為一種道德考量則仍有理論價值。
+  sources:
+    - { label: "Jaffee（2000）道德取向性別差異統合分析", url: "https://doi.org/10.1037/0033-2909.126.5.703" }
+exam: 申論常要求比較 Kohlberg 與 Gilligan。記得分開評論「關懷取向的概念」與「性別差異的證據」。
+terms: [關懷取向, 正義取向, 性別差異]
+difficulty: 核心
+readScope: 摘要

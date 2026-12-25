@@ -1,0 +1,23 @@
+subject: general
+chapter: 9
+authors: Spearman, C.
+year: 1904
+title: "\"General intelligence,\" objectively determined and measured"
+venue: "The American Journal of Psychology, 15(2), 201"
+doi: 10.2307/1412107
+url: https://doi.org/10.2307/1412107
+oneLine: 不同能力的表現彼此正相關，Spearman 由此提出「普通智力」。
+question: 各種心智能力是互相獨立，還是有共同的基礎？能不能用客觀的方法測量？
+method: 相關研究。Spearman 收集學生的學科表現與感官辨別等資料，計算彼此的相關，並發展校正測量誤差的方法。
+result: 各項表現之間普遍呈正相關。他認為這反映一種共同的普通智力，另外各項作業還有自己特殊的成分。這個想法後來發展為二因論，也推動了因素分析。
+limits: 早期樣本與測量工具有限。相關只能說明分數一起變動，不能直接證明背後有單一的能力或原因。
+evidence:
+  status: 有爭議
+  reason: 「測驗之間正相關」重現得很好，Warne 與 Burningham（2019）在 31 個非西方國家的多數樣本中也找到單一因素；但 g 是否為真實的單一能力有爭論，van der Maas 等人（2006）以認知歷程互相促進，也能解釋同樣的型態。
+  sources:
+    - { label: "Warne（2019）31 個非西方國家的 g 因素分析", url: "https://doi.org/10.1037/bul0000184" }
+    - { label: "van der Maas（2006）以互利模型解釋正相關", url: "https://doi.org/10.1037/0033-295x.113.4.842" }
+exam: 常考 g 與 s 的定義、正向流形，以及「相關的事實」與「g 的解釋」有何不同。
+terms: [普通因素, 特殊因素, 正向流形]
+difficulty: 核心
+readScope: 書目

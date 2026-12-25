@@ -1,0 +1,23 @@
+subject: general
+chapter: 13
+authors: Asch, S. E.
+year: 1956
+title: "Studies of independence and conformity: I. A minority of one against a unanimous majority"
+venue: "Psychological Monographs: General and Applied, 70(9), 1–70"
+doi: 10.1037/h0093718
+url: https://doi.org/10.1037/h0093718
+oneLine: 明明看得出正確答案，有些人仍會跟著全體一致的多數答錯。
+question: 答案很清楚時，一個人面對全體一致的錯誤多數，會堅持己見還是跟著說？
+method: 實驗法。受試者與一群同謀者一起判斷哪一條線和標準線等長。同謀者在部分題目上故意給出相同的錯誤答案，受試者在他們之後公開回答；另有沒有團體壓力的控制情境作比較。
+result: 控制情境中幾乎沒有人答錯。面對一致的錯誤多數時，受試者約有三分之一的回答跟著錯。個別差異很大，有人從不跟從，也有人經常跟從。
+limits: 線段判斷沒有實際後果，團體成員又互不相識。早期樣本是美國男大學生，不能直接推論到其他文化或年代。多數回答其實仍是正確的，只說「人都會盲從」並不準確。
+evidence:
+  status: 獲支持
+  reason: Franzen 與 Mader（2023）重做線段實驗，錯誤率為 33%，與原研究相近；答對有獎金時降到 25%。Bond 與 Smith（1996）整合 17 國 133 項研究，從眾依然可見，但美國的程度自 1950 年代後下降，集體主義文化通常較高。
+  sources:
+    - { label: "Franzen（2023）重現與延伸研究", url: "https://doi.org/10.1371/journal.pone.0294325" }
+    - { label: "Bond（1996）文化與從眾統合分析", url: "https://doi.org/10.1037/0033-2909.119.1.111" }
+exam: 常考規範性與訊息性影響的區別，以及哪些條件會降低從眾，例如有人先打破一致。
+terms: [從眾, 規範性社會影響, 同謀者]
+difficulty: 入門
+readScope: 書目

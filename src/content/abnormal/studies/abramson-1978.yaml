@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 5
+authors: Abramson, L. Y., Seligman, M. E. P., & Teasdale, J. D.
+year: 1978
+title: "Learned helplessness in humans: Critique and reformulation"
+venue: "Journal of Abnormal Psychology, 87(1), 49–74"
+doi: 10.1037/0021-843x.87.1.49
+url: https://doi.org/10.1037/0021-843x.87.1.49
+oneLine: 人怎麼解釋自己的無助，影響它會持續多久、擴散多廣。
+question: 原本的習得無助理論，為什麼無法完整解釋人類的無助與憂鬱？
+method: 理論批判與重新建構。作者指出舊理論的不足，並加入修正後的歸因理論。
+result: 人察覺結果不受自己控制後，會替無助找原因。原因可分成內在或外在、穩定或不穩定、全面或特定。這三個向度分別影響自尊是否下降、無助持續多久，以及擴散到多少情境。
+limits: 理論主要說明歸因如何影響無助，沒有證明歸因先於憂鬱。真實事件往往有多重原因，歸因也會隨情緒改變。
+evidence:
+  status: 獲支持
+  reason: Sweeney 等人（1986）統合 104 個研究，對壞事作內在、穩定、全面歸因與憂鬱有可靠關聯，但關聯不等於因果。Maier 與 Seligman（2016）另修正了早期動物理論，認為被動是預設反應，學會的是控制。
+  sources:
+    - { label: "Sweeney（1986）歸因風格與憂鬱統合分析", url: "https://doi.org/10.1037/0022-3514.50.5.974" }
+    - { label: "Maier（2016）習得無助的神經科學修正", url: "https://doi.org/10.1037/rev0000033" }
+exam: 常給一句話，要求判斷三個歸因向度，或配對各向度影響的結果（自尊、持續時間、廣度）。
+terms: [習得無助, 歸因風格, 憂鬱]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: general
+chapter: 14
+authors: Seligman, M. E. P., & Maier, S. F.
+year: 1967
+title: "Failure to escape traumatic shock"
+venue: "Journal of Experimental Psychology, 74(1), 1–9"
+doi: 10.1037/h0024514
+url: https://doi.org/10.1037/h0024514
+oneLine: 經歷無法控制的電擊後，狗在能逃開的新情境中也很少逃開。
+question: 造成日後不逃避的是電擊本身，還是「怎麼做都沒用」的經驗？
+method: 動物實驗。一組狗可以按板子停止電擊；配對組受到相同電擊，卻無法控制。之後把牠們放進只要跳過隔板就能逃離的箱子，比較逃脫學習。
+result: 能控制電擊的狗後來正常學會逃脫，無法控制的狗則受到嚴重干擾，七天後仍看得到影響。先有成功逃脫的經驗，可以預防這種干擾。作者解釋為：狗學到了電擊是否停止與自己的反應無關。
+limits: 對象是狗，情境極端，不能直接等同人類憂鬱。讓動物承受無法逃離的痛苦，依現在的標準有嚴重倫理問題。
+evidence:
+  status: 有爭議
+  reason: 現象獲支持，Hiroto 與 Seligman（1975）在大學生身上也看到無法控制的經驗干擾後續表現。有爭議的是解釋：兩位原作者在 2016 年依神經科學證據修正，認為被動是長時間嫌惡刺激下的預設反應，動物真正學到的是「可以控制」。
+  sources:
+    - { label: "Hiroto（1975）人類的習得無助", url: "https://doi.org/10.1037/h0076270" }
+    - { label: "Maier（2016）原作者五十年後的修正", url: "https://doi.org/10.1037/rev0000033" }
+exam: 常考配對設計的用意：兩組電擊量相同，只差能否控制。也常和歸因風格、憂鬱一起出題。
+terms: [習得無助, 控制感, 配對控制設計]
+difficulty: 核心
+readScope: 摘要

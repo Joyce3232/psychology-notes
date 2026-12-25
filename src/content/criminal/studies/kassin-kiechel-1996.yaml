@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 7
+authors: Kassin, S. M., & Kiechel, K. L.
+year: 1996
+title: "The Social Psychology of False Confessions: Compliance, Internalization, and Confabulation"
+venue: "Psychological Science, 7(3), 125–128"
+doi: 10.1111/j.1467-9280.1996.tb00344.x
+url: https://doi.org/10.1111/j.1467-9280.1996.tb00344.x
+oneLine: 聽到有人作證「我看到你按了」，無辜的人也可能認錯。
+question: 不實的有罪證據，會不會讓人承認自己沒做過的事？
+method: 實驗法。受試者進行快節奏或慢節奏的反應時間作業，隨後被指控按錯鍵、弄壞電腦。所有人其實都沒有按錯，起初也都否認。研究助手接著聲稱看到或沒看到受試者按下該鍵。
+result: 與「慢節奏、沒有證人」組相比，「快節奏、有證人」組較常簽下自白書、較常相信自己真的做了，也較常編出與這個信念相符的細節。
+limits: 被指控的是不小心按錯鍵，不是犯罪，簽名也幾乎沒有後果。因此它能說明機制，卻不能估計真實偵訊中虛偽自白的比率。
+evidence:
+  status: 獲支持
+  reason: Horselenberg 等人（2003）加入金錢損失後仍重現類似結果。Stewart 等人（2018）的統合分析也支持不實證據會增加虛偽自白，但發現打字速度沒有影響，且過錯越不合理時自白越少。
+  sources:
+    - { label: "Horselenberg（2003）概念重現研究", url: "https://doi.org/10.1080/10683160308141" }
+    - { label: "Stewart（2018）實驗室虛偽自白統合分析", url: "https://doi.org/10.1002/bsl.2327" }
+exam: 常考兩個自變項（作業節奏、不實證人）與三個依變項（順從、內化、虛談），以及外在效度的限制。
+terms: [虛偽自白, 順從, 內化, 虛談]
+difficulty: 核心
+readScope: 摘要

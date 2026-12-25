@@ -1,0 +1,23 @@
+subject: social
+chapter: 10
+authors: Dion, K., Berscheid, E., & Walster, E.
+year: 1972
+title: "What is beautiful is good"
+venue: "Journal of Personality and Social Psychology, 24(3), 285–290"
+doi: 10.1037/h0033731
+url: https://doi.org/10.1037/h0033731
+oneLine: 外表好看的人，常被認為個性更好、人生也更順利。
+question: 人們會不會因為外表，就推測對方擁有較好的個性與未來？
+method: 實驗法。受試者對外表吸引力不同的男性與女性作出評價，判斷其性格是否符合社會期許，並預期婚姻與職業等生活結果。
+result: 外表較有吸引力的人，被認為有較受社會喜愛的性格，也被預期過較好的生活。這種刻板印象不受評分者性別與被評者性別的組合影響。
+limits: 測量的是對陌生人的第一印象，不能證明外表好看的人真的性格較好。實際互動後，其他資訊會改變判斷。
+evidence:
+  status: 獲支持
+  reason: Langlois 等人（2000）的統合分析顯示，外表較好的人得到較正面的評價與對待，熟識者也有此傾向。但 Eagly 等人（1991）指出，平均效果只有中等，在社交能力上最明顯，對誠信與關懷他人的判斷幾乎沒有影響。
+  sources:
+    - { label: "Langlois（2000）外表吸引力統合分析", url: "https://doi.org/10.1037/0033-2909.126.3.390" }
+    - { label: "Eagly（1991）外表刻板印象統合分析", url: "https://doi.org/10.1037/0033-2909.110.1.109" }
+exam: 常和月暈效應一起考。要注意研究測的是「推測」，不是外表與真實人格的關係。
+terms: [外表吸引力刻板印象, 月暈效應, 印象形成]
+difficulty: 入門
+readScope: 摘要

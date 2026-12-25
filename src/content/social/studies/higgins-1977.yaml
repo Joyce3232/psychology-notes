@@ -1,0 +1,23 @@
+subject: social
+chapter: 2
+authors: Higgins, E. T., Rholes, W. S., & Jones, C. R.
+year: 1977
+title: "Category accessibility and impression formation"
+venue: "Journal of Experimental Social Psychology, 13(2), 141–154"
+doi: 10.1016/s0022-1031(77)80007-3
+url: https://doi.org/10.1016/s0022-1031(77)80007-3
+oneLine: 剛接觸過的特質詞，會影響我們怎麼解讀別人的模糊行為。
+question: 某個類別暫時變得容易浮現後，會不會改變人對他人的印象？
+method: 實驗法。受試者先在一項看似無關的作業中接觸正面或負面的特質詞，再閱讀一段關於某人的描述，其中的行為可以用兩種方式解讀，最後說明印象。
+result: 先前接觸的特質詞若能套用在描述的行為上，受試者的解讀與評價會往該方向偏移。與行為無關的特質詞則沒有這種作用。這顯示概念要「容易浮現」而且「適用」，才會影響印象。
+limits: 情境是短時間的紙本閱讀，描述又刻意寫得模糊。真實生活中資訊較多，影響可能不同。
+evidence:
+  status: 有爭議
+  reason: DeCoster 與 Claypool（2004）的統合分析支持促發會影響印象形成。但 McCarthy 等人（2018）對另一個同類的經典程序（Srull 與 Wyer，1979）進行多實驗室重現，效果極小，認為現行方法無法穩定偵測。
+  sources:
+    - { label: "DeCoster（2004）促發與印象形成統合分析", url: "https://doi.org/10.1207/s15327957pspr0801_1" }
+    - { label: "McCarthy（2018）同類程序的註冊重現報告", url: "https://doi.org/10.1177/2515245918777487" }
+exam: 常考可觸及性的意義、近期與長期可觸及性的差別，以及為何還需要「適用性」。
+terms: [可觸及性, 促發, 適用性]
+difficulty: 核心
+readScope: 書目

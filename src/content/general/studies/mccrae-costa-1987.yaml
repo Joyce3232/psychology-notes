@@ -1,0 +1,24 @@
+subject: general
+chapter: 12
+authors: McCrae, R. R., & Costa, P. T.
+year: 1987
+title: "Validation of the five-factor model of personality across instruments and observers"
+venue: "Journal of Personality and Social Psychology, 52(1), 81–90"
+doi: 10.1037/0022-3514.52.1.81
+url: https://doi.org/10.1037/0022-3514.52.1.81
+oneLine: 自己評自己和朋友評你，都能看到相似的五大人格特質。
+question: 五因素模式只是某一份自陳量表的產物，還是換工具、換評分者也能看到？
+method: 測量與相關研究。資料來源有自陳報告與同儕評定，工具有形容詞量表與問卷。同儕部分分析了 275 名成人受評者的 738 份評定。
+result: 同儕評定也得到神經質、外向性、開放性、友善性與嚴謹性五個因素。不同評分者之間的相關為 .30 到 .65，同儕平均與自評的相關為 .25 到 .62，表示兩種來源有相當的一致性。
+limits: 一致程度並不完美，自己與他人看到的面向可能不同。五因素描述特質的結構，沒有解釋特質如何形成，也不能從單一樣本推論到所有文化。
+evidence:
+  status: 獲支持
+  reason: McCrae 與 Costa（1997）在六種翻譯版本中得到相近結構，Schmitt 等人（2007）在 56 國的資料也大致支持。例外是 Gurven 等人（2013），他們在玻利維亞的 Tsimane 社群中找不到穩固的五因素，因此「全人類共通」仍不能視為定論。
+  sources:
+    - { label: "McCrae（1997）六種語言版本的比較", url: "https://doi.org/10.1037/0003-066x.52.5.509" }
+    - { label: "Schmitt（2007）56 國五大特質調查", url: "https://doi.org/10.1177/0022022106297299" }
+    - { label: "Gurven（2013）小型原住民社會的反例", url: "https://doi.org/10.1037/a0030841" }
+exam: 常考五大特質的名稱與內容，以及為什麼「自評加他評」可以支持測量的效度。
+terms: [五因素模式, 同儕評定, 聚斂效度]
+difficulty: 核心
+readScope: 摘要

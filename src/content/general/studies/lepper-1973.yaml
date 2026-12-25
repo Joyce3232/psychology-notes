@@ -1,0 +1,23 @@
+subject: general
+chapter: 10
+authors: Lepper, M. R., Greene, D., & Nisbett, R. E.
+year: 1973
+title: "Undermining children's intrinsic interest with extrinsic reward: A test of the \"overjustification\" hypothesis"
+venue: "Journal of Personality and Social Psychology, 28(1), 129–137"
+doi: 10.1037/h0035519
+url: https://doi.org/10.1037/h0035519
+oneLine: 對孩子本來就喜歡的活動先講好給獎，之後他們反而興趣降低。
+question: 為了獎賞而做原本就喜歡的事，會不會減少之後的內在興趣？
+method: 實地實驗。先觀察並選出對目標活動有興趣的兒童，再分成三組：事先知道有獎、做完才意外得獎、沒有獎；之後再觀察他們對活動的興趣。
+result: 事先知道有獎的兒童，後來對活動的興趣低於意外得獎組與沒有獎的組。這符合過度辯護的預測。
+limits: 對象是原本就有興趣的兒童，獎賞也是預先說好的。不能推論到所有獎賞、年齡或原本無趣的工作。
+evidence:
+  status: 獲支持
+  reason: Deci 等人（1999）統合 128 項研究，發現實物與預期中的獎賞會削弱內在動機，正向回饋則能提升。Cameron 等人（2001）認為負面影響並不普遍，但也同意，對有興趣的活動給予預先說好、且與表現關聯鬆散的實物獎賞時會出現。
+  sources:
+    - { label: "Deci（1999）外在獎賞與內在動機統合分析", url: "https://doi.org/10.1037/0033-2909.125.6.627" }
+    - { label: "Cameron（2001）主張負面影響有限的統合分析", url: "https://doi.org/10.1007/bf03392017" }
+exam: 常考三組設計與「預期」的關鍵作用。答題時記得寫出條件，不可寫成「獎賞一定有害」。
+terms: [過度辯護效應, 內在動機, 外在獎賞]
+difficulty: 入門
+readScope: 摘要

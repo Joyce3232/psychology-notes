@@ -1,0 +1,22 @@
+subject: social
+chapter: 5
+authors: Petty, R. E., Cacioppo, J. T., & Goldman, R.
+year: 1981
+title: "Personal involvement as a determinant of argument-based persuasion"
+venue: "Journal of Personality and Social Psychology, 41(5), 847–855"
+doi: 10.1037/0022-3514.41.5.847
+url: https://doi.org/10.1037/0022-3514.41.5.847
+oneLine: 事情與自己有關時看論點，無關時看專家。
+question: 議題的切身程度，會不會決定人是被論點說服，還是被來源的專業身分說服？
+method: 實驗法。大學生接觸與自己立場相反的主張，研究者操弄三個變項：切身程度高或低、論點強或弱、來源專業程度高或低，再測量態度。
+result: 切身程度高時，態度主要受論點品質影響；切身程度低時，態度主要受來源的專業程度影響。結果支持說服有中央與周邊兩條基本路徑。
+limits: 參與者是大學生，測量的是短時間內的態度。現實中的論點很少能清楚分成強與弱，同一特徵也可能扮演不同角色。
+evidence:
+  status: 獲支持
+  reason: Carpenter（2015）整合 134 個效果的統合分析大致支持「仔細處理訊息時，強論點與弱論點的說服力差距較大」。這支持模式中關於論點品質的核心預測，但沒有同樣直接地檢驗來源專業的部分。
+  sources:
+    - { label: "Carpenter（2015）論點品質與處理方式統合分析", url: "https://doi.org/10.1111/hcre.12054" }
+exam: 常考三個自變項與兩個交互作用，並要求判斷情境中的人走哪一條路徑。看到「切身」就想到論點，「不切身或沒時間」就想到線索。
+terms: [推敲可能性模式, 中央路徑, 周邊路徑]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: general
+chapter: 10
+authors: Schachter, S., & Singer, J.
+year: 1962
+title: "Cognitive, social, and physiological determinants of emotional state"
+venue: "Psychological Review, 69(5), 379–399"
+doi: 10.1037/h0046234
+url: https://doi.org/10.1037/h0046234
+oneLine: 情緒可能由身體激發，加上「我為什麼這樣」的解釋共同組成。
+question: 身體處於激發狀態卻不知道原因時，人會不會依照周圍的情境來解釋自己的情緒？
+method: 實驗法。受試者接受腎上腺素或安慰劑注射，有些人被告知正確的身體反應，有些人沒有或得到錯誤訊息，之後與表現得很開心或很生氣的研究助理相處。
+result: 作者主張，對身體反應缺乏合適解釋的人，較容易受情境影響；知道是藥物作用的人則較不受影響。他們據此提出生理激發與認知標示共同決定情緒。
+limits: 實際結果比理論雜亂，並非各組都符合預測。研究隱瞞了注射內容，今天會引起倫理疑慮。期刊其後刊登過勘誤。
+evidence:
+  status: 有爭議
+  reason: Reisenzein（1983）回顧二十年的研究後認為，只有「錯誤歸因的外來激發能加強情緒」得到充分支持；沒有可信證據顯示激發是情緒的必要條件，或不明激發經標示就能成為情緒。
+  sources:
+    - { label: "Reisenzein（1983）Schachter 情緒理論二十年回顧", url: "https://doi.org/10.1037/0033-2909.94.2.239" }
+exam: 必考二因論的兩個成分、與詹郎二氏論和坎巴二氏論的比較，以及激發錯誤歸因的例子。
+terms: [情緒二因論, 生理激發, 錯誤歸因]
+difficulty: 核心
+readScope: 書目

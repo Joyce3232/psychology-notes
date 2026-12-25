@@ -1,0 +1,23 @@
+subject: general
+chapter: 15
+authors: Smith, M. L., & Glass, G. V.
+year: 1977
+title: "Meta-analysis of psychotherapy outcome studies"
+venue: "American Psychologist, 32(9), 752–760"
+doi: 10.1037/0003-066x.32.9.752
+url: https://doi.org/10.1037/0003-066x.32.9.752
+oneLine: 整合近四百項評估後，接受心理治療的人平均比沒接受的人好。
+question: 心理治療整體而言有效嗎？不同學派的效果差很多嗎？
+method: 統合分析。把將近 400 項有對照的心理治療與諮商評估加以編碼，用統計方法合併結果，是這項技術的著名早期應用。
+result: 一般接受治療者的狀況，優於 75% 未接受治療者。不同治療類型之間幾乎沒有重要差異，行為治療與非行為治療的整體效果也相近。
+limits: 納入的研究在對象、問題與品質上差別很大，合併後可能掩蓋重要不同。「平均有效」不等於每個人都有效，也不等於任何治療都適合任何問題。
+evidence:
+  status: 獲支持
+  reason: Cuijpers 等人（2024）分析 441 項隨機試驗，多數治療優於對照情境，但達到明顯改善的比率只有 24% 至 42%。Cuijpers 等人（2023）發現認知行為治療對憂鬱的效果只略高於其他心理治療，且多數敏感度分析中不顯著。「整體有效」證據穩固，「各派完全相等」則仍有討論。
+  sources:
+    - { label: "Cuijpers（2024）八種疾患的心理治療成效", url: "https://doi.org/10.1002/wps.21203" }
+    - { label: "Cuijpers（2023）憂鬱的認知行為治療", url: "https://doi.org/10.1002/wps.21069" }
+exam: 常考統合分析的意義與限制，以及「度度鳥裁決」：各種治療效果相近時，共同因素可能很重要。
+terms: [統合分析, 效果量, 共同因素]
+difficulty: 核心
+readScope: 摘要

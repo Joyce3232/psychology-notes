@@ -1,0 +1,22 @@
+subject: general
+chapter: 2
+authors: "Cohen, J."
+year: 1994
+title: "The earth is round (p < .05)"
+venue: "American Psychologist, 49(12), 997–1003"
+doi: "10.1037/0003-066x.49.12.997"
+url: "https://doi.org/10.1037/0003-066x.49.12.997"
+oneLine: "p < .05 常被誤讀，它不能告訴你虛無假設為真的機率。"
+question: "以 .05 為界、機械地判斷「有或沒有效果」，會造成什麼問題？"
+method: "方法學評論，不是實驗。Cohen 整理虛無假設顯著性檢定的常見誤用，並提出改進方向。"
+result: "他指出三種常見錯誤：把 p 當成虛無假設為真的機率、把 1 − p 當成研究能成功重現的機率、以為拒絕虛無假設就證明了自己的理論。他建議用圖形探索資料、改善測量，並以信賴區間估計效果量。"
+limits: "文章批評的是檢定的誤用與過度依賴。信賴區間同樣可能被誤解，換一種統計量不會自動改善研究設計。"
+evidence:
+  status: 獲支持
+  reason: "Greenland 等人（2016）指出，對 p 值、信賴區間與檢定力的誤解仍然普遍，並逐一說明 25 種錯誤解讀，與 Cohen 的主要批評一致。"
+  sources:
+    - { label: "Greenland（2016）統計檢定的常見誤解", url: "https://doi.org/10.1007/s10654-016-0149-3" }
+exam: "常考 p 值的正確定義。看到「p = .03 表示虛無假設有 3% 的機率為真」要能指出錯誤。"
+terms: [p 值, 虛無假設, 效果量, 信賴區間]
+difficulty: 核心
+readScope: 摘要

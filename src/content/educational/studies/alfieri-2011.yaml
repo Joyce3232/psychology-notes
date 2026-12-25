@@ -1,0 +1,22 @@
+subject: educational
+chapter: 4
+authors: Alfieri, L., Brooks, P. J., Aldrich, N. J., & Tenenbaum, H. R.
+year: 2011
+title: "Does discovery-based instruction enhance learning?"
+venue: "Journal of Educational Psychology, 103(1), 1–18"
+doi: 10.1037/a0021017
+url: https://doi.org/10.1037/a0021017
+oneLine: "放手發現不如明確教學，有引導的發現則較占優勢。"
+question: "發現學習有沒有效？有無協助會不會改變答案？"
+method: "以 164 項研究進行兩個統合分析。第一個比較無協助的發現學習與明確教學；第二個比較有加強或協助的發現學習與其他教法。"
+result: "580 筆比較中，明確教學優於無協助的發現學習（d = -.38）。另外 360 筆比較中，有協助的發現學習優於其他教法（d = .30）。回饋、示範例題、鷹架與引導學生解釋，都是有用的協助。"
+limits: "兩個效果量來自不同的比較，不能直接相減。各研究對「發現」與「明確教學」的定義也不完全相同。"
+evidence:
+  status: 獲支持
+  reason: "Lazonder 與 Harmsen（2016）統合 72 項探究學習研究，發現提供引導能提升學習活動、作業表現與學習成果（學習成果 d = 0.50），支持「探究需要引導」的結論。"
+  sources:
+    - { label: "Lazonder（2016）探究學習中引導的統合分析", url: "https://doi.org/10.3102/0034654315627366" }
+exam: "常考 d 的正負號代表哪一組較好，以及「無協助」與「有協助」的差別。結論要寫成條件句，不要寫成「發現學習無效」。"
+terms: [發現學習, 明確教學, 引導式發現]
+difficulty: 進階
+readScope: 摘要

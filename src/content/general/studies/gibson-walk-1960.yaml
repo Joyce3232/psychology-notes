@@ -1,0 +1,23 @@
+subject: general
+chapter: 4
+authors: "Gibson, E. J., & Walk, R. D."
+year: 1960
+title: "The “Visual Cliff”"
+venue: "Scientific American, 202(4), 64–71"
+doi: "10.1038/scientificamerican0460-64"
+url: "https://doi.org/10.1038/scientificamerican0460-64"
+oneLine: "會爬的嬰兒大多不肯爬過看起來很深的一側。"
+question: "會自行移動的嬰兒與幼小動物，能不能辨別深度？"
+method: "在透明玻璃桌面下鋪設圖案，做出看起來「淺」與「深」的兩側，但玻璃能確保安全。嬰兒放在中間，由母親在不同側呼喚；研究者也測試多種幼小動物。"
+result: "大多數會爬行的嬰兒願意爬過淺側，卻避開深側，表示他們能利用視覺線索辨別深度。"
+limits: "嬰兒必須已經會爬才能測試，此時已有不少視覺與動作經驗，因此不能單憑這項研究斷定深度知覺完全天生。避開深側也不等於「害怕」。"
+evidence:
+  status: 有爭議
+  reason: "會爬的嬰兒能辨別深度，爭議不大；「天生怕高」的解釋則受到質疑。Campos 等人（1992）發現，懼高反應取決於自行移動的經驗，而不是年齡；Adolph 等人（2014）認為，避開深側反映嬰兒知道自己下不去，不是恐懼。"
+  sources:
+    - { label: "Campos（1992）移動經驗與懼高的形成", url: "https://doi.org/10.1111/j.1467-9280.1992.tb00259.x" }
+    - { label: "Adolph（2014）嬰兒真的怕高嗎", url: "https://doi.org/10.1177/0963721413498895" }
+exam: "常考視覺懸崖測量的是深度知覺，以及為何不能直接證明「天生」或「恐懼」。"
+terms: [視覺懸崖, 深度知覺]
+difficulty: 入門
+readScope: 書目

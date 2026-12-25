@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 5
+authors: Hartshorne, J. K., Tenenbaum, J. B., & Pinker, S.
+year: 2018
+title: "A critical period for second language acquisition: Evidence from 2/3 million English speakers"
+venue: "Cognition, 177, 263–277"
+doi: 10.1016/j.cognition.2018.04.007
+url: https://doi.org/10.1016/j.cognition.2018.04.007
+oneLine: 近 67 萬人的資料顯示，學文法的能力可能到十七歲多才開始下降。
+question: 學習第二語言文法的能力，從幾歲開始衰退？
+method: 分析 669,498 名英語母語與非母語者的文法表現，再用計算模型分開估計目前年齡、開始接觸的年齡與學習年數的影響。
+result: 模型估計文法學習能力大致維持到 17.4 歲，之後持續下降。困難與簡單的文法都出現相同型態，作者認為支持有明確界線的關鍵期，但結束時間比過去推測的晚。
+limits: 資料是同一時間收集的，學習能力由模型推估，並非長期追蹤同一批人。只測英語文法，不能推論到口音、詞彙或其他語言；年齡效果也可能混入就學與生活環境的改變。
+evidence:
+  status: 有爭議
+  reason: 年齡與語言學習成果有關，但「17.4 歲」這條界線受到質疑。van der Slik 等人（2021）重新分析同一批資料，發現單語者、雙語者與早期沉浸學習者較符合連續下降，部分轉折可能反映就學等社會因素；Hartshorne（2022）則回應重新分析有誤，修正後仍支持原結論，爭論尚未結束。
+  sources:
+    - { label: "van der Slik（2021）對本研究資料的重新分析", url: "https://doi.org/10.1111/lang.12470" }
+    - { label: "Hartshorne（2022）原作者回應（預印本）", url: "https://doi.org/10.31234/osf.io/bvjys" }
+exam: 常考關鍵期與敏感期的差別，以及為何「開始年齡」與「學習年數」必須分開。不要把 17.4 歲寫成定論。
+terms: [關鍵期, 敏感期, 第二語言習得]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,24 @@
+subject: developmental
+chapter: 7
+authors: Harris, J. R.
+year: 1995
+title: "Where is the child's environment? A group socialization theory of development"
+venue: "Psychological Review, 102(3), 458–489"
+doi: 10.1037/0033-295x.102.3.458
+url: https://doi.org/10.1037/0033-295x.102.3.458
+oneLine: 對人格的長期影響，同儕團體可能比父母更重要。
+question: 父母對孩子的人格發展有沒有重要的長期影響？如果沒有，環境的影響來自哪裡？
+method: 理論性回顧。檢視既有研究，並據此提出團體社會化理論，沒有蒐集新的實驗資料。
+result: Harris 認為父母沒有重要的長期影響。社會化依情境而異，家庭外的社會化主要發生在兒童與青少年的同儕團體；文化傳遞與人格改變來自團體歷程，而不是兩人關係。
+limits: 理論的結論很強，而且以回顧為基礎。它主要討論人格，不能延伸為「父母怎麼做都沒差」，更不能用來淡化虐待與忽視的傷害。
+evidence:
+  status: 有爭議
+  reason: Vandell（2000）逐項檢討 Harris 的主張，認為證據較符合多重社會化來源；Collins 等人（2000）指出教養影響不如早期研究所說的明確，也不像批評者所說的微小。Burt（2009）則發現共享環境對兒少心理病理有一定影響。
+  sources:
+    - { label: "Vandell（2000）對團體社會化理論的檢討", url: "https://doi.org/10.1037/0012-1649.36.6.699" }
+    - { label: "Collins（2000）當代教養研究回顧", url: "https://doi.org/10.1037/0003-066x.55.2.218" }
+    - { label: "Burt（2009）共享環境統合分析", url: "https://doi.org/10.1037/a0015702" }
+exam: 申論常要求比較 Harris 與教養研究的立場。得分關鍵是說明遺傳混淆、情境專屬性與同儕團體，再提出反面證據。
+terms: [團體社會化理論, 共享環境, 同儕影響]
+difficulty: 進階
+readScope: 摘要

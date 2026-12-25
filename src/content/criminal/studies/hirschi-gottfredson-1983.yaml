@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 1
+authors: Hirschi, T., & Gottfredson, M.
+year: 1983
+title: "Age and the Explanation of Crime"
+venue: "American Journal of Sociology, 89(3), 552–584"
+doi: 10.1086/227905
+url: https://doi.org/10.1086/227905
+oneLine: 主張犯罪的年齡分布在各種社會條件下大致相同，引發長期爭論。
+question: 犯罪隨年齡變化的樣子，會不會因時代、地區或族群而不同？能不能拿它來支持或否定某個犯罪理論？
+method: 理論性論述，檢視既有的犯罪年齡分布資料，討論其他學者如何使用這個事實。不是單一的新調查。
+result: 作者認為，犯罪的年齡分布在廣泛的社會條件下足夠穩定。因此，用它批評社會理論、強調鎖定「職業犯罪人」，或主張縱貫研究一定較優越，現有證據都不足以支持。
+limits: 當時可用的資料多來自少數西方國家，「不變」的範圍因此可能被高估。看總體曲線的形狀，也無法得知每個人的犯罪歷程。
+evidence:
+  status: 有爭議
+  reason: 青少年期犯罪較多是常見的現象，但「曲線到處都一樣」受到挑戰。Steffensmeier 等人（2017）比較台灣與美國，發現台灣的年齡犯罪型態與美國明顯不同。
+  sources:
+    - { label: "Steffensmeier 等人（2017）台灣與美國的年齡犯罪比較", url: "https://doi.org/10.1111/1745-9125.12139" }
+exam: 常考「不變性」主張的內容與反證。台灣資料是很好的跨文化例子，也常與 Moffitt 的兩類型理論對照。
+terms: [年齡犯罪曲線, 不變性假設, 跨文化比較]
+difficulty: 核心
+readScope: 摘要

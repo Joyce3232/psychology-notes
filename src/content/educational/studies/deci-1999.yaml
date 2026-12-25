@@ -1,0 +1,22 @@
+subject: educational
+chapter: 6
+authors: Deci, E. L., Koestner, R., & Ryan, R. M.
+year: 1999
+title: "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation"
+venue: "Psychological Bulletin, 125(6), 627–668"
+doi: 10.1037/0033-2909.125.6.627
+url: https://doi.org/10.1037/0033-2909.125.6.627
+oneLine: 預期的實體獎賞平均會削弱興趣，正向回饋則會提高興趣。
+question: 外在獎賞會不會降低內在動機？哪一種獎賞的影響較大？
+method: 統合分析。納入 128 個實驗研究，分別比較不同給法的獎賞，並用「自由選擇時是否繼續做」和「自陳興趣」兩種指標測量內在動機。
+result: 依參與、完成、表現而給的獎賞，都降低自由選擇的內在動機（d 分別為 -0.40、-0.36、-0.28）。正向回饋則提高自由選擇行為（d = 0.33）與自陳興趣（d = 0.31）。實體獎賞對兒童的不利影響比對大學生大。
+limits: 研究關心的是獎賞對興趣的影響，不能直接回答獎賞能否提高成績。兩種內在動機指標的結果也不完全相同，自陳興趣的下降較小。
+evidence:
+  status: 有爭議
+  reason: 特定獎賞會削弱興趣有統合證據，但適用範圍與實務意義長期有爭論。後續統合分析發現，誘因與內在動機可以同時預測表現，兩者不一定對立。
+  sources:
+    - { label: "Cerasoli（2014）內在動機、誘因與表現統合分析", url: "https://doi.org/10.1037/a0035661" }
+exam: 常考哪一種獎賞最可能削弱內在動機，以及口頭正向回饋為何不同。申論應說明條件，不要只寫「獎勵有害」。
+terms: [過度辯證效應, 內在動機, 外在獎賞, 統合分析]
+difficulty: 核心
+readScope: 摘要

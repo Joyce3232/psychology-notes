@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 2
+authors: Oostenbroek, J., Suddendorf, T., Nielsen, M., Redshaw, J., Kennedy-Costantini, S., Davis, J., Clark, S., & Slaughter, V.
+year: 2016
+title: "Comprehensive Longitudinal Study Challenges the Existence of Neonatal Imitation in Humans"
+venue: "Current Biology, 26(10), 1334–1338"
+doi: 10.1016/j.cub.2016.03.047
+url: https://doi.org/10.1016/j.cub.2016.03.047
+oneLine: 控制條件做得更完整後，新生兒看起來並沒有在模仿。
+question: 如果加入更多示範動作並長期追蹤，還看得到新生兒模仿嗎？
+method: 縱貫研究。106 名嬰兒在 1、3、6、9 週大時，觀看 9 種社會性示範與 2 種非社會性示範，研究者再計分他們的反應。
+result: 嬰兒看到相同動作時，並沒有比看到控制動作時更常做出該動作。只取部分年齡與部分比較時，可以重現過去的正向結果，但整體分析不支持模仿。
+limits: 沒有發現效果，也可能與施測程序或嬰兒狀態有關。示範種類多，可能使嬰兒疲累；研究設計因此受到其他學者批評。
+evidence:
+  status: 有爭議
+  reason: Meltzoff 等人（2017）指出設計上的 11 項問題，並重新分析原始資料，認為有吐舌頭的模仿。Davis 等人（2021）的統合分析整體為正向，但也無法排除研究彈性造成的假象。
+  sources:
+    - { label: "Meltzoff（2017）對本研究資料的重新分析", url: "https://doi.org/10.1111/desc.12609" }
+    - { label: "Davis（2021）新生兒模仿統合分析", url: "https://doi.org/10.1177/1745691620959834" }
+exam: 常考為什麼需要控制動作：若嬰兒看到任何有趣刺激都會吐舌頭，就不能稱為模仿。可搭配縱貫設計與重現性作答。
+terms: [新生兒模仿, 縱貫研究, 控制條件]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 3
+authors: Craske, M. G., Treanor, M., Conway, C. C., Zbozinek, T., & Vervliet, B.
+year: 2014
+title: "Maximizing exposure therapy: An inhibitory learning approach"
+venue: "Behaviour Research and Therapy, 58, 10–23"
+doi: 10.1016/j.brat.2014.04.006
+url: https://doi.org/10.1016/j.brat.2014.04.006
+oneLine: 暴露治療的重點是學到新的安全記憶，不必只追求當場不怕。
+question: 怎樣依據抑制學習的原理，改善暴露治療的效果？
+method: 理論與臨床應用文章。作者說明模式，提出八種策略，並以多種焦慮疾患的個案示範，沒有進行隨機比較。
+result: 建議的策略包括違反預期、加深消弱、偶爾增強的消弱、移除安全訊號、增加變化、使用提取線索、在多種情境練習，以及標示情緒。
+limits: 個案示範不能證明這些策略優於一般暴露，各策略的證據量也不同。偶爾讓害怕的結果發生等做法，需要由受訓的治療者判斷。
+evidence:
+  status: 有爭議
+  reason: 模式有基礎學習研究作依據，但「專門強化抑制學習是否更有效」仍待檢驗。de Jong 等人（2024）發現，當次恐懼下降與預期改變都和進步有關；該研究沒有對照組，無法判定哪個機制造成改善。
+  sources:
+    - { label: "de Jong（2024）恐懼下降與預期改變的比較", url: "https://doi.org/10.1016/j.jbtep.2024.101942" }
+    - { label: "Weisman（2018）抑制學習策略的批判回顧", url: "https://doi.org/10.1016/j.cpr.2017.10.010" }
+exam: 常考抑制學習與習慣化的差別，以及如何設計「違反預期」的練習。也可用它解釋恐懼為何復發。
+terms: [抑制學習, 暴露治療, 違反預期]
+difficulty: 進階
+readScope: 摘要

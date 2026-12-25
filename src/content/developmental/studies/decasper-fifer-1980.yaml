@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 2
+authors: DeCasper, A. J., & Fifer, W. P.
+year: 1980
+title: "Of Human Bonding: Newborns Prefer Their Mothers' Voices"
+venue: "Science, 208(4448), 1174–1176"
+doi: 10.1126/science.7375928
+url: https://doi.org/10.1126/science.7375928
+oneLine: 新生兒會改變吸吮方式，好讓自己聽到媽媽的聲音。
+question: 剛出生的嬰兒分得出母親和其他女性的聲音嗎？會偏好哪一個？
+method: 讓新生兒吸吮沒有奶水的奶嘴。不同的吸吮方式會播放母親或另一名女性的聲音，再比較嬰兒較常讓哪一個聲音出現。
+result: 嬰兒學會用吸吮產生母親的聲音，而且比另一個聲音更常選擇它。這同時顯示新生兒能分辨聲音，也能進行操作學習。
+limits: 偏好母親聲音，不能直接證明已經形成依附。這項設計也無法單獨區分偏好來自產前的聽覺經驗，還是出生後的短暫接觸。
+evidence:
+  status: 獲支持
+  reason: Lee 與 Kisilevsky（2013）用轉頭反應也發現新生兒偏好母親而非父親的聲音。Kisilevsky 等人（2003）則發現足月胎兒對母親與陌生女性聲音的心跳反應不同，支持產前經驗的作用。
+  sources:
+    - { label: "Lee（2013）胎兒與新生兒對父母聲音的反應", url: "https://doi.org/10.1002/dev.21084" }
+    - { label: "Kisilevsky（2003）胎兒辨認母親聲音研究", url: "https://doi.org/10.1111/1467-9280.02435" }
+exam: 常考研究法：以吸吮作為嬰兒能控制的反應，屬於操作制約的應用。也常用來說明產前學習。
+terms: [產前學習, 操作制約, 非營養性吸吮]
+difficulty: 入門
+readScope: 摘要

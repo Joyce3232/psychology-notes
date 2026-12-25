@@ -1,0 +1,23 @@
+subject: educational
+chapter: 6
+authors: Bandura, A.
+year: 1977
+title: "Self-efficacy: Toward a unifying theory of behavioral change"
+venue: "Psychological Review, 84(2), 191–215"
+doi: 10.1037/0033-295x.84.2.191
+url: https://doi.org/10.1037/0033-295x.84.2.191
+oneLine: 相不相信自己做得到，會影響人開不開始、用多少力、撐多久。
+question: 不同的心理治療方法看起來差很多，改變行為的共同機制是什麼？
+method: 理論性文章。Bandura 整合行為改變的研究，提出以自我效能為核心的解釋架構，並列出效能信念的來源。它不是單一實驗。
+result: 文章主張，各種治療程序都是透過改變自我效能的高低與強度而產生作用。效能信念來自四個來源，分別是親身成就、替代經驗、口頭說服與生理狀態；來源越可靠，信念改變越大。
+limits: 原文處理的是心理治療與因應行為，用到學校學習時需要另外的證據。自我效能與表現也會互相影響，不能只從相關就說信心造成成績。
+evidence:
+  status: 獲支持
+  reason: 學校情境的回顧指出，親身的精熟經驗通常是最有影響力的來源，但各來源的作用會隨學生與領域改變。大學生成績的統合分析中，表現自我效能是 50 個指標裡相關最強的一個；這屬於相關證據。
+  sources:
+    - { label: "Usher（2008）學校中自我效能來源的回顧", url: "https://doi.org/10.3102/0034654308321456" }
+    - { label: "Richardson（2012）大學生成績相關因素統合分析", url: "https://doi.org/10.1037/a0026838" }
+exam: 必背四個來源，並能判斷情境屬於哪一種。也常考自我效能與自尊、結果預期的差別。
+terms: [自我效能, 親身成就, 替代經驗, 口頭說服]
+difficulty: 核心
+readScope: 摘要

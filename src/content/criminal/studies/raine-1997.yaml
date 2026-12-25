@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 2
+authors: Raine, A., Buchsbaum, M., & Lacasse, L.
+year: 1997
+title: "Brain abnormalities in murderers indicated by positron emission tomography"
+venue: "Biological Psychiatry, 42(6), 495–508"
+doi: 10.1016/s0006-3223(96)00362-9
+url: https://doi.org/10.1016/s0006-3223(96)00362-9
+oneLine: 一群以精神失常抗辯的殺人被告，前額葉的葡萄糖代謝平均較低。
+question: 以精神失常為由主張無罪的殺人被告，腦部活動與一般人有什麼不同？
+method: 腦造影的組間比較。41 名主張因精神失常而無罪的殺人被告，與 41 名年齡、性別配對的對照者，在進行持續注意作業時接受正子斷層造影（PET）。
+result: 被告組在前額葉皮質、部分頂葉區域與胼胝體的葡萄糖代謝較低，杏仁核、視丘與內側顳葉則出現左側低於右側的不對稱。作者把結果稱為初步發現。
+limits: 樣本是提出精神失常抗辯的特殊群體，不能代表所有殺人犯，更不能代表有心理疾患的人。造影在案發之後進行，無法判斷差異是原因、結果，或來自其他經驗。組平均差異也不能用來判斷個人。
+evidence:
+  status: 有爭議
+  reason: 反社會群體的前額葉平均差異，在 Yang 與 Raine（2009）的統合分析中獲得支持；但 Poldrack 等人（2018）指出，用神經科學資料評估個人暴力風險的效用仍未確立。
+  sources:
+    - { label: "Yang 與 Raine（2009）前額葉造影統合分析", url: "https://doi.org/10.1016/j.pscychresns.2009.03.012" }
+    - { label: "Poldrack 等人（2018）神經科學預測暴力的回顧", url: "https://doi.org/10.1016/j.tics.2017.11.003" }
+exam: 常考「組間差異能不能推論因果或個人」。作答時務必指出樣本的特殊性與先後順序問題。
+terms: [正子斷層造影, 前額葉皮質, 組間差異]
+difficulty: 核心
+readScope: 摘要

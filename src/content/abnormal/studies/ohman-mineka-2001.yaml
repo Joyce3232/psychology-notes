@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 3
+authors: Öhman, A., & Mineka, S.
+year: 2001
+title: "Fears, phobias, and preparedness: Toward an evolved module of fear and fear learning"
+venue: "Psychological Review, 108(3), 483–522"
+doi: 10.1037/0033-295x.108.3.483
+url: https://doi.org/10.1037/0033-295x.108.3.483
+oneLine: 主張人有一套演化而來的恐懼模組，對古老威脅特別敏感。
+question: 為什麼人比較容易對某些事物產生恐懼與畏懼症？
+method: 理論與文獻回顧，整合人與猴子的制約研究、錯覺相關、無法覺察的刺激呈現，以及動物神經科學的證據。
+result: 作者提出「恐懼模組」的四項特徵：較容易被演化上相關的刺激啟動、自動運作、較不受認知控制，以及以杏仁核為中心的專屬神經迴路。
+limits: 事後推論演化歷史很難直接檢驗。文化經驗也會讓蛇與蜘蛛更常和危險連結，必須與演化解釋區分。
+evidence:
+  status: 有爭議
+  reason: Åhs 等人（2018）回顧 32 個人類制約實驗，只有 31% 發現對蛇與蜘蛛圖片的制約反應較難消弱，認為整體證據不足以用準備性解釋特定畏懼症的起源。這主要挑戰其中一項預測，不等於所有主張都被推翻。
+  sources:
+    - { label: "Åhs（2018）生物準備性與消弱的系統性回顧", url: "https://doi.org/10.1016/j.neubiorev.2018.10.017" }
+exam: 常考恐懼模組的四項特徵，以及準備性如何補充古典制約。論述時要同時提出反面證據。
+terms: [生物準備性, 恐懼模組, 特定畏懼症]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 9
+authors: Eberhardt, J. L., Davies, P. G., Purdie-Vaughns, V. J., & Johnson, S. L.
+year: 2006
+title: "Looking Deathworthy: Perceived Stereotypicality of Black Defendants Predicts Capital-Sentencing Outcomes"
+venue: "Psychological Science, 17(5), 383–386"
+doi: 10.1111/j.1467-9280.2006.01716.x
+url: https://doi.org/10.1111/j.1467-9280.2006.01716.x
+oneLine: 在被害者為白人的案件中，外貌越符合刻板印象的黑人被告越可能被判死刑。
+question: 同為黑人被告，外貌被認為多符合刻板印象，是否與死刑判決有關？
+method: 檔案研究。由評分者判斷黑人被告的外貌有多符合社會對黑人的刻板印象，再與實際的死刑量刑結果比對，並以統計控制多項案件因素。
+result: 控制多項因素後，在被害者為白人的案件中，外貌被評為越符合刻板印象的被告，被判死刑的可能性越高。
+limits: 這是相關研究，仍可能有未控制的案件差異。資料反映美國特定時空的死刑案件與種族關係，不能直接套用到台灣。評分的是他人的知覺，不是被告本身的特質。
+evidence:
+  status: 獲支持
+  reason: Blair 等人（2004）與 King 與 Johnson（2016）用其他地區的量刑資料，也發現臉部特徵與較重的刑罰有關。不過兩者研究的是一般量刑，不是死刑；後者的臉部特徵效果在白人被告身上反而較明顯。
+  sources:
+    - { label: "Blair（2004）臉部特徵與量刑", url: "https://doi.org/10.1111/j.0956-7976.2004.00739.x" }
+    - { label: "King（2016）膚色、臉部特徵與刑罰", url: "https://doi.org/10.1086/686941" }
+exam: 常考「種族之間」與「同一種族之內」的偏誤有何不同，以及相關研究為何要控制案件嚴重度等因素。
+terms: [刻板印象, 量刑差異, 統計控制]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 10
+authors: Salthouse, T. A.
+year: 1996
+title: "The processing-speed theory of adult age differences in cognition"
+venue: "Psychological Review, 103(3), 403–428"
+doi: 10.1037/0033-295x.103.3.403
+url: https://doi.org/10.1037/0033-295x.103.3.403
+oneLine: 處理速度變慢，可能是許多認知老化現象的共同原因。
+question: 成年後流體認知的年齡差異，能否用處理速度下降來說明？
+method: 理論性文章。整合多種速度與認知測量的資料，並檢視統計控制速度後，年齡的影響剩下多少。
+result: 提出有限時間與同時性兩個機制。各種速度測量共享相當多與年齡有關的變異；控制速度後，年齡對認知測量的影響大幅減少，與理論一致。
+limits: 主要依賴相關資料與統計控制，不能直接證明變慢造成其他能力下降。理論針對流體認知，不能說明語彙等知識為何維持得較好。
+evidence:
+  status: 獲支持
+  reason: Verhaeghen 與 Salthouse（1997）整合 91 項研究，支持速度與工作記憶是重要中介，但也發現並非所有年齡影響都由它們傳遞。速度是重要因素，不足以作為唯一原因。
+  sources:
+    - { label: "Verhaeghen（1997）年齡與認知統合分析", url: "https://doi.org/10.1037/0033-2909.122.3.231" }
+exam: 必考兩個機制的區別：有限時間是「後面來不及做」，同時性是「前面結果已消失」。
+terms: [處理速度, 流體智力, 認知老化]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: educational
+chapter: 3
+authors: Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R.
+year: 2008
+title: "Learning Styles: Concepts and Evidence"
+venue: "Psychological Science in the Public Interest, 9(3), 105–119"
+doi: 10.1111/j.1539-6053.2009.01038.x
+url: https://doi.org/10.1111/j.1539-6053.2009.01038.x
+oneLine: "人確實有偏好，但依「學習風格」配對教學缺乏足夠證據。"
+question: "依照學生的學習風格調整教學方式，真的能讓他們學得更好嗎？"
+method: "文獻回顧。作者先訂出合格證據的條件：依風格分組、隨機分派到不同教法、接受相同測驗，並出現風格與教法的交叉式交互作用；再檢視既有研究是否符合。"
+result: "人會表達對呈現方式的偏好，特定能力也有差異。但幾乎找不到符合條件的交互作用證據，有些方法適當的研究甚至與配對假設相反。作者認為目前沒有充分理由把學習風格評量納入一般教學。"
+limits: "作者也指出，許多版本從未被好好檢驗，不能說所有學習風格的主張都已被推翻。"
+evidence:
+  status: 獲支持
+  reason: "Clinton-Lisell 與 Litzinger（2024）的統合分析得到小的配對優勢（g = 0.31），但只有 26% 的測量出現支持配對假設的交叉型態，且研究品質偏低。他們同樣認為不值得廣泛採用，因此「不建議推廣」的結論仍獲支持。"
+  sources:
+    - { label: "Clinton-Lisell（2024）學習風格配對假設統合分析", url: "https://doi.org/10.3389/fpsyg.2024.1428732" }
+exam: "常考「要什麼證據才算支持學習風格」：關鍵是交互作用，不是主效果，也不是學生說自己喜歡哪一種。"
+terms: [學習風格, 配對假設, 性向與處理交互作用]
+difficulty: 核心
+readScope: 摘要

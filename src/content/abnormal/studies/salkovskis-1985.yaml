@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 4
+authors: Salkovskis, P. M.
+year: 1985
+title: "Obsessional-compulsive problems: A cognitive-behavioural analysis"
+venue: "Behaviour Research and Therapy, 23(5), 571–583"
+doi: 10.1016/0005-7967(85)90105-6
+url: https://doi.org/10.1016/0005-7967(85)90105-6
+oneLine: 困擾強迫症患者的，是對闖入念頭所賦予的責任意義。
+question: 一般人也會有闖入念頭，為什麼有些人會發展成強迫問題？
+method: 理論文章。Salkovskis 以認知行為觀點分析強迫意念、評估與儀式的關係，並提出治療方向。
+result: 模式主張，闖入念頭被解讀為「我必須為可能的傷害負責」時，會引發不安與中和行為。中和帶來短暫放鬆，卻使念頭與責任信念持續。
+limits: 理論文章不能確立因果。並非所有強迫症狀都以責任為中心，有些排列行為較接近「感覺不對勁」。
+evidence:
+  status: 有爭議
+  reason: Pozza 與 Dèttore（2014）的統合分析發現，強迫症患者的責任信念強於健康者與焦慮疾患者，但後一比較可能受發表偏誤影響。Myers 與 Wells（2005）則發現，控制後設認知與擔憂後，責任便不再能預測症狀。
+  sources:
+    - { label: "Pozza（2014）責任信念特異性統合分析", url: "https://doi.org/10.12691/rpbs-2-4-1" }
+    - { label: "Myers（2005）責任與後設認知的比較", url: "https://doi.org/10.1016/j.janxdis.2004.09.004" }
+exam: 常考「闖入念頭」與「對念頭的評估」要分開。能寫出責任信念、中和行為與負增強，才是完整循環。
+terms: [過度責任感, 闖入念頭, 中和行為]
+difficulty: 核心
+readScope: 書目

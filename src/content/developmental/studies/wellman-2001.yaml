@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 4
+authors: Wellman, H. M., Cross, D., & Watson, J.
+year: 2001
+title: "Meta-Analysis of Theory-of-Mind Development: The Truth about False Belief"
+venue: "Child Development, 72(3), 655–684"
+doi: 10.1111/1467-8624.00304
+url: https://doi.org/10.1111/1467-8624.00304
+oneLine: 整合 178 項研究，幼兒對錯誤信念的理解確實會隨年齡進步。
+question: 幼兒答錯錯誤信念作業，是題目太難，還是概念真的還在發展？
+method: 統合分析。納入 178 項研究，檢驗年齡、國家與作業特徵如何影響兒童的表現。
+result: 包含年齡、國家與四項作業因素的模型，能解釋 55% 的表現變異。跨國家與作業形式，學齡前兒童都由低於機率水準進步到高於機率水準，作者認為這反映真正的概念改變。
+limits: 主要分析需要明確回答的作業，不能排除更小的嬰幼兒有其他形式的早期理解。納入的國家也不能代表所有文化。
+evidence:
+  status: 獲支持
+  reason: Liu 等人（2008）分析超過 3,000 名華語兒童，發現與北美平行的發展軌跡，但各地時間可相差兩年以上。至於更早的內隱理解，Kulke 等人（2018）的重現研究多半失敗，仍有爭議。
+  sources:
+    - { label: "Liu（2008）華語與北美兒童統合分析", url: "https://doi.org/10.1037/0012-1649.44.2.523" }
+    - { label: "Kulke（2018）內隱心智理論重現研究", url: "https://doi.org/10.1177/0956797617747090" }
+exam: 常考「作業因素」與「概念改變」兩種解釋的比較，以及統合分析如何處理互相矛盾的研究。
+terms: [統合分析, 錯誤信念作業, 概念改變]
+difficulty: 進階
+readScope: 摘要

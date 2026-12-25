@@ -1,0 +1,24 @@
+subject: general
+chapter: 11
+authors: Baillargeon, R., Spelke, E. S., & Wasserman, S.
+year: 1985
+title: "Object permanence in five-month-old infants"
+venue: "Cognition, 20(3), 191–208"
+doi: 10.1016/0010-0277(85)90008-3
+url: https://doi.org/10.1016/0010-0277(85)90008-3
+oneLine: 五個月大的嬰兒，可能已對「看不見的東西還在」有所預期。
+question: 嬰兒在會伸手尋找被藏起來的物體以前，是否已經具有物體恆存概念？
+method: 違反預期法。嬰兒先反覆觀看一塊像吊橋般來回轉動的板子，直到習慣。之後在板子後方放一個盒子，比較嬰兒看「板子碰到盒子就停下」與「板子好像穿過盒子繼續轉」兩種事件的時間。
+result: 嬰兒看「不可能事件」的時間較長。作者認為，這表示嬰兒知道被擋住的盒子仍然存在，也預期板子無法穿過它。
+limits: 注視時間是間接指標。看得比較久可能是感到意外，也可能是偏好熟悉或新奇的動作，單靠這個結果不容易分辨。
+evidence:
+  status: 有爭議
+  reason: Bogartz 等人（2000）與 Cashon 和 Cohen（2000）用擴充的設計發現，注視時間可用熟悉或新奇偏好解釋，不必假定嬰兒懂得物體恆存。Margoni 等人（2024）則回顧三十五年來的違反預期研究，說明此方法的依據、限制與對批評的回應。
+  sources:
+    - { label: "Bogartz（2000）旋轉板實驗的替代解釋", url: "https://doi.org/10.1207/s15327078in0104_3" }
+    - { label: "Cashon（2000）八個月大嬰兒的延伸研究", url: "https://doi.org/10.1207/s15327078in0104_4" }
+    - { label: "Margoni（2024）違反預期法概念回顧", url: "https://doi.org/10.1037/rev0000450" }
+exam: 常考違反預期法的邏輯，以及它如何挑戰 Piaget 對物體恆存出現時間的估計。進階題會問注視時間的替代解釋。
+terms: [物體恆存, 違反預期法, 習慣化]
+difficulty: 核心
+readScope: 書目

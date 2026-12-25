@@ -1,0 +1,22 @@
+subject: general
+chapter: 1
+authors: "Henrich, J., Heine, S. J., & Norenzayan, A."
+year: 2010
+title: "The weirdest people in the world?"
+venue: "Behavioral and Brain Sciences, 33(2–3), 61–83"
+doi: "10.1017/s0140525x0999152x"
+url: "https://doi.org/10.1017/s0140525x0999152x"
+oneLine: "心理學常用的研究樣本，其實是人類中相當特殊的一群。"
+question: "只用西方、受過教育、工業化、富裕、民主（WEIRD）社會的人做研究，結論能推論到全人類嗎？"
+method: "回顧文獻。作者整理行為科學中可以比較不同人群的資料，範圍包括視知覺、公平、合作、空間推理、道德推理與自我概念等。"
+result: "不同人群的實驗結果有相當大的差異，而且 WEIRD 樣本經常落在極端位置。只根據單一人群，沒有理由直接宣稱某個現象是人類共通的。"
+limits: "回顧能取得的跨文化資料並不完整，各領域差異大小也不同。「WEIRD」是方便的標籤，不代表西方社會內部都相同，也不能把世界簡單分成兩類。"
+evidence:
+  status: 有爭議
+  reason: "「不能預設單一樣本代表全人類」廣受重視，但文化差異有多大要看題目。Many Labs 2 重做 28 項研究，探索性比較發現 WEIRD 程度高與低的文化之間差異很小；結果的變動主要來自研究的是哪一個效果。"
+  sources:
+    - { label: "Klein（2018）Many Labs 2 跨樣本重現計畫", url: "https://doi.org/10.1177/2515245918810225" }
+exam: "常考 WEIRD 五個字母的意義、外在效度與概化問題，也適合用在評論研究限制的申論題。"
+terms: [WEIRD 樣本, 外在效度, 文化差異]
+difficulty: 核心
+readScope: 摘要

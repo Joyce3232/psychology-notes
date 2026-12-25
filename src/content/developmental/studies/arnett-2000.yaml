@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 9
+authors: Arnett, J. J.
+year: 2000
+title: "Emerging adulthood: A theory of development from the late teens through the twenties"
+venue: "American Psychologist, 55(5), 469–480"
+doi: 10.1037/0003-066x.55.5.469
+url: https://doi.org/10.1037/0003-066x.55.5.469
+oneLine: 18 到 25 歲可能是一段有別於青少年期與成年早期的探索時期。
+question: 從十多歲後期到二十多歲，是否應視為一個獨特的發展時期？
+method: 理論性文章。整理人口統計、主觀感受與認同探索的證據，並與青少年期及成年早期比較。
+result: Arnett 主張這段時期在人口特徵、主觀感受與認同探索上都有獨特之處，並強調它只存在於允許年輕人長期獨立探索角色的文化。
+limits: 它是理論主張，並非以同一批人長期追蹤來檢驗。年齡界線不是生理轉折點，也不能涵蓋沒有延長就學或必須提早工作的年輕人。
+evidence:
+  status: 有爭議
+  reason: 這個概念開啟大量研究，但 Côté（2014）批評它的方法與證據不足，並擔心誤導政策；Nelson（2020）回顧二十年後，也主張應重視年輕人路徑的差異及正負兩面影響。
+  sources:
+    - { label: "Côté（2014）對成年初顯期的批評", url: "https://doi.org/10.1080/10888691.2014.954451" }
+    - { label: "Nelson（2020）成年初顯期二十年回顧", url: "https://doi.org/10.1177/2167696820950884" }
+exam: 常考年齡範圍、主要特徵與文化限制。批評題可從階級差異與「是否算普遍階段」切入。
+terms: [成年初顯期, 自我認同, 文化脈絡]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: general
+chapter: 5
+authors: "Hobson, J. A., & McCarley, R. W."
+year: 1977
+title: "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process"
+venue: "American Journal of Psychiatry, 134(12), 1335–1348"
+doi: "10.1176/ajp.134.12.1335"
+url: "https://doi.org/10.1176/ajp.134.12.1335"
+oneLine: "夢可能是前腦替腦幹送來的訊號編出的故事。"
+question: "夢的形式特徵，能不能用睡眠時的腦部生理歷程來解釋？"
+method: "理論文章。作者整合當時作夢睡眠的神經生物學研究，提出活化合成假說。"
+result: "腦幹機制週期性地自動活化前腦，也活化感覺動作迴路；前腦再把這些訊息與記憶中的內容比對，合成夢境。神經傳導物質比例的改變，則可能說明為何醒來容易忘記夢。"
+limits: "這是根據生理資料提出的假說，不是直接觀察夢境如何形成。它較能說明夢的形式，例如動作多、片段跳躍，較難說明夢的內容為何常與個人關心的事有關。"
+evidence:
+  status: 有爭議
+  reason: "Solms（2000）主張作夢與 REM 睡眠可以分離，夢由前腦機制控制，腦幹只是眾多觸發來源之一。Nielsen（2000）也回顧指出，NREM 睡眠中同樣有心理活動。"
+  sources:
+    - { label: "Solms（2000）作夢與 REM 睡眠可以分離", url: "https://doi.org/10.1017/s0140525x00003988" }
+    - { label: "Nielsen（2000）REM 與 NREM 睡眠的心理活動回顧", url: "https://doi.org/10.1017/s0140525x0000399x" }
+exam: "常考與 Freud 夢的解析比較：活化合成假說從生理活化出發，不先假定夢有隱藏的願望。"
+terms: [活化合成假說, 快速眼動睡眠, 夢]
+difficulty: 核心
+readScope: 摘要

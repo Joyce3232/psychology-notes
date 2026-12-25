@@ -1,0 +1,23 @@
+subject: educational
+chapter: 8
+authors: Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G.
+year: 2008
+title: "Evidence-based Practices in Classroom Management: Considerations for Research to Practice"
+venue: "Education and Treatment of Children, 31(1), 351–380"
+doi: 10.1353/etc.0.0007
+url: https://doi.org/10.1353/etc.0.0007
+oneLine: 從文獻中整理出 20 項證據足以考慮採用的班級經營做法。
+question: 哪些班級經營做法有足夠的研究證據，值得老師在教室中使用？
+method: 系統性文獻搜尋。作者整理班級經營的實證研究，找出有證據支持的做法，並設計自評工具供老師檢查與改進。
+result: 共有 20 項做法被認為有足夠證據，可考慮在教室採用。作者把班級經營的核心放在增加教學時間、安排能提高投入與成就的教學活動，以及主動預防的行為管理。
+limits: 作者指出仍需要更多研究。「有證據」不代表每項做法的效果一樣大，也不代表在所有年齡、文化與教室都適用。
+evidence:
+  status: 獲支持
+  reason: Chaffee 等人（2017）統合 29 個單一個案研究，發現全班性介入能改善學生行為。Royer 等人（2018）對具體行為稱讚的回顧結果也是正向，但合格研究只有六篇，僅評為有潛力的實證做法。
+  sources:
+    - { label: "Chaffee（2017）全班性行為介入統合分析", url: "https://doi.org/10.17105/spr-2017-0015.v46-2" }
+    - { label: "Royer（2018）具體行為稱讚系統性回顧", url: "https://doi.org/10.1177/0741932517751054" }
+exam: 常以情境題要求選出預防性的做法，例如教導期待、增加參與、具體稱讚。注意不要只寫處罰。
+terms: [班級經營, 具體行為稱讚, 實證做法]
+difficulty: 核心
+readScope: 摘要

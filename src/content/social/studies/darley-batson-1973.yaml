@@ -1,0 +1,22 @@
+subject: social
+chapter: 9
+authors: Darley, J. M., & Batson, C. D.
+year: 1973
+title: "\"From Jerusalem to Jericho\": A study of situational and dispositional variables in helping behavior"
+venue: "Journal of Personality and Social Psychology, 27(1), 100–108"
+doi: 10.1037/h0034449
+url: https://doi.org/10.1037/h0034449
+oneLine: 趕時間的人較少停下來幫助倒在路邊的人。
+question: 會不會助人，主要取決於當下情境，還是個人的宗教性格與正在想的事？
+method: 現場實驗。受試者從一棟建築走到另一棟，途中遇見一名衣著破舊、癱坐在路旁的人。研究者改變趕時間的程度與準備演講的主題，並測量宗教性格。
+result: 趕時間的人較可能直接走過。要講「好撒馬利亞人」寓言的人，助人機會沒有明顯較高；宗教性格也無法預測是否助人，但和停下來之後的助人方式有關。
+limits: 只使用一種求助情境與特定受試者。沒有發現顯著差異，不代表演講主題或性格毫無影響；趕時間的人也可能是在兩種責任之間為難。
+evidence:
+  status: 有爭議
+  reason: 趕時間會影響助人，但解釋未定。Batson 等人（1978）發現，趕時間的人是否助人，會受「遲到對實驗者有多重要」影響，顯示這可能是責任衝突，不只是冷漠。目前沒有找到大型的直接重現研究。
+  sources:
+    - { label: "Batson（1978）趕時間是冷漠還是責任衝突", url: "https://doi.org/10.1177/014616727800400120" }
+exam: 常用來說明情境的力量。答題時要區分「是否幫忙」與「怎麼幫忙」，並避免寫成「性格完全沒有用」。
+terms: [利社會行為, 情境因素, 時間壓力]
+difficulty: 入門
+readScope: 摘要

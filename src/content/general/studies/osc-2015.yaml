@@ -1,0 +1,23 @@
+subject: general
+chapter: 2
+authors: "Open Science Collaboration"
+year: 2015
+title: "Estimating the reproducibility of psychological science"
+venue: "Science, 349(6251), aac4716"
+doi: "10.1126/science.aac4716"
+url: "https://doi.org/10.1126/science.aac4716"
+oneLine: "重做 100 篇心理學研究後，只有約三分之一再次達到顯著。"
+question: "已發表的心理學研究，重新做一次能得到相同結果嗎？"
+method: "大型重現計畫。團隊從三本心理學期刊選出 100 個實驗與相關研究，用高檢定力的設計重做，並盡可能使用原始材料。"
+result: "原始研究有 97% 達到統計顯著，重現研究只有 36%。重現的效果量平均約為原始的一半；依主觀評定，39% 的效果算是成功重現。"
+limits: "不同的「成功」標準會得到不同比例。研究來自三本期刊，不能代表整個心理學。一次重現失敗，也不等於原始效果一定不存在。"
+evidence:
+  status: 有爭議
+  reason: "重現率應如何解讀有爭論：Gilbert 等人（2016）認為本文有統計錯誤，資料甚至可能支持重現率很高的結論。不過 Many Labs 2 以大樣本重做 28 項研究，也只有 15 項（54%）在相同方向達到顯著，效果量也普遍變小。"
+  sources:
+    - { label: "Gilbert（2016）對本研究的評論", url: "https://doi.org/10.1126/science.aad7243" }
+    - { label: "Klein（2018）Many Labs 2 跨樣本重現計畫", url: "https://doi.org/10.1177/2515245918810225" }
+exam: "常考 97% 與 36% 的對比、重現失敗的可能原因，以及如何改善研究做法。"
+terms: [重現性, 效果量, 發表偏誤]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 7
+authors: Pinquart, M.
+year: 2017
+title: "Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis"
+venue: "Developmental Psychology, 53(5), 873–932"
+doi: 10.1037/dev0000295
+url: https://doi.org/10.1037/dev0000295
+oneLine: 嚴厲控制與心理控制，跟孩子的外化問題關聯最強，而且影響是雙向的。
+question: 哪些教養向度與風格，與兒童和青少年的外化問題有關？方向為何？
+method: 統合分析。整合 1,435 項研究，同時檢視同時點與縱貫的關聯。
+result: 溫暖、行為控制、給予自主與威信型教養，和外化問題呈很小到小的負向關聯；嚴厲控制、心理控制以及專制、寬容、忽視型教養則與較多問題有關。溫暖、嚴厲控制、心理控制等多項向度與外化問題互相預測。
+limits: 資料以相關研究為主，縱貫預測也不能完全排除遺傳與其他共同原因。結果會因孩子年齡、評定者與測量品質而改變。
+evidence:
+  status: 獲支持
+  reason: Pinquart 與 Kauser（2018）的跨文化分析得到方向一致的結果；Gershoff 等人（2017）用配對法也支持嚴厲管教中的體罰，會預測後續外化問題增加。關聯屬於小效果，因果強度仍需謹慎。
+  sources:
+    - { label: "Pinquart（2018）教養風格的跨文化統合分析", url: "https://doi.org/10.1037/cdp0000149" }
+    - { label: "Gershoff（2017）以配對法檢驗體罰與外化問題", url: "https://doi.org/10.1177/0956797617729816" }
+exam: 常考行為控制與心理控制的差別，以及「雙向影響」對傳統教養觀點的修正。
+terms: [行為控制, 心理控制, 雙向影響]
+difficulty: 核心
+readScope: 摘要

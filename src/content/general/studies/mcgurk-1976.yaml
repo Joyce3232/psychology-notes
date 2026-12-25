@@ -1,0 +1,23 @@
+subject: general
+chapter: 4
+authors: "McGurk, H., & MacDonald, J."
+year: 1976
+title: "Hearing lips and seeing voices"
+venue: "Nature, 264(5588), 746–748"
+doi: "10.1038/264746a0"
+url: "https://doi.org/10.1038/264746a0"
+oneLine: "嘴形會改變你「聽到」的語音。"
+question: "看到的嘴形會不會影響聽到的語音？"
+method: "實驗法。研究者把一種音節的聲音配上另一種音節的嘴形影片，例如聲音是「ba」、嘴形是「ga」，請受試者說出聽到什麼。"
+result: "許多人聽到的是兩者都不是的第三種音，例如「da」。只聽聲音時，同樣的錄音很容易正確辨認。"
+limits: "刺激是人工拼接的單一音節，與日常對話差距很大。不是每個人、每組材料都會產生錯覺。"
+evidence:
+  status: 獲支持
+  reason: "視覺會影響語音知覺的現象受到廣泛使用與研究。但 Alsius 等人（2018）指出，不同研究的錯覺強度差異極大，把它當成日常視聽整合的指標要很小心；Magnotti 與 Beauchamp（2018）也顯示，已發表的族群差異常被高估。"
+  sources:
+    - { label: "Alsius（2018）McGurk 效應四十年回顧", url: "https://doi.org/10.1163/22134808-00002565" }
+    - { label: "Magnotti（2018）族群差異被高估", url: "https://doi.org/10.1371/journal.pone.0202908" }
+exam: "常考聲音、嘴形與知覺結果的配對，以及它說明語音知覺是多感官整合的結果。"
+terms: [McGurk 效應, 多感官整合, 語音知覺]
+difficulty: 入門
+readScope: 書目

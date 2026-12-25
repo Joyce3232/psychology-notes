@@ -1,0 +1,23 @@
+subject: social
+chapter: 6
+authors: Burger, J. M.
+year: 2009
+title: "Replicating Milgram: Would people still obey today?"
+venue: "American Psychologist, 64(1), 1–11"
+doi: 10.1037/a0010932
+url: https://doi.org/10.1037/a0010932
+oneLine: 用較安全的部分重現程序，服從率只比 45 年前略低。
+question: 在保護受試者的前提下，現代人是否仍會像 Milgram 的受試者那樣服從？
+method: 部分重現 Milgram 的實驗 5。70 名成人進行到第一次聽見學習者口頭抗議的 150 伏特為止，研究者便停止程序。另設一組，先看到同謀者拒絕實驗者的指示。
+result: 服從率只略低於 Milgram 當年的結果。看過他人拒絕的人，服從的比例與沒看過的人相近。男女的服從率沒有差異；同理關懷與控制慾可能影響部分反應。
+limits: 程序在 150 伏特停止，之後會不會繼續只能估計。依據是 Milgram 的受試者中，過了這一點的人有 79% 一直做到最後。為了安全所做的安排，也使情境與原研究不同。
+evidence:
+  status: 獲支持
+  reason: Doliński 等人（2017）在波蘭採用 Burger 的程序，得到相近的高服從率。Haslam 等人（2014）合併 Milgram 的 21 種情境，全程服從率平均為 43.6%，並隨情境大幅變動，提醒我們不能只看單一數字。
+  sources:
+    - { label: "Doliński（2017）波蘭的部分重現", url: "https://doi.org/10.1177/1948550617693060" }
+    - { label: "Haslam（2014）Milgram 各情境的綜合分析", url: "https://doi.org/10.1371/journal.pone.0093927" }
+exam: 常考 150 伏特為何是關鍵停止點、部分重現如何兼顧倫理與比較性，以及由此推估最終服從率的限制。
+terms: [服從, 部分重現, 研究倫理]
+difficulty: 核心
+readScope: 摘要

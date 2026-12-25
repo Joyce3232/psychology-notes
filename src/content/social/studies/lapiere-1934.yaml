@@ -1,0 +1,23 @@
+subject: social
+chapter: 5
+authors: LaPiere, R. T.
+year: 1934
+title: "Attitudes vs. Actions"
+venue: "Social Forces, 13(2), 230–237"
+doi: 10.2307/2570339
+url: https://doi.org/10.2307/2570339
+oneLine: 業者回信說不接待華人，先前卻幾乎都接待了。
+question: 人在問卷上表達的態度，能不能代表他在實際情境中的行為？
+method: 田野觀察加上郵寄問卷。LaPiere 與一對年輕的華人夫婦在美國旅行，記錄旅館與餐館是否接待；事後再寫信詢問這些業者願不願意接待華人。
+result: 實際造訪時，幾乎所有業者都接待了他們。但回信的業者中，絕大多數表示不願意接待。
+limits: 回信者不一定是當時接待的人，信中問的是抽象的群體，與面對面的客人不同。研究者在場也可能影響接待，又沒有對照組。研究背景是當時美國針對亞裔的歧視，應當作歷史脈絡理解。
+evidence:
+  status: 有爭議
+  reason: 把它解讀為「態度不能預測行為」並不成立，Kraus（1995）整合 88 個研究後得到 r = .38 的平均相關。Dockery 與 Bedeian（1989）也指出，本研究常被誤讀，它真正顯示的是問卷上的回答與實際行動傾向之間的落差。
+  sources:
+    - { label: "Kraus（1995）態度預測行為統合分析", url: "https://doi.org/10.1177/0146167295211007" }
+    - { label: "Dockery（1989）LaPiere 研究的重新檢視", url: "https://doi.org/10.2224/sbp.1989.17.1.9" }
+exam: 常考態度與行為不一致，並要求指出方法缺陷。加上「相符原則」說明何時能預測，答案會更完整。
+terms: [態度與行為一致性, 相符原則, 田野研究]
+difficulty: 入門
+readScope: 書目

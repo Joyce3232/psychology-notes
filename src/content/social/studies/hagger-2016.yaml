@@ -1,0 +1,23 @@
+subject: social
+chapter: 4
+authors: Hagger, M. S., Chatzisarantis, N. L. D., Alberts, H., Anggono, C. O., Batailler, C., et al.
+year: 2016
+title: "A Multilab Preregistered Replication of the Ego-Depletion Effect"
+venue: "Perspectives on Psychological Science, 11(4), 546–573"
+doi: 10.1177/1745691616652873
+url: https://doi.org/10.1177/1745691616652873
+oneLine: 23 個實驗室合作檢驗自我耗損，平均效果接近零。
+question: 用標準化程序與預先註冊的分析，能不能重現自我耗損效果？
+method: 註冊重現報告。23 個實驗室、共 2,141 人，使用同一套先後作業程序：先做需要自我控制的作業，再測量另一項作業的表現，最後合併各實驗室的結果。
+result: 平均效果為 d = 0.04，95% 信賴區間為 -0.07 到 0.15，包含零，沒有得到穩定耗損效果的證據。
+limits: 只採用一套程序。支持者質疑第一項作業是否真的足以造成耗損，因此本研究不能單獨否定所有形式的自我耗損。
+evidence:
+  status: 獲支持
+  reason: 這裡評估的是「耗損效果遠小於早期文獻」的結論。Vohs 等人（2021）以 3,531 人得到 d = 0.06 且不顯著，方向一致；Dang 等人（2020）換用其他作業則得到小而顯著的 d = 0.10。是否完全為零仍有爭論，但都遠小於中等效果。
+  sources:
+    - { label: "Vohs（2021）36 個實驗室的檢驗", url: "https://doi.org/10.1177/0956797621989733" }
+    - { label: "Dang（2020）12 個實驗室的重現", url: "https://doi.org/10.1177/1948550619887702" }
+exam: 常用來考信賴區間的解讀（包含零）、預先註冊的好處，以及為何大量早期正向結果仍可能高估效果。
+terms: [註冊重現報告, 自我耗損, 信賴區間]
+difficulty: 進階
+readScope: 摘要

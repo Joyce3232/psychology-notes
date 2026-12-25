@@ -1,0 +1,23 @@
+subject: social
+chapter: 6
+authors: Cialdini, R. B., Vincent, J. E., Lewis, S. K., Catalan, J., Wheeler, D., & Darby, B. L.
+year: 1975
+title: "Reciprocal concessions procedure for inducing compliance: The door-in-the-face technique"
+venue: "Journal of Personality and Social Psychology, 31(2), 206–215"
+doi: 10.1037/h0076284
+url: https://doi.org/10.1037/h0076284
+oneLine: 先提一個會被拒絕的大要求，再退一步，對方較容易答應。
+question: 提出極端要求並遭拒絕後，再改提較小的要求，會不會比直接提出小要求更有效？
+method: 三個實驗。實驗組先聽到極端的請求並拒絕，接著聽到較小的請求；對照組只聽到較小的請求。各實驗另設控制條件，用來檢驗「互相讓步」的解釋。
+result: 三個實驗中，先拒絕大要求的人都比較願意答應小要求。其他控制條件的結果，支持效果來自「對方讓步，我也該讓步」的互惠規範。
+limits: 互惠讓步是由條件之間的差異推論而來。後來的統合分析發現，兩次要求間隔短、主題屬於利他性質時才較有效，不能當成萬用技巧。
+evidence:
+  status: 獲支持
+  reason: Genschow 等人（2021）在另一個國家直接重現，順從率與四十多年前相近，也支持互惠讓步的解釋。Dillard 等人（1984）的統合分析則提醒，平均效果小，且需要合適的條件。
+  sources:
+    - { label: "Genschow（2021）直接重現", url: "https://doi.org/10.1037/pspa0000261" }
+    - { label: "Dillard（1984）連續要求策略統合分析", url: "https://doi.org/10.1111/j.1468-2958.1984.tb00028.x" }
+exam: 常考為何第二個要求要由同一個人緊接著提出，以及它和腳在門檻內法在順序與機制上的不同。
+terms: [以退為進, 互惠規範, 順從]
+difficulty: 入門
+readScope: 摘要

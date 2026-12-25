@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 6
+authors: Kagan, J., Reznick, J. S., & Snidman, N.
+year: 1988
+title: "Biological Bases of Childhood Shyness"
+venue: "Science, 240(4849), 167–171"
+doi: 10.1126/science.3353713
+url: https://doi.org/10.1126/science.3353713
+oneLine: 兩歲時特別怕生的孩子，多數到七歲仍然安靜退縮。
+question: 幼兒面對陌生事物的反應差異能維持多久？是否與生理差異有關？
+method: 兩項縱貫研究。選出在陌生情境中極端退縮或極端大膽的 2 歲幼兒，追蹤到 7 歲，並比較周邊生理反應。
+result: 到 7 歲時，退縮組多數人與陌生的孩子和大人相處時安靜而迴避，大膽組多數人健談且樂於互動。兩組的生理反應也有差異。
+limits: 研究挑選兩端的孩子，不能代表一般幼兒。邊緣系統較易激起是作者依周邊生理指標提出的推論，並非直接觀察大腦；「多數」也表示有人改變。
+evidence:
+  status: 獲支持
+  reason: Tang 等人（2020）從嬰兒期追蹤到 26 歲，發現行為抑制能預測較內向的人格與較多內化問題；Clauss 與 Blackford（2012）的統合分析則顯示它與社交焦慮症風險有關。先天生理機制的細節仍在研究。
+  sources:
+    - { label: "Tang（2020）行為抑制的三十年追蹤", url: "https://doi.org/10.1073/pnas.1917376117" }
+    - { label: "Clauss（2012）行為抑制與社交焦慮統合分析", url: "https://doi.org/10.1016/j.jaac.2012.08.002" }
+exam: 常考行為抑制的定義與氣質的穩定性。注意「穩定」是相對的，風險因子也不等於必然發病。
+terms: [行為抑制, 氣質, 縱貫研究]
+difficulty: 核心
+readScope: 摘要

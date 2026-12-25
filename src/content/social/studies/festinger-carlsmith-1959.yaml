@@ -1,0 +1,22 @@
+subject: social
+chapter: 5
+authors: Festinger, L., & Carlsmith, J. M.
+year: 1959
+title: "Cognitive consequences of forced compliance"
+venue: "The Journal of Abnormal and Social Psychology, 58(2), 203–210"
+doi: 10.1037/h0041593
+url: https://doi.org/10.1037/h0041593
+oneLine: 為 1 美元說謊的人，比為 20 美元說謊的人更覺得無聊作業有趣。
+question: 一個人被引導說出違反自己看法的話之後，他的看法會改變嗎？報酬大小有什麼影響？
+method: 實驗法。大學生先做冗長無聊的作業，再應要求告訴下一位參與者作業很有趣，得到 1 美元或 20 美元；控制組不必這樣說。最後各組評定作業的有趣程度。
+result: 得到 1 美元的人，對作業的評價比 20 美元組與控制組更正面。作者認為，小額報酬不足以解釋自己的行為，因此產生較大的失調，並藉由改變看法來減少它。
+limits: 樣本是單一大學的男學生，欺瞞程序複雜。自我知覺理論不需要假設不適，也能解釋同樣的結果。
+evidence:
+  status: 有爭議
+  reason: Vaidis 等人（2024）以 39 個實驗室檢驗同屬誘導順從的程序，沒有發現高選擇組比低選擇組改變更多，但寫反態度文章與寫中性文章的人確實不同。這項研究重現的是操弄選擇自由的版本，不是 1 美元與 20 美元的版本。
+  sources:
+    - { label: "Vaidis（2024）誘導順從的多實驗室重現", url: "https://doi.org/10.1177/25152459231213375" }
+exam: 常考為何報酬少反而改變大（理由不足），以及認知失調與自我知覺兩種解釋的差別。注意依變項是對作業的評價，不是說謊的意願。
+terms: [認知失調, 誘導順從, 理由不足]
+difficulty: 核心
+readScope: 書目

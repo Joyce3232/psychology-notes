@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 6
+authors: Gottesman, I. I., & Shields, J.
+year: 1967
+title: A polygenic theory of schizophrenia
+venue: "Proceedings of the National Academy of Sciences, 58(1), 199–205"
+doi: 10.1073/pnas.58.1.199
+url: https://doi.org/10.1073/pnas.58.1.199
+oneLine: 思覺失調症的遺傳風險來自許多基因累加，不是單一基因決定。
+question: 思覺失調症在家族中的分布，用單一基因還是多個基因的模型比較說得通？
+method: 理論與模型分析。作者把多基因的閾值模型套用到親屬與雙胞胎的家族資料，檢視不同血緣關係的患病風險能否用同一種遺傳傾向解釋。
+result: 作者主張，許多作用微小的基因會累積成連續分布的「易感性」，再加上環境影響，超過某個閾值時才出現疾患。這能說明為什麼血緣越近風險越高，同卵雙胞胎卻不一定同時患病。
+limits: 當時無法直接檢驗基因，只能從家族資料反推。早期雙胞胎研究的診斷標準與取樣方式不一，家人之間也共享部分環境。
+evidence:
+  status: 獲支持
+  reason: 全基因體研究後來找到直接證據。Purcell 等人（2009）指出風險涉及數千個作用極小的常見變異；Trubetskoy 等人（2022）則辨識出 287 個相關的基因體位置。
+  sources:
+    - { label: "Purcell（2009）常見變異的多基因風險研究", url: "https://doi.org/10.1038/nature08185" }
+    - { label: "Trubetskoy（2022）全基因體關聯研究", url: "https://doi.org/10.1038/s41586-022-04434-5" }
+exam: 常考「多基因」與「閾值」的意思，以及它和素質壓力模式的關係。同卵雙胞胎的同病率不到百分之百，是環境也有作用的重要論據。
+terms: [多基因理論, 閾值模型, 同病率]
+difficulty: 核心
+readScope: 書目

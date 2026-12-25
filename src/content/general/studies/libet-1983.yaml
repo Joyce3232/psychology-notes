@@ -1,0 +1,23 @@
+subject: general
+chapter: 5
+authors: "Libet, B., Gleason, C. A., Wright, E. W., & Pearl, D. K."
+year: 1983
+title: "Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential): The unconscious initiation of a freely voluntary act"
+venue: "Brain, 106(3), 623–642"
+doi: "10.1093/brain/106.3.623"
+url: "https://doi.org/10.1093/brain/106.3.623"
+oneLine: "腦部的準備活動，早於人回報「我想動」的時間。"
+question: "自發動作之前，是腦部活動先開始，還是「想要動」的意識先出現？"
+method: "實驗法。5 名受試者各參加至少 6 次實驗，自行決定何時做動作，並根據旋轉光點的位置，回報開始想動的時間。研究者同時記錄準備電位。"
+result: "在沒有預先計畫的系列中，準備電位的開始平均比回報的意圖早約 350 毫秒；有預先計畫的系列平均早約 800 毫秒。作者推論，自發動作可以由腦在無意識中啟動。"
+limits: "只有 5 名受試者，動作簡單而且沒有後果。意圖時間靠主觀回報，要精確判斷並不容易。準備電位先出現，也不等於決定已經做好。"
+evidence:
+  status: 有爭議
+  reason: "時間先後的現象很有名，解釋則分歧。Schurger 等人（2012）認為，準備電位可能來自自發神經波動的平均結果。Maoz 等人（2019）發現，任意決定前有準備電位，攸關捐款的審慎決定前卻明顯看不到，因此不宜推論到日常的重要決定。"
+  sources:
+    - { label: "Schurger（2012）準備電位的累積模型", url: "https://doi.org/10.1073/pnas.1210467109" }
+    - { label: "Maoz（2019）重要決定與任意決定的比較", url: "https://doi.org/10.7554/elife.39787" }
+exam: "常考準備電位、意圖時間、動作三者的先後順序，並評論「證明沒有自由意志」這個推論的漏洞。"
+terms: [準備電位, 自由意志, 意識]
+difficulty: 核心
+readScope: 摘要

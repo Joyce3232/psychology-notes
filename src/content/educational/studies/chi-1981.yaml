@@ -1,0 +1,23 @@
+subject: educational
+chapter: 5
+authors: Chi, M. T. H., Feltovich, P. J., & Glaser, R.
+year: 1981
+title: "Categorization and Representation of Physics Problems by Experts and Novices"
+venue: "Cognitive Science, 5(2), 121–152"
+doi: 10.1207/s15516709cog0502_2
+url: https://doi.org/10.1207/s15516709cog0502_2
+oneLine: "專家看到原理，新手看到斜面和彈簧。"
+question: "物理專家與新手在分類題目時，依據的特徵有什麼不同？"
+method: "四個實驗，使用題目分類作業與口語報告，比較專家與新手如何分類、類別連結哪些知識，以及題目的哪些特徵影響分類。"
+result: "兩組一開始就用不同的類別來理解題目。專家先抽取物理原理，再決定解法；新手則依題目的表面特徵來分類與著手。"
+limits: "結果受所選題目影響，且專家與新手的比較不是隨機分派，不能單憑這項研究說明專家知識如何形成。"
+evidence:
+  status: 有爭議
+  reason: "知識組織影響解題的觀點影響深遠，但鮮明的二分受到挑戰。Mason 與 Singh（2011）發現修微積分版普通物理的大學生與研究生的分類表現有很大重疊；Wolf 等人（2012）指出，能否區分專家與新手，對選用的題目非常敏感。"
+  sources:
+    - { label: "Mason（2011）大班學生的物理題分類研究", url: "https://doi.org/10.1103/physrevstper.7.020110" }
+    - { label: "Wolf（2012）題目組合如何影響專家與新手的區分", url: "https://doi.org/10.1103/physrevstper.8.020116" }
+exam: "常考「表面特徵」與「深層結構」的例子。教學應用是讓學生比較外表不同但原理相同的題目。"
+terms: [專家與新手, 深層結構, 表面特徵]
+difficulty: 核心
+readScope: 摘要

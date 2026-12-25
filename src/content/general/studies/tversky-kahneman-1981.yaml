@@ -1,0 +1,22 @@
+subject: general
+chapter: 8
+authors: Tversky, A., & Kahneman, D.
+year: 1981
+title: "The framing of decisions and the psychology of choice"
+venue: "Science, 211(4481), 453–458"
+doi: 10.1126/science.7455683
+url: https://doi.org/10.1126/science.7455683
+oneLine: 同一個問題換個說法，人的偏好可能整個反轉。
+question: 結果相同但描述方式不同時，人們的選擇會不會改變？
+method: 以多個決策問題讓不同受試者選擇，內容涉及假設與真實的金錢結果，以及攸關人命的方案；比較不同描述下的選擇。
+result: 描述方式改變時，偏好出現可預測的轉變，甚至反轉。這挑戰了理性選擇理論的前提：偏好不應隨問題的措辭而變。
+limits: 書面問題不完全等於真實決策，效果大小也隨題目與操弄方式而不同。
+evidence:
+  status: 獲支持
+  reason: Steiger 與 Kühberger（2018）校正發表偏誤後，仍得到中等大小的效果（d = 0.52），並指出它與 Many Labs 重現計畫的估計相近；如何解釋框架效應則仍有討論。
+  sources:
+    - { label: "Steiger（2018）框架效應統合分析再檢視", url: "https://doi.org/10.1027/2151-2604/a000321" }
+exam: 常考獲益框架傾向選確定、損失框架傾向冒險，並要求連結展望理論與損失趨避。
+terms: [框架效應, 展望理論, 風險偏好]
+difficulty: 核心
+readScope: 摘要

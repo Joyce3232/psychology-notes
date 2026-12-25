@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 9
+authors: Pennington, N., & Hastie, R.
+year: 1992
+title: "Explaining the evidence: Tests of the Story Model for juror decision making"
+venue: "Journal of Personality and Social Psychology, 62(2), 189–206"
+doi: 10.1037/0022-3514.62.2.189
+url: https://doi.org/10.1037/0022-3514.62.2.189
+oneLine: 陪審員把證據編成故事，故事好不好編會影響判決。
+question: 陪審員是逐項加總證據，還是先組成一個解釋性的故事再決定？
+method: 三個模擬陪審實驗。實驗一改變證據編成故事的難易度；實驗二與三比較「聽完全案才做一次判斷」與「每聽一段就判斷一次」。
+result: 故事容易建構與否，會影響判決以及證人可信度資訊的作用，但各組對證據的記憶相同，所以差異不能歸因於記得多少。全案結束後才判斷時，歷程較符合故事模式；逐段判斷時，較像不斷微調的錨定與調整。
+limits: 受試者是閱讀或聆聽案情的模擬陪審員，判決沒有真實後果，也未完整呈現團體評議。
+evidence:
+  status: 獲支持
+  reason: Huntley 與 Costanzo（2003）把故事模式延伸到民事的性騷擾案件，發現以故事為中介的模型更能解釋模擬陪審員的判決。
+  sources:
+    - { label: "Huntley（2003）民事案件的故事模式", url: "https://doi.org/10.1023/a:1021674811225" }
+exam: 常考故事模式的三步驟，以及實驗一為何要確認「證據記憶相同」：用來排除記憶差異這個替代解釋。
+terms: [故事模式, 模擬陪審, 錨定與調整]
+difficulty: 進階
+readScope: 摘要

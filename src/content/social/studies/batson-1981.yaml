@@ -1,0 +1,23 @@
+subject: social
+chapter: 9
+authors: Batson, C. D., Duncan, B. D., Ackerman, P., Buckley, T., & Birch, K.
+year: 1981
+title: "Is empathic emotion a source of altruistic motivation?"
+venue: "Journal of Personality and Social Psychology, 40(2), 290–302"
+doi: 10.1037/0022-3514.40.2.290
+url: https://doi.org/10.1037/0022-3514.40.2.290
+oneLine: 同理心高的人，即使可以輕易離開，仍願意代替對方受苦。
+question: 因同理而助人，是真的為了對方，還是為了消除自己的不舒服？
+method: 兩個實驗，採 2 × 2 設計。受試者看著另一名女大學生接受電擊，之後可以選擇代她承受剩下的電擊。研究操弄同理心高低，以及不幫忙時是否容易離開現場。
+result: 同理心低時，容易離開的人較少幫忙，符合利己動機。同理心高時，不論容不容易離開都願意幫忙，符合利他動機的預測。
+limits: 動機是由行為模式推論，沒有直接觀察到。同理心高的人仍可能想避免內疚、維持自我形象，或覺得對方與自己密不可分。
+evidence:
+  status: 有爭議
+  reason: 同理心能促進助人較少爭論，但它是否為純粹利他仍有爭議。Batson 與 Shaw（1991）認為累積證據支持利他動機；Cialdini 等人（1997）則發現，把「與對方一體的感覺」納入後，同理心的效果就消失。
+  sources:
+    - { label: "Batson（1991）利他動機的證據回顧", url: "https://doi.org/10.1207/s15327965pli0202_1" }
+    - { label: "Cialdini（1997）一體感的替代解釋", url: "https://doi.org/10.1037/0022-3514.73.3.481" }
+exam: 常考 2 × 2 的預測：同理心高低和逃離難易的交互作用，才是區分利他與利己動機的關鍵。
+terms: [同理心－利他假說, 利己動機, 交互作用]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: social
+chapter: 3
+authors: Malle, B. F.
+year: 2006
+title: "The actor-observer asymmetry in attribution: A (surprising) meta-analysis"
+venue: "Psychological Bulletin, 132(6), 895–919"
+doi: 10.1037/0033-2909.132.6.895
+url: https://doi.org/10.1037/0033-2909.132.6.895
+oneLine: 整合 173 個研究後，著名的行動者與觀察者差異幾乎消失。
+question: 「用情境解釋自己、用性格解釋別人」這個教科書說法，真的穩固嗎？
+method: 統合分析。整合 173 個已發表的研究，估計平均效果，並檢查哪些條件會改變差異。
+result: 平均效果只有 d = -0.016 到 0.095，接近零。差異只在部分條件下出現，例如行動者被描述得很特別、事件是假想的，或雙方關係親密。負面事件符合傳統說法，正面事件則相反。
+limits: 分析依賴原始研究對「性格」與「情境」的分類，而這種二分法本身就有爭議。
+evidence:
+  status: 獲支持
+  reason: Malle 等人（2007）用六個新研究再次檢驗，沒有找到傳統假說的證據，卻發現行動者與觀察者在其他解釋方式上有穩定差異。這些後續研究與本文出自同一位主要作者，仍需更多獨立檢驗。
+  sources:
+    - { label: "Malle（2007）行為解釋差異的六個研究", url: "https://doi.org/10.1037/0022-3514.93.4.491" }
+exam: 作答傳統定義後，加上「整體效果接近零、負面與正面事件方向相反」，就能呈現最新的理解。也可用來說明統合分析如何修正教科書。
+terms: [行動者與觀察者差異, 統合分析, 自利偏誤]
+difficulty: 進階
+readScope: 摘要

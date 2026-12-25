@@ -1,0 +1,22 @@
+subject: general
+chapter: 14
+authors: Cohen, S., Tyrrell, D. A. J., & Smith, A. P.
+year: 1991
+title: "Psychological Stress and Susceptibility to the Common Cold"
+venue: "New England Journal of Medicine, 325(9), 606–612"
+doi: 10.1056/nejm199108293250903
+url: https://doi.org/10.1056/nejm199108293250903
+oneLine: 同樣接觸感冒病毒，壓力越大的人越容易被感染。
+question: 心理壓力是否與身體抵抗感染的能力有關？
+method: 前瞻性研究。394 名健康受試者先填寫壓力問卷，再接受含有五種呼吸道病毒之一的鼻滴劑，另有 26 人使用生理食鹽水。之後隔離觀察，以病毒或抗體檢驗確認感染。
+result: 壓力程度越高，感染率與感冒率越高。感染率約從 74% 上升到 90%，臨床感冒率約從 27% 上升到 47%。年齡、抽菸、睡眠、運動與人格等因素都無法解釋這個關聯。
+limits: 病毒接觸由研究者安排，壓力則不是隨機分派，所以仍不能完全排除其他因素。五種病毒與健康自願者的結果，也不能直接推論到所有疾病。
+evidence:
+  status: 獲支持
+  reason: Pedersen 等人（2010）整合 27 項前瞻性研究，發現心理壓力與後續上呼吸道感染風險有關，相關效果量為 0.21，支持主要結論，也顯示關聯並不大。
+  sources:
+    - { label: "Pedersen（2010）壓力與呼吸道感染統合分析", url: "https://doi.org/10.1097/psy.0b013e3181f1d003" }
+exam: 常考劑量反應關係，以及為何讓所有人接觸病毒能排除「壓力大的人只是比較常接觸病毒」。
+terms: [心理神經免疫學, 劑量反應關係, 前瞻性研究]
+difficulty: 核心
+readScope: 摘要

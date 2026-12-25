@@ -1,0 +1,23 @@
+subject: educational
+chapter: 6
+authors: Weiner, B.
+year: 1985
+title: "An attributional theory of achievement motivation and emotion"
+venue: "Psychological Review, 92(4), 548–573"
+doi: 10.1037/0033-295x.92.4.548
+url: https://doi.org/10.1037/0033-295x.92.4.548
+oneLine: 怎麼解釋成功與失敗，會影響下一次的期望、情緒與行動。
+question: 人們對成敗原因的解釋，如何影響後來的動機與情緒？
+method: 理論性文章。Weiner 整合歸因、成就動機與情緒的研究，提出一套從結果、歸因到期望與情緒，再到行為的理論。
+result: 原因可用內外、穩定性、可控制性三個向度描述。穩定性主要影響對未來成敗的期望；三個向度也與不同情緒有關，例如自豪、無望、罪惡感、羞愧與同情。
+limits: 同一個原因在不同人眼中可能落在不同向度，例如能力不一定被看成固定不變。理論重視有意識的解釋，日常反應未必都經過仔細歸因。
+evidence:
+  status: 獲支持
+  reason: 統合 64 個研究的分析支持「責任判斷影響生氣與同情，情緒再影響助人或攻擊」的歷程，但那是人際情境。學業方面，一項準實驗發現歸因再訓練主要幫到失敗風險高的學生，效果並非人人相同。
+  sources:
+    - { label: "Rudolph（2004）助人與攻擊的歸因統合分析", url: "https://doi.org/10.1080/02699930341000248" }
+    - { label: "Hamm（2014）歸因再訓練準實驗", url: "https://doi.org/10.1080/01973533.2014.890623" }
+exam: 必考能力、努力、難度、運氣在三個向度上的分類。情境題常要求找出不利的歸因，並改寫成較有幫助的回饋。
+terms: [歸因, 穩定性, 可控制性, 歸因再訓練]
+difficulty: 核心
+readScope: 書目

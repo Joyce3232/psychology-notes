@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 3
+authors: Eimas, P. D., Siqueland, E. R., Jusczyk, P., & Vigorito, J.
+year: 1971
+title: "Speech Perception in Infants"
+venue: "Science, 171(3968), 303–306"
+doi: 10.1126/science.171.3968.303
+url: https://doi.org/10.1126/science.171.3968.303
+oneLine: 一個月大的嬰兒，已能用類似大人的方式區分語音。
+question: 還不會說話的嬰兒，是否像成人一樣把連續變化的聲音分成不同類別？
+method: 習慣化法。讓 1 個月與 4 個月大的嬰兒反覆聽一個合成語音，等反應下降後換成另一個語音，比較反應回升的程度。語音只在區分有聲與無聲子音的聲學向度上不同。
+result: 在聲學差異相同的情況下，兩個聲音若跨越成人的音素界線，反應回升較多；若屬於同一類別，回升較少。作者認為這是類別知覺的證據。
+limits: 使用合成語音與少數對比，不能代表所有語音。反應沒有明顯回升，也不表示嬰兒完全聽不出同類別內的差異。
+evidence:
+  status: 有爭議
+  reason: 嬰兒能分辨語音對比已被廣泛接受，爭議在於它是否為人類語言專屬的能力。Kuhl 與 Miller（1975）訓練絨鼠區分類似的子音，得到的界線與英語成人相近，顯示一般聽覺機制也可能產生這種結果。
+  sources:
+    - { label: "Kuhl（1975）絨鼠語音知覺研究", url: "https://doi.org/10.1126/science.1166301" }
+exam: 常考類別知覺的定義與習慣化法的判讀，也常要求說明動物研究為何會挑戰「語言專屬」的解釋。
+terms: [類別知覺, 習慣化, 音素]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 2
+authors: Felitti, V. J., Anda, R. F., Nordenberg, D., Williamson, D. F., Spitz, A. M., Edwards, V., Koss, M. P., & Marks, J. S.
+year: 1998
+title: "Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults"
+venue: "American Journal of Preventive Medicine, 14(4), 245–258"
+doi: 10.1016/s0749-3797(98)00017-8
+url: https://doi.org/10.1016/s0749-3797(98)00017-8
+oneLine: 童年逆境的種類越多，成年後的健康風險越高。
+question: 童年受虐與家庭功能失常的廣度，和成年後的健康行為與疾病有關嗎？
+method: 問卷調查。寄給 13,494 位曾在大型健康組織接受標準檢查的成人，9,508 人（70.5%）回覆。研究把七類逆境相加，再以邏輯迴歸控制人口變項。
+result: 超過一半的人至少經歷過一類，四分之一經歷過兩類以上。逆境類別越多，各項風險越高。與沒有逆境者相比，經歷四類以上者的酒精問題、藥物濫用、憂鬱與自殺企圖風險為 4 至 12 倍。
+limits: 逆境靠成人回憶，可能遺漏或記錯；樣本是參加同一健康組織的人。相加計分把性質與嚴重度不同的事件視為等值，而觀察資料也不能單獨證明因果。
+evidence:
+  status: 獲支持
+  reason: Hughes 等人（2017）統合 37 個研究，經歷四類以上逆境者在所有檢視的健康結果上風險都較高。不過 Baldwin 等人（2021）發現，逆境分數對「個人」的預測準確度很差。
+  sources:
+    - { label: "Hughes（2017）多重逆境與健康統合分析", url: "https://doi.org/10.1016/s2468-2667(17)30118-4" }
+    - { label: "Baldwin（2021）群體與個人預測的差別", url: "https://doi.org/10.1001/jamapediatrics.2020.5602" }
+exam: 常考劑量—反應關係，以及為什麼群體風險不能直接用來預測個人。也要指出回溯自陳的限制。
+terms: [童年逆境經驗, 劑量—反應關係, 風險因素]
+difficulty: 入門
+readScope: 摘要

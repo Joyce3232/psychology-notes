@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 10
+authors: Livingston, G., Huntley, J., Liu, K. Y., Costafreda, S. G., Selbæk, G., Alladi, S., et al.
+year: 2024
+title: "Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+venue: "The Lancet, 404(10452), 572–628"
+doi: 10.1016/s0140-6736(24)01296-0
+url: https://doi.org/10.1016/s0140-6736(24)01296-0
+oneLine: 失智症有 14 項可改變的風險因子，預防要從一生各階段著手。
+question: 目前的證據指出哪些失智症風險可以改變？預防、介入與照顧應怎麼做？
+method: 專家委員會報告。回顧既有研究，整理風險因子，並估計若消除這些因子，群體層級可能減少多少失智症。這不是單一實驗。
+result: 委員會把可改變的風險因子更新為 14 項，涵蓋教育、聽力與視力、心血管健康、生活習慣、憂鬱、社會孤立與空氣污染等，並主張預防應貫穿一生。
+limits: 群體可歸因比例建立在因果關係成立且因子能完全消除的假設上，不等於個人的預防保證。多數風險證據來自觀察研究，各國的因子分布也不同。
+evidence:
+  status: 尚未確認
+  reason: 風險因子與失智症的關聯有大量研究，但改變它們能減少多少病例仍待確認。FINGER 試驗（Ngandu 等人，2015）顯示多面向介入對認知分數有小幅好處，結果指標並非失智症；Suemoto 等人（2025）用同一套風險因子估計，巴西約有六成病例可歸因，說明這個比例會隨國家而變。
+  sources:
+    - { label: "Ngandu（2015）FINGER 多面向介入試驗", url: "https://doi.org/10.1016/s0140-6736(15)60461-5" }
+    - { label: "Suemoto（2025）巴西的可歸因比例估計", url: "https://doi.org/10.1016/j.lana.2025.101209" }
+exam: 常考失智症不等於正常老化，以及如何正確解讀「可歸因比例」。不要寫成照做就能避免失智。
+terms: [失智症, 可改變風險因子, 人口可歸因比例]
+difficulty: 進階
+readScope: 書目

@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 3
+authors: Adolph, K. E., Cole, W. G., Komati, M., Garciaguirre, J. S., Badaly, D., Lingeman, J. M., Chan, G. L. Y., & Sotsky, R. B.
+year: 2012
+title: "How Do You Learn to Walk? Thousands of Steps and Dozens of Falls per Day"
+venue: "Psychological Science, 23(11), 1387–1394"
+doi: 10.1177/0956797612446346
+url: https://doi.org/10.1177/0956797612446346
+oneLine: 嬰兒每小時走兩千多步、跌十幾次，走路是這樣練出來的。
+question: 在自由玩耍時，嬰兒究竟累積多少走路練習？既然會跌倒，為什麼還要從爬改成走？
+method: 自然觀察。記錄嬰兒自由玩耍時的爬行、步行與跌倒，並與傳統的直線步態測量比較。
+result: 12 到 19 個月大的嬰兒平均每小時走 2,368 步、跌倒 17 次。剛會走的嬰兒比熟練爬行者移動得更遠更快，跌倒率卻相近。隨著走路經驗增加，步數與距離變多，跌倒變少。
+limits: 每小時的數字來自玩耍時段，不能直接乘以 24 小時。經驗與進步同時出現，是相關的證據，成熟等其他因素也會有影響。
+evidence:
+  status: 獲支持
+  reason: Lee 等人（2017）觀察 97 名嬰兒 20 分鐘的自由玩耍，同樣發現自然步行多為短暫、彎曲且多方向，而且步態隨走路經驗進步。兩項研究來自同一研究群，仍需更多文化的資料。
+  sources:
+    - { label: "Lee（2017）自由玩耍步行研究", url: "https://doi.org/10.1111/desc.12615" }
+exam: 可用來反駁「走路只是成熟時間到了」的說法，並說明大量、分散而多變的練習如何支持動作發展。
+terms: [動作發展, 自然觀察, 分散練習]
+difficulty: 入門
+readScope: 摘要

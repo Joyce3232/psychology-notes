@@ -1,0 +1,23 @@
+subject: educational
+chapter: 9
+authors: Messick, S.
+year: 1995
+title: "Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning"
+venue: "American Psychologist, 50(9), 741–749"
+doi: 10.1037/0003-066x.50.9.741
+url: https://doi.org/10.1037/0003-066x.50.9.741
+oneLine: 效度是一個整體概念，要看分數的意義，也要看分數怎麼被使用。
+question: 內容、效標、建構三種效度，應該各自獨立，還是屬於同一個概念？
+method: 理論性文章。Messick 檢討傳統的效度分類，提出統合的建構效度觀點，並討論它如何用於實作評量。
+result: 傳統的三分法零散而不完整。統合的效度觀包含六個面向，分別是內容、實質、結構、類推性、外在與後果，可作為所有教育與心理測量的一般標準。
+limits: 六個面向很全面，但沒有規定要蒐集多少證據才夠，實際執行並不容易。測驗的社會後果該不該算進效度，學者看法不同。
+evidence:
+  status: 獲支持
+  reason: Kane（2013）的論證取向同樣主張，要驗證的是分數的解釋與使用，並須評估使用的後果。不過 Cizek 等人（2007）檢視已出版的測驗後發現，後果等證據在實務報告中幾乎被忽略，顯示理論與實務仍有落差。
+  sources:
+    - { label: "Kane（2013）效度驗證的論證取向", url: "https://doi.org/10.1111/jedm.12000" }
+    - { label: "Cizek（2007）測驗效度證據來源調查", url: "https://doi.org/10.1177/0013164407310130" }
+exam: 常考傳統三分法與統合觀的差別，以及六個面向的意義。寫作時要說「分數的解釋有效」，不要只說「測驗有效」。
+terms: [效度, 建構效度, 後果效度, 實作評量]
+difficulty: 進階
+readScope: 摘要

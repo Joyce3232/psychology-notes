@@ -1,0 +1,23 @@
+subject: general
+chapter: 15
+authors: Border, R., Johnson, E. C., Evans, L. M., Smolen, A., Berley, N., Sullivan, P. F., & Keller, M. C.
+year: 2019
+title: "No Support for Historical Candidate Gene or Candidate Gene-by-Interaction Hypotheses for Major Depression Across Multiple Large Samples"
+venue: "American Journal of Psychiatry, 176(5), 376–387"
+doi: 10.1176/appi.ajp.2018.18070881
+url: https://doi.org/10.1176/appi.ajp.2018.18070881
+oneLine: 用數萬到數十萬人的資料檢驗，過去熱門的「憂鬱基因」都站不住腳。
+question: 文獻中最常研究的憂鬱候選基因，在大型樣本中還能找到效果嗎？
+method: 預先註冊的分析。選出被研究過至少 10 次的 18 個候選基因，在 62138 人到 443264 人的樣本中，檢驗主效果、與環境的交互作用及整個基因的效果，並採用多種憂鬱定義。
+result: 沒有找到候選基因多型性與憂鬱有關，或會調節環境影響的清楚證據。這組候選基因和憂鬱的關聯，沒有比其他基因更強。測量誤差不太能解釋這些結果。
+limits: 否定的是這些歷史候選基因，而不是「憂鬱與遺傳無關」。大型資料的憂鬱測量有時較簡略，雖然作者認為這不足以改變結論。
+evidence:
+  status: 獲支持
+  reason: Risch 等人（2009）先前就沒有找到 5-HTTLPR 與壓力的交互作用。Howard 等人（2019）用全基因體方法找到 102 個與憂鬱有關的變異，顯示遺傳影響來自許多位置，而非少數幾個候選基因。
+  sources:
+    - { label: "Risch（2009）5-HTTLPR 統合分析", url: "https://doi.org/10.1001/jama.2009.878" }
+    - { label: "Howard（2019）憂鬱全基因體統合分析", url: "https://doi.org/10.1038/s41593-018-0326-7" }
+exam: 適合說明小樣本如何產生偽陽性，並比較候選基因研究與全基因體關聯研究的差別。
+terms: [候選基因, 全基因體關聯研究, 偽陽性]
+difficulty: 進階
+readScope: 摘要

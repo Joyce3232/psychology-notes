@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 3
+authors: Carpenter, J. K., Andrews, L. A., Witcraft, S. M., Powers, M. B., Smits, J. A. J., & Hofmann, S. G.
+year: 2018
+title: "Cognitive behavioral therapy for anxiety and related disorders: A meta-analysis of randomized placebo-controlled trials"
+venue: "Depression and Anxiety, 35(6), 502–514"
+doi: 10.1002/da.22728
+url: https://doi.org/10.1002/da.22728
+oneLine: 與安慰劑相比，認知行為治療對焦慮相關疾患有中等效果。
+question: 把安慰劑效果考慮進去後，認知行為治療仍然有效嗎？
+method: 統合分析。納入 41 個隨機分派研究、共 2,843 位患者，比較認知行為治療與心理或藥丸安慰劑，涵蓋六種焦慮、強迫與壓力相關疾患。
+result: 對目標疾患的症狀有中等效果（Hedges' g = 0.56）。對強迫症、廣泛性焦慮症與急性壓力症的效果較大，對創傷後壓力症、社交焦慮症與恐慌症為小到中等。只在創傷後壓力症研究中，治療組的退出率高於安慰劑組。
+limits: 只看完成治療者時，效果明顯較大，因此可能高估實際情況。各疾患的研究數不同，比較疾患間的效果時要小心。
+evidence:
+  status: 獲支持
+  reason: Bhattacharya 等人（2022）統合 2017 年後的 10 個試驗，仍發現優於安慰劑，但效果較小（g = 0.24）。其中七個是創傷後壓力症研究，因此不能代表所有焦慮疾患都變得較難治療。
+  sources:
+    - { label: "Bhattacharya（2022）近期安慰劑對照試驗統合分析", url: "https://doi.org/10.1007/s11920-022-01402-8" }
+exam: 常考為何要用安慰劑對照而不只用等候組，以及如何解讀中等效果量。平均有效不代表人人有效。
+terms: [認知行為治療, 統合分析, 安慰劑]
+difficulty: 核心
+readScope: 摘要

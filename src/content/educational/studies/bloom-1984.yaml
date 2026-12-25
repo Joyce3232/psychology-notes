@@ -1,0 +1,22 @@
+subject: educational
+chapter: 1
+authors: Bloom, B. S.
+year: 1984
+title: "The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring"
+venue: "Educational Researcher, 13(6), 4–16"
+doi: 10.2307/1175554
+url: https://doi.org/10.2307/1175554
+oneLine: "一對一家教的效果有多大，團體教學能不能追上它？"
+question: "有沒有可行的團體教學方法，能讓學生學得像接受一對一家教一樣好？"
+method: "論文以兩位芝加哥大學博士生的研究為起點，比較傳統班級、精熟學習班級與家教三種條件，再討論如何改善團體教學。精熟學習班級會用形成性測驗找出錯誤，並安排補救與再測。"
+result: "Bloom 主張，家教組的平均表現比傳統班級高出約 2 個標準差，精熟學習則介於兩者之間。他把「讓團體教學追上家教」稱為 2 sigma 問題。"
+limits: "2 個標準差來自少數研究，教學內容與測驗也相當特定，不能當成家教的一般效果。家教組同時包含頻繁測驗與補救，因此很難判斷效果有多少來自「一對一」本身。"
+evidence:
+  status: 有爭議
+  reason: "家教有效這一點獲得支持，但效果的大小有爭議。VanLehn（2011）回顧多項實驗後，估計真人家教的效果量約 0.79，明顯小於 2。"
+  sources:
+    - { label: "VanLehn（2011）真人家教與智慧教學系統的回顧", url: "https://doi.org/10.1080/00461520.2011.611369" }
+exam: "常考精熟學習的步驟（教學、形成性測驗、補救、再測），以及「2 sigma」的意思。申論可討論為什麼早期的大效果量在後續研究中縮小。"
+terms: [精熟學習, 效果量, 一對一教學]
+difficulty: 核心
+readScope: 書目

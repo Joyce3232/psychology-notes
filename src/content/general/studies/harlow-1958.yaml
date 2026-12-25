@@ -1,0 +1,23 @@
+subject: general
+chapter: 11
+authors: Harlow, H. F.
+year: 1958
+title: "The nature of love"
+venue: "American Psychologist, 13(12), 673–685"
+doi: 10.1037/h0047884
+url: https://doi.org/10.1037/h0047884
+oneLine: 幼猴黏著柔軟的布偶媽媽，而不只是提供奶水的那一個。
+question: 嬰兒對照顧者的依戀，是因為照顧者提供食物，還是另有來源？
+method: 動物實驗。幼小恆河猴與母猴分開飼養，籠中有兩個代理母親：一個是鐵絲做的，一個包著柔軟絨布。研究者變換由哪一個提供奶水，觀察幼猴與兩者相處的時間，以及受到驚嚇時的反應。
+result: 不論奶水來自哪一個代理母親，幼猴多半時間都靠著絨布媽媽，害怕時也會跑去抱住它。Harlow 因此強調接觸安慰（contact comfort）的重要。
+limits: 對象是猴子，不能直接等同人類嬰兒。早期分離與隔離使動物受到傷害，後續的隔離研究尤其引發嚴厲的倫理批評，也促成人們重新思考動物研究的界線。
+evidence:
+  status: 獲支持
+  reason: Harlow 與 Suomi（1971）的摘要指出，出生後至少六個月完全隔離會造成廣泛的社會行為缺損，支持早期社會接觸的重要。Packheiser 等人（2024）的統合分析發現，觸摸介入對新生兒的壓力荷爾蒙與體重有益。兩者屬於間接支持，並未重做兩種代理母親的比較。
+  sources:
+    - { label: "Harlow（1971）隔離飼養幼猴的社會恢復", url: "https://doi.org/10.1073/pnas.68.7.1534" }
+    - { label: "Packheiser（2024）觸摸介入統合分析", url: "https://doi.org/10.1038/s41562-024-01841-8" }
+exam: 常考它反駁了「依戀只是食物增強的結果」，以及接觸安慰的定義。申論也常要求討論動物研究倫理。
+terms: [依附, 接觸安慰, 代理母親]
+difficulty: 入門
+readScope: 書目

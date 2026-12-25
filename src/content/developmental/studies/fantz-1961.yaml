@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 3
+authors: Fantz, R. L.
+year: 1961
+title: "The Origin of Form Perception"
+venue: "Scientific American, 204(5), 66–73"
+doi: 10.1038/scientificamerican0561-66
+url: https://doi.org/10.1038/scientificamerican0561-66
+oneLine: 嬰兒不會說話，但他們看哪裡、看多久，就能告訴我們答案。
+question: 嬰兒天生就能分辨形狀嗎，還是要靠後天學習？
+method: 偏好注視法。同時呈現兩個圖形，從小孔觀察嬰兒注視每個圖形的時間；若穩定地看其中一個較久，就表示能分辨兩者。
+result: 年幼嬰兒對有圖案的刺激看得比素面刺激久，也會注視類似人臉的圖形，顯示形狀知覺在生命早期就已存在。
+limits: 看得久只能證明分得出差異，不能直接說「喜歡」或「知道那是臉」。臉部圖形也同時具有較複雜、對比強等特徵。文章刊於科普雜誌，細節交代較少。
+evidence:
+  status: 獲支持
+  reason: Buiatti 等人（2019）測量出生 1 到 4 天新生兒的腦波，發現正立的類臉圖形引起的反應強於倒立的對照圖形，支持早期形狀與類臉偏好；偏好的來源仍有討論。
+  sources:
+    - { label: "Buiatti（2019）新生兒類臉圖形腦波研究", url: "https://doi.org/10.1073/pnas.1812419116" }
+exam: 常考偏好注視法的邏輯：有偏好可推論能分辨，沒有偏好則不能推論不能分辨。
+terms: [偏好注視法, 形狀知覺, 臉孔知覺]
+difficulty: 入門
+readScope: 書目

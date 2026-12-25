@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 7
+authors: Bond, C. F., & DePaulo, B. M.
+year: 2006
+title: "Accuracy of Deception Judgments"
+venue: "Personality and Social Psychology Review, 10(3), 214–234"
+doi: 10.1207/s15327957pspr1003_2
+url: https://doi.org/10.1207/s15327957pspr1003_2
+oneLine: 不靠工具判斷別人有沒有說謊，平均只比丟硬幣好一點。
+question: 一般人在沒有特殊工具或訓練時，分辨謊言與實話有多準？
+method: 統合分析，涵蓋 206 份文獻、24,483 名判斷者。
+result: 平均正確率為 54%。謊言有 47% 被正確認出，實話有 61% 被正確認出，表示人們較傾向相信對方。只聽聲音等可聽線索，比只看畫面更準。不同研究之間的正確率差異很小。
+limits: 多數情境是研究中的即時判斷，謊言的利害與真實案件不同。平均值不代表在掌握物證或對照事實後，仍無法查明真相。
+evidence:
+  status: 獲支持
+  reason: Hartwig 與 Bond（2011）的四項統合分析同樣以「人不擅長偵測謊言」為起點，並指出主因是說謊的行為線索本來就薄弱，而不是人們用錯線索。
+  sources:
+    - { label: "Hartwig（2011）為何抓不出謊言", url: "https://doi.org/10.1037/a0023589" }
+exam: 常考 54% 這個數字的意義，以及實話比謊言容易判對所反映的「真實偏誤」。
+terms: [謊言偵測, 真實偏誤, 統合分析]
+difficulty: 核心
+readScope: 摘要

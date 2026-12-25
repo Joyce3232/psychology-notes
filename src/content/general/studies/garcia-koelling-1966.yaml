@@ -1,0 +1,22 @@
+subject: general
+chapter: 6
+authors: Garcia, J., & Koelling, R. A.
+year: 1966
+title: "Relation of cue to consequence in avoidance learning"
+venue: "Psychonomic Science, 4(1), 123–124"
+doi: 10.3758/bf03342209
+url: https://doi.org/10.3758/bf03342209
+oneLine: 老鼠容易把味道連到不舒服，把聲光連到電擊，反過來就很難。
+question: 任何線索都能同樣容易地與任何後果形成關聯嗎？
+method: 動物實驗。老鼠喝水時同時接觸味道線索與聲光線索，之後有的經歷使身體不適的處理，有的接受電擊，再分別測試牠們會避開哪一種線索。
+result: 經歷身體不適的老鼠主要避開有味道的水；接受電擊的老鼠主要避開伴隨聲光的水。線索與後果是否「相配」，影響了學習的難易。
+limits: 原研究簡短，缺少一些重要的控制，不能單獨排除其他解釋。結果來自老鼠，人類的飲食嫌惡還受經驗與文化影響。
+evidence:
+  status: 獲支持
+  reason: Domjan（2015）回顧指出，原實驗缺少重要的對照條件，但後續研究已處理這些控制問題，並繼續研究選擇性關聯。它被視為學習受生物限制的里程碑。
+  sources:
+    - { label: "Domjan（2015）選擇性關聯效應的歷史回顧", url: "https://doi.org/10.46867/ijcp.2015.28.01.08" }
+exam: 常考「味道配不適、聲光配電擊」的結果，以及它如何挑戰「所有刺激都同樣容易制約」的假設。
+terms: [味覺嫌惡, 生物預備性, 選擇性關聯]
+difficulty: 核心
+readScope: 書目

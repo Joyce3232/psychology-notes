@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 5
+authors: Nolen-Hoeksema, S.
+year: 1991
+title: "Responses to depression and their effects on the duration of depressive episodes"
+venue: "Journal of Abnormal Psychology, 100(4), 569–582"
+doi: 10.1037/0021-843x.100.4.569
+url: https://doi.org/10.1037/0021-843x.100.4.569
+oneLine: 心情低落時一直反芻，可能讓憂鬱更難離開。
+question: 人對自己憂鬱症狀的反應方式，會不會影響症狀持續多久？
+method: 理論回顧，提出反應風格理論，並整合實驗室與實地研究的結果。
+result: 作者主張，反芻會使低落心情影響思考，並妨礙有效行動與解決問題，因此憂鬱較久；採取行動轉移注意的人則較短。她也用反應風格的差異解釋女性較高的憂鬱比率。
+limits: 反芻與憂鬱會互相影響，單靠同時測量難以分清先後。性別差異也有許多社會與生物因素，不能只用反芻說明。
+evidence:
+  status: 有爭議
+  reason: 作者本人在 2008 年的回顧中確認，反芻會加重憂鬱、負向思考並妨礙解決問題；但它較一致地預測憂鬱的出現，而非持續時間，與原本的核心預測不完全相同。
+  sources:
+    - { label: "Nolen-Hoeksema（2008）重新檢視反芻", url: "https://doi.org/10.1111/j.1745-6924.2008.00088.x" }
+exam: 常考反芻與解決問題的區別，以及反芻如何維持憂鬱。申論可補充 2008 年對「持續時間」的修正。
+terms: [反芻, 反應風格理論, 憂鬱]
+difficulty: 核心
+readScope: 摘要

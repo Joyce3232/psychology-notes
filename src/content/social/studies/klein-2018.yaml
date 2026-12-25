@@ -1,0 +1,22 @@
+subject: social
+chapter: 1
+authors: Klein, R. A., Vianello, M., Hasselman, F., Adams, B. G., Adams, R. B., Jr., et al.
+year: 2018
+title: "Many Labs 2: Investigating Variation in Replicability Across Samples and Settings"
+venue: "Advances in Methods and Practices in Psychological Science, 1(4), 443–490"
+doi: 10.1177/2515245918810225
+url: https://doi.org/10.1177/2515245918810225
+oneLine: 用全球上百個樣本重做 28 個研究，約一半重現成功，且效果普遍變小。
+question: 研究結果重現與否，主要取決於效果本身，還是取決於樣本與施測場所？
+method: 預先註冊的大型重現研究。研究程序先經同儕審查，再由 36 個國家與地區的 125 個樣本、共 15,305 人參加，每套程序約由一半的樣本執行。
+result: 以 p < .05 為標準，28 個效果中有 15 個（54%）重現出同方向的顯著結果。原始研究的效果量中位數為 d = 0.60，重現時為 0.15。不同樣本與場所之間的差異大多很小，效果變異主要取決於研究的是哪一個效果。
+limits: 28 個效果並非從整個領域隨機抽出，不能把 54% 當成「社會心理學的正確率」。程序也必須適合短時間、跨國施測。
+evidence:
+  status: 獲支持
+  reason: Open Science Collaboration（2015）重做 100 個心理學研究，同樣發現重現的效果量約只有原始的一半，且顯著的比例明顯下降，方向與本研究一致。
+  sources:
+    - { label: "Open Science Collaboration（2015）百篇心理學研究重現", url: "https://doi.org/10.1126/science.aac4716" }
+exam: 常考預先註冊、多實驗室重現的優點，以及為何不能只用「顯著或不顯著」判定重現成敗。也可反駁「重現失敗都是因為樣本文化不同」的說法。
+terms: [重現性, 預先註冊, 異質性]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: social
+chapter: 4
+authors: Markus, H. R., & Kitayama, S.
+year: 1991
+title: "Culture and the self: Implications for cognition, emotion, and motivation"
+venue: "Psychological Review, 98(2), 224–253"
+doi: 10.1037/0033-295x.98.2.224
+url: https://doi.org/10.1037/0033-295x.98.2.224
+oneLine: 不同文化對「自我」的理解不同，可能連帶影響思考、情緒與動機。
+question: 文化如何塑造人對自我與他人關係的理解？這種理解又會帶來什麼心理後果？
+method: 理論性回顧。作者整合心理學與人類學的自我理論，提出獨立與相依兩種自我建構，並檢視相關的實證文獻。沒有蒐集新的資料。
+result: 作者認為，美國文化較強調與他人分離、表達獨特的內在特質；許多亞洲文化較強調人與人的關聯及和諧。兩種建構應該會對認知、情緒與動機產生不同影響，也能解釋一些看似矛盾的研究結果。
+limits: 用兩種類型概括廣大地區，容易忽略國家之間、國內與個人之間的差異。當時的證據以北美和東亞的比較為主。
+evidence:
+  status: 有爭議
+  reason: Vignoles 等人（2016）的跨國調查支持部分預測，但指出獨立與相依的簡單二分無法描述全球差異，因此改用七個向度。Oyserman 等人（2002）的統合分析也發現，亞洲國家之間並不一致，日本人與韓國人並未比歐裔美國人更集體主義。
+  sources:
+    - { label: "Vignoles（2016）全球自我建構的七向度模型", url: "https://doi.org/10.1037/xge0000175" }
+    - { label: "Oyserman（2002）個人主義與集體主義統合分析", url: "https://doi.org/10.1037/0033-2909.128.1.3" }
+exam: 常考獨立與相依自我建構的比較，以及對歸因、自利偏誤、情緒的影響。申論要指出二分法的限制，避免把文化平均套用到個人。
+terms: [獨立自我建構, 相依自我建構, 個人主義與集體主義]
+difficulty: 核心
+readScope: 摘要

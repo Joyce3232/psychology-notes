@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 7
+authors: Baumrind, D.
+year: 1966
+title: "Effects of Authoritative Parental Control on Child Behavior"
+venue: "Child Development, 37(4), 887–907"
+doi: 10.2307/1126611
+url: https://doi.org/10.2307/1126611
+oneLine: 有規則又願意講理的威信型控制，可能養出守規矩且獨立的孩子。
+question: 不同的父母控制方式，會如何影響兒童的行為？
+method: 理論與文獻回顧。描述並比較寬容、專制與威信三種控制模式，再檢視各種管教做法與兒童行為的研究發現。
+result: Baumrind 主張，威信型控制能讓孩子社會化良好，同時保有自己的意志與獨立性；自由與控制並不必然對立。
+limits: 這篇是論證與回顧，不是證明因果的實驗。它只談三種模式，常見的四分類是後來 Maccoby 與 Martin（1983）整理的，忽視型不在這篇的比較之內。
+evidence:
+  status: 獲支持
+  reason: Pinquart（2017）的統合分析顯示，威信型教養與較少外化問題有關，但關聯為很小到小。Pinquart 與 Kauser（2018）發現，威信型在各地區都至少與一項良好結果有關，強度則有文化差異。
+  sources:
+    - { label: "Pinquart（2017）教養與外化問題統合分析", url: "https://doi.org/10.1037/dev0000295" }
+    - { label: "Pinquart（2018）教養風格的跨文化統合分析", url: "https://doi.org/10.1037/cdp0000149" }
+exam: 必考各種教養風格的判斷。留意 1966 年原文是三種，四種是後來依兩個向度擴充的結果。
+terms: [威信型教養, 專制型教養, 寬容型教養]
+difficulty: 入門
+readScope: 摘要

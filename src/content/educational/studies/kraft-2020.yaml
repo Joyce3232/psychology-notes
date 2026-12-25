@@ -1,0 +1,22 @@
+subject: educational
+chapter: 1
+authors: Kraft, M. A.
+year: 2020
+title: "Interpreting Effect Sizes of Education Interventions"
+venue: "Educational Researcher, 49(4), 241–253"
+doi: 10.3102/0013189x20912798
+url: https://doi.org/10.3102/0013189x20912798
+oneLine: "教育研究裡「看起來很小」的效果量，不一定不重要。"
+question: "解讀教育介入的效果量時，直接套用 Cohen 的小、中、大標準合適嗎？"
+method: "方法論文章。作者先提出五項解讀效果量的一般原則，再針對「以標準化成就測驗為結果的因果研究」，提出新的實證基準。"
+result: "依 Cohen 標準算小的效果，和多數實地教育介入相比其實算大。解讀時還要一起看研究設計的特性、方案成本，以及能不能擴大實施。"
+limits: "新基準只適用於特定類型的研究，也就是以標準化成就測驗評估的因果研究。不能拿去解讀相關研究，或研究者自編測驗得到的效果量。"
+evidence:
+  status: 獲支持
+  reason: "Lortie-Forgues 與 Inglis（2019）分析英美 141 項大型教育隨機試驗，平均效果只有 0.06 個標準差，符合「實地介入的效果通常很小」這個前提。如何劃分基準仍是判斷問題。"
+  sources:
+    - { label: "Lortie-Forgues（2019）大型教育隨機試驗的效果量", url: "https://doi.org/10.3102/0013189x19832850" }
+exam: "常考為什麼不能只看效果量數字。作答時列出研究設計、結果測量、成本與可擴大性四個面向，再舉例說明。"
+terms: [效果量, 隨機對照試驗, 標準化成就測驗]
+difficulty: 進階
+readScope: 摘要

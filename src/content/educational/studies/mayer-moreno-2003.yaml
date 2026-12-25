@@ -1,0 +1,22 @@
+subject: educational
+chapter: 5
+authors: Mayer, R. E., & Moreno, R.
+year: 2003
+title: "Nine Ways to Reduce Cognitive Load in Multimedia Learning"
+venue: "Educational Psychologist, 38(1), 43–52"
+doi: 10.1207/s15326985ep3801_6
+url: https://doi.org/10.1207/s15326985ep3801_6
+oneLine: "好的多媒體教材，要替學習者省下不必要的處理。"
+question: "多媒體教材在哪些情況會讓學習者超載，又可以怎麼改善？"
+method: "理論與研究整理。作者以雙通道、容量有限、主動處理三項假設為基礎，分析五種超載情境，並彙整自己團隊檢驗各項對策的研究。"
+result: "當教材需要的處理超過學習者可用的容量，就會發生認知超載。針對每種情境，作者各提出一到兩項降低負荷的建議，認為認知負荷是多媒體教學設計的核心考量。"
+limits: "彙整的主要是作者團隊的研究，多為短時間學習科學說明的情境。能否同樣適用於長期課程，需要其他證據。"
+evidence:
+  status: 獲支持
+  reason: "Noetel 等人（2022）彙整 29 篇回顧、1,189 項研究，支持多項設計原則，其中時間與空間接近、提示重點等原則的效益較大。教材越複雜、越由系統控制速度，好設計越重要。"
+  sources:
+    - { label: "Noetel（2022）多媒體設計回顧的總整理", url: "https://doi.org/10.3102/00346543211052329" }
+exam: "常考三項假設，以及依情境選出設計原則。例如邊看動畫邊讀字幕，可把文字改成旁白以減輕視覺通道的負擔。"
+terms: [多媒體學習, 雙通道假設, 認知超載]
+difficulty: 核心
+readScope: 摘要

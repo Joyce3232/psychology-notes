@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 8
+authors: Robins, L. N., Davis, D. H., & Goodwin, D. W.
+year: 1974
+title: "Drug Use by U.S. Army Enlisted Men in Vietnam: A Follow-up on Their Return Home"
+venue: "American Journal of Epidemiology, 99(4), 235–249"
+doi: 10.1093/oxfordjournals.aje.a121608
+url: https://doi.org/10.1093/oxfordjournals.aje.a121608
+oneLine: 多數在越南依賴鴉片類藥物的美軍，返國後沒有繼續依賴。
+question: 在越南使用鴉片類藥物的士兵回到美國後，用藥情形會如何變化？
+method: 追蹤研究。針對 1971 年 9 月返美的士兵，分別抽取一般樣本與離開越南時尿液鴉片類藥物呈陽性的樣本，於返國 8–12 個月後訪談 900 人並蒐集尿液。
+result: 一般樣本中約五分之一曾在越南出現依賴，返國後有依賴跡象者不到 1%。離開時驗出陽性的樣本中，返國後有三分之一接觸過鴉片類藥物，但只有 7% 出現依賴跡象。
+limits: 樣本是特殊戰爭情境下的年輕男性，回國後環境、可取得性與社會角色同時改變，無法分離單一原因。部分人改用其他藥物，不能解讀成鴉片類藥物不危險。
+evidence:
+  status: 獲支持
+  reason: Heyman（2013）整理全國性流行病學調查，發現許多藥物依賴者後來會緩解，支持「成癮不必然終身持續」。Hall 與 Weier（2016）重新檢視 Robins 的研究，確認其主要數字，也提醒這些結果常被選擇性引用。
+  sources:
+    - { label: "Heyman（2013）停止用藥的流行病學回顧", url: "https://doi.org/10.1146/annurev-clinpsy-032511-143041" }
+    - { label: "Hall（2016）重新檢視 Robins 越戰研究", url: "https://doi.org/10.1111/add.13584" }
+exam: 常用來說明環境線索、可取得性與社會脈絡對成癮的影響。作答時要避免推論成「只靠換環境就能痊癒」。
+terms: [物質依賴, 環境線索, 緩解]
+difficulty: 核心
+readScope: 摘要

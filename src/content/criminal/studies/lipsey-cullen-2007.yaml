@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 10
+authors: Lipsey, M. W., & Cullen, F. T.
+year: 2007
+title: "The Effectiveness of Correctional Rehabilitation: A Review of Systematic Reviews"
+venue: "Annual Review of Law and Social Science, 3(1), 297–320"
+doi: 10.1146/annurev.lawsocsci.3.081806.112833
+url: https://doi.org/10.1146/annurev.lawsocsci.3.081806.112833
+oneLine: 比起單純監督與制裁，矯治處遇降低再犯的證據較一致。
+question: 把眾多系統性回顧放在一起看，懲罰取向與矯治取向何者較能降低再犯？
+method: 回顧既有的系統性回顧與統合分析，比較監督、制裁與矯治處遇對再犯的平均效果。
+result: 監督與制裁最多只帶來小幅的平均降幅，有些情況下反而提高再犯。矯治處遇的平均效果一致為正，且相對較大，但會因處遇類型、執行品質與對象而有很大差別。
+limits: 各回顧的涵蓋範圍與方法差異很大。平均效果不能保證某個方案有效，而且作者指出，研究中有效的做法並不等於當時實務上普遍採用的做法。
+evidence:
+  status: 有爭議
+  reason: Beaudry 等人（2021）只看監獄內的隨機對照試驗，全部研究合併時再犯較少，但排除小型研究後就不再顯著。因此「矯治平均有效」的方向有支持，效果大小與獄中方案的成效仍不確定。
+  sources:
+    - { label: "Beaudry（2021）獄中心理介入統合分析", url: "https://doi.org/10.1016/s2215-0366(21)00170-x" }
+exam: 常考制裁與矯治的比較，以及影響矯治成效的三個條件：類型、執行品質、對象。
+terms: [矯治處遇, 再犯, 系統性回顧]
+difficulty: 進階
+readScope: 摘要

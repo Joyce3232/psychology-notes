@@ -1,0 +1,23 @@
+subject: social
+chapter: 8
+authors: Tajfel, H., Billig, M. G., Bundy, R. P., & Flament, C.
+year: 1971
+title: "Social categorization and intergroup behaviour"
+venue: "European Journal of Social Psychology, 1(2), 149–178"
+doi: 10.1002/ejsp.2420010202
+url: https://doi.org/10.1002/ejsp.2420010202
+oneLine: 只要被分成兩組，人就可能偏袒自己這一組。
+question: 沒有利益衝突，也沒有舊仇，光是社會分類能不能引發對外團體的差別待遇？
+method: 兩系列實驗。先依無關緊要的標準把受試者分組，再請他們把真實的報酬與懲罰分給他人。分配時只知道對方屬於哪一組，藉此比較不同的分配策略。
+result: 受試者偏袒自己的組。讓兩組總收益最大並沒有明顯影響分配；讓內團體得到最多有影響；最清楚的傾向是拉大兩組差距，即使要犧牲其他客觀利益。
+limits: 分配表是人為設計的作業，受試者也可能猜到研究者期待差別待遇。偏袒內團體並不等於痛恨外團體，也不能單獨解釋真實社會的壓迫。
+evidence:
+  status: 獲支持
+  reason: Balliet 等人（2014）的統合分析顯示，人對內團體成員較合作，而且主要來自偏愛內團體而非貶低外團體。Falk 等人（2014）也重現最小團體效應，但美國受試者比日本受試者明顯，表示強度會隨文化改變。
+  sources:
+    - { label: "Balliet（2014）內團體偏私與合作統合分析", url: "https://doi.org/10.1037/a0037737" }
+    - { label: "Falk（2014）最小團體效應的文化差異", url: "https://doi.org/10.1177/0022022113492892" }
+exam: 必考「最小團體派典」控制了哪些因素，以及「最大差距」與「內團體最大利益」兩種策略的差別。
+terms: [最小團體派典, 內團體偏私, 社會分類]
+difficulty: 核心
+readScope: 摘要

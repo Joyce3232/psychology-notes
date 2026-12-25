@@ -1,0 +1,22 @@
+subject: educational
+chapter: 8
+authors: Korpershoek, H., Harms, T., de Boer, H., van Kuijk, M., & Doolaard, S.
+year: 2016
+title: "A Meta-Analysis of the Effects of Classroom Management Strategies and Classroom Management Programs on Students' Academic, Behavioral, Emotional, and Motivational Outcomes"
+venue: "Review of Educational Research, 86(3), 643–680"
+doi: 10.3102/0034654315626799
+url: https://doi.org/10.3102/0034654315626799
+oneLine: 小學的班級經營方案平均有小而正向的效果。
+question: 哪些班級經營策略與方案，能改善小學生的學業、行為、社會情緒與動機？
+method: 統合分析。納入 2003 至 2013 年發表的 54 個隨機與非隨機控制介入研究，並依策略焦點分成教師、學生行為、學生社會情緒發展與師生關係四類。
+result: 整體平均效果小但顯著（g = 0.22），動機結果則不顯著。重視學生社會情緒發展的方案貢獻較大，特別是在社會情緒結果上。以教師為焦點的方案可能有助於學業，但作者認為這只是初步結果。
+limits: 只涵蓋小學，且納入非隨機研究。許多方案同時包含多種策略，不容易分辨哪一部分造成效果。
+evidence:
+  status: 獲支持
+  reason: 同一團隊的更新分析增加到 76 個研究，平均效果相近（g = 0.23）。更新版也發現，同時涵蓋四類策略的方案效果較低，暗示焦點集中可能較好。
+  sources:
+    - { label: "Korpershoek（2025）班級經營統合分析更新", url: "https://doi.org/10.3102/00346543251361903" }
+exam: 適合用來回答「班級經營有沒有效」，重點是效果小而正向，且會隨結果類型改變。
+terms: [班級經營, 統合分析, 社會情緒學習]
+difficulty: 進階
+readScope: 摘要

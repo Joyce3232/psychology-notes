@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 5
+authors: Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L. Z., Ogawa, Y., Leucht, S., Ruhe, H. G., Turner, E. H., Higgins, J. P. T., Egger, M., Takeshima, N., Hayasaka, Y., Imai, H., Shinohara, K., Tajika, A., Ioannidis, J. P. A., & Geddes, J. R.
+year: 2018
+title: "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis"
+venue: "The Lancet, 391(10128), 1357–1366"
+doi: 10.1016/s0140-6736(17)32802-7
+url: https://doi.org/10.1016/s0140-6736(17)32802-7
+oneLine: 21 種抗憂鬱藥的短期效果平均都勝過安慰劑，但證據品質有限。
+question: 成人重度憂鬱症的急性治療中，各種抗憂鬱藥的效果與可接受度如何？
+method: 系統性回顧與網絡統合分析，納入 522 個雙盲隨機試驗、116,477 位參與者，也搜尋未發表的試驗。以反應率評估效果，以任何原因的停止治療評估可接受度。
+result: 21 種藥物的反應率都高於安慰劑，勝算比介於 1.37 到 2.13。藥物之間的差異較小，而且許多比較不夠精確。
+limits: 證據確定性為中等到非常低，73% 的試驗有中等偏誤風險。研究只處理急性期，不能回答長期療效，也無法預測哪種藥適合哪個人。
+evidence:
+  status: 獲支持
+  reason: Stone 等人（2022）用 232 個試驗的個人資料，同樣發現藥物平均優於安慰劑，但差距只有 1.75 分。Munkholm 等人（2019）重新分析後則認為，偏誤風險使結論難以確定。「平均差距存在」獲支持，臨床意義仍有爭論。
+  sources:
+    - { label: "Stone（2022）抗憂鬱藥試驗的個人資料分析", url: "https://doi.org/10.1136/bmj-2021-067606" }
+    - { label: "Munkholm（2019）對證據限制的重新分析", url: "https://doi.org/10.1136/bmjopen-2018-024886" }
+exam: 常考網絡統合分析的特色，以及「平均有效」「效果大小」「對個人有效」的區別。不可用本研究替個人選藥。
+terms: [網絡統合分析, 抗憂鬱藥, 安慰劑]
+difficulty: 進階
+readScope: 摘要

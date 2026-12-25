@@ -1,0 +1,22 @@
+subject: educational
+chapter: 10
+authors: Stanovich, K. E.
+year: 1986
+title: "Matthew Effects in Reading: Some Consequences of Individual Differences in the Acquisition of Literacy"
+venue: "Reading Research Quarterly, 21(4), 360–407"
+doi: 10.1598/rrq.21.4.1
+url: https://doi.org/10.1598/rrq.21.4.1
+oneLine: 早期閱讀好壞可能影響閱讀量，再進一步拉開能力差異。
+question: 早期的閱讀能力差異，會怎樣影響後來的閱讀與認知發展？
+method: 理論性文獻回顧。Stanovich 整合當時的閱讀研究，提出解釋閱讀能力個別差異的發展架構。它不是單一實驗。
+result: 早期的聲韻與解碼困難會減少閱讀經驗，進而限制詞彙、知識與理解的成長；閱讀順利的人則得到更多練習。閱讀能力與其他認知能力可能互相促進，形成循環。
+limits: 這是用來解釋發展的架構，差距是否真的擴大，要靠追蹤同一批學生的資料檢驗。原始架構主要建立在英文閱讀研究上，用到中文時須考慮文字系統的差異。
+evidence:
+  status: 有爭議
+  reason: Pfost 等人（2014）回顧實證研究，沒有發現差距普遍擴大或縮小的強力支持。解碼效率、詞彙等指標較可能出現馬太效應，結果也受測量精確度影響。
+  sources:
+    - { label: "Pfost（2014）閱讀發展個別差異回顧", url: "https://doi.org/10.3102/0034654313509492" }
+exam: 常考馬太效應的循環歷程與早期介入的意義。申論應說明「差距持續」不等於「差距擴大」。
+terms: [馬太效應, 解碼, 聲韻覺識, 交互因果]
+difficulty: 進階
+readScope: 書目

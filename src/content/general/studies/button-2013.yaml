@@ -1,0 +1,22 @@
+subject: general
+chapter: 2
+authors: "Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., & Munafò, M. R."
+year: 2013
+title: "Power failure: why small sample size undermines the reliability of neuroscience"
+venue: "Nature Reviews Neuroscience, 14(5), 365–376"
+doi: "10.1038/nrn3475"
+url: "https://doi.org/10.1038/nrn3475"
+oneLine: "樣本太小不只會漏掉真的效果，也會讓「顯著」結果更不可信。"
+question: "神經科學研究的統計檢定力有多高？檢定力偏低會有什麼後果？"
+method: "方法學分析。作者評估神經科學研究的平均統計檢定力，並說明低檢定力如何影響結論。"
+result: "平均檢定力非常低。後果包括高估效果量、結果難以重現，以及顯著結果反映真實效果的可能性降低。作者也指出，不可靠的研究浪費資源，因此牽涉倫理問題。"
+limits: "平均值不能代表每一個次領域或每一篇研究，估計檢定力也需要對真實效果量作假設。期刊另刊登過本文的勘誤。"
+evidence:
+  status: 獲支持
+  reason: "Szucs 與 Ioannidis（2017）分析 3,801 篇認知神經科學與心理學論文，偵測中等效果的檢定力中位數只有 0.44，小效果更只有 0.12，同樣指出樣本偏小的問題。"
+  sources:
+    - { label: "Szucs（2017）認知神經科學與心理學檢定力分析", url: "https://doi.org/10.1371/journal.pbio.2000797" }
+exam: "常考檢定力的定義（1 − β）、提高檢定力的方法，以及低檢定力為何也會影響「顯著」結果的可信度。"
+terms: [統計檢定力, 效果量, 型二錯誤]
+difficulty: 進階
+readScope: 摘要

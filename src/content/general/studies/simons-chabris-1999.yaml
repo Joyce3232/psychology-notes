@@ -1,0 +1,23 @@
+subject: general
+chapter: 4
+authors: "Simons, D. J., & Chabris, C. F."
+year: 1999
+title: "Gorillas in our midst: sustained inattentional blindness for dynamic events"
+venue: "Perception, 28(9), 1059–1074"
+doi: "10.1068/p2952"
+url: "https://doi.org/10.1068/p2952"
+oneLine: "專心數傳球時，可能看不見走過畫面的大猩猩。"
+question: "注意力放在一件事上時，會不會漏看明顯又出乎意料的事物？"
+method: "實驗法。受試者觀看動態影片並監看其中一組人的活動，途中出現沒有預告的事物。研究者操弄監看作業的難度，以及意外事物與其他物件的相似程度。"
+result: "是否注意到意外事物，取決於它與畫面中其他物件的相似程度，也取決於監看作業的難度。意外事物離注意的位置近不近，則沒有明顯影響；作者推論人注意的是物件與事件，而不是空間位置。"
+limits: "受試者在觀看影片時，漏看沒有實際後果。沒有「回報」看到，也可能包含看到後很快忘記的情況。"
+evidence:
+  status: 獲支持
+  reason: "Drew 等人（2013）請 24 位放射科醫師尋找肺部結節，83% 沒看到影像中插入的大猩猩。Wood 與 Simons（2017）的實驗也支持，意外物件與注意目標的相似性會影響它是否被發現。"
+  sources:
+    - { label: "Drew（2013）放射科醫師與大猩猩", url: "https://doi.org/10.1177/0956797613479386" }
+    - { label: "Wood（2017）注意設定與不注意視盲", url: "https://doi.org/10.1525/collabra.90" }
+exam: "常考不注意視盲與改變視盲的區別，以及「眼睛看著」不等於「注意到」。"
+terms: [不注意視盲, 選擇性注意, 改變視盲]
+difficulty: 入門
+readScope: 摘要

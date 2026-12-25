@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 6
+authors: Loftus, E. F., Miller, D. G., & Burns, H. J.
+year: 1978
+title: "Semantic integration of verbal information into a visual memory"
+venue: "Journal of Experimental Psychology: Human Learning and Memory, 4(1), 19–31"
+doi: 10.1037/0278-7393.4.1.19
+url: https://doi.org/10.1037/0278-7393.4.1.19
+oneLine: 看完事件後才聽到的錯誤描述，會混進目擊者的記憶報告。
+question: 事件發生後才提供的文字訊息，如何影響目擊者對畫面的記憶？
+method: 五個實驗加一個前導研究，共 1,242 名受試者。受試者先看一起汽車撞行人事故的幻燈片，再接觸一致、誤導或無關的訊息，最後接受再認測驗（是非題或二選一）。
+result: 接觸誤導訊息的人，兩種再認測驗的正確率都較低。誤導訊息若在最後測驗前才出現，影響比事件剛結束就出現時更大。作者認為，單純迎合研究者的期待無法解釋這些結果。
+limits: 材料是幻燈片，沒有真實案件的壓力與後果。再認答錯不代表原始記憶一定被覆蓋，也可能是原本就沒記住，或記得兩個版本卻選錯。
+evidence:
+  status: 有爭議
+  reason: 誤導訊息降低正確率的現象相當穩定，Blank 與 Launay（2014）的統合分析也以此為前提，並發現事後警告可把效應減到一半以下。爭議在解釋：McCloskey 與 Zaragoza（1985）改用另一種測驗程序，主張原始記憶並未受損。
+  sources:
+    - { label: "McCloskey（1985）質疑記憶受損的解釋", url: "https://doi.org/10.1037/0096-3445.114.1.1" }
+    - { label: "Blank（2014）事後警告統合分析", url: "https://doi.org/10.1037/h0101798" }
+exam: 常考標準三階段程序（目擊事件、事後訊息、測驗），以及「報告出錯」與「原始記憶被改寫」為何是兩個不同的主張。
+terms: [錯誤訊息效應, 事後訊息, 再認測驗]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 1
+authors: Moffitt, T. E.
+year: 1993
+title: "Adolescence-limited and life-course-persistent antisocial behavior: A developmental taxonomy"
+venue: "Psychological Review, 100(4), 674–701"
+doi: 10.1037/0033-295x.100.4.674
+url: https://doi.org/10.1037/0033-295x.100.4.674
+oneLine: 青少年的偏差行為底下，可能藏著兩群成因不同的人。
+question: 反社會行為既有很高的個人延續性，盛行率卻又在青少年期暴增，這兩件事怎麼同時成立？
+method: 理論性文章，整合發展與犯罪研究，提出兩類型的發展分類。不是單一的實證研究。
+result: 少數人屬於終身持續型，各個人生階段都有反社會行為，起因是幼年的神經心理弱點與不利環境不斷交互累積。多數人屬於青少年限定型，因生理成熟與社會角色之間的「成熟落差」而模仿偏差行為，之後多會停止。
+limits: 人的發展未必剛好分成兩類。這是分類理論，不能拿來替某個孩子貼上「終身持續」的標籤，也不表示早期困難無法改善。
+evidence:
+  status: 獲支持
+  reason: Moffitt（2018）回顧後續研究，認為兩類型的架構大致經得起檢驗；但這是原作者自己的回顧，而且只談男性，其他類型與女性的情況仍未有共識。
+  sources:
+    - { label: "Moffitt（2018）男性反社會行為回顧", url: "https://doi.org/10.1038/s41562-018-0309-4" }
+exam: 高頻考點。要能比較兩類型的人數、開始時間、成因與結果，並解釋「成熟落差」。
+terms: [終身持續型, 青少年限定型, 成熟落差]
+difficulty: 核心
+readScope: 摘要

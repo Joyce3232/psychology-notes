@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 7
+authors: Cristea, I. A., Gentili, C., Cotet, C. D., Palomba, D., Barbui, C., & Cuijpers, P.
+year: 2017
+title: "Efficacy of Psychotherapies for Borderline Personality Disorder: A Systematic Review and Meta-analysis"
+venue: "JAMA Psychiatry, 74(4), 319–328"
+doi: 10.1001/jamapsychiatry.2016.4287
+url: https://doi.org/10.1001/jamapsychiatry.2016.4287
+oneLine: 心理治療對邊緣型人格疾患有效，但效果不大，且可能被高估。
+question: 各種心理治療對邊緣型人格疾患的整體效果有多大？
+method: 系統性回顧與統合分析，納入 33 篇隨機臨床試驗、共 2,256 名成人，並評估偏誤風險與出版偏誤。
+result: 治療結束時，心理治療在症狀、自我傷害與自殺相關結果上優於對照組（獨立設計 g＝0.32，附加設計 g＝0.40）。分療法看，只有辯證行為治療與心理動力取向顯著優於對照組。
+limits: 偏誤風險較高的試驗效果較大，出版偏誤也持續存在，追蹤期的結果尤其不穩定。某些療法試驗太少，「未達顯著」不等於證明無效。
+evidence:
+  status: 獲支持
+  reason: Storebø 等人（2020）的考科藍回顧納入 75 篇試驗，同樣發現心理治療優於一般治療，但多數證據品質偏低，也沒有明確證據顯示哪一種療法較好。
+  sources:
+    - { label: "Storebø（2020）考科藍系統性回顧", url: "https://doi.org/10.1002/14651858.cd012955.pub2" }
+exam: 常考效果量的解讀，以及偏誤風險、出版偏誤為何會使療效看起來比實際大。
+terms: [統合分析, 出版偏誤, 效果量]
+difficulty: 進階
+readScope: 摘要

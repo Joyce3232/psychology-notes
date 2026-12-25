@@ -1,0 +1,23 @@
+subject: social
+chapter: 1
+authors: Richard, F. D., Bond, C. F., Jr., & Stokes-Zoota, J. J.
+year: 2003
+title: "One Hundred Years of Social Psychology Quantitatively Described"
+venue: "Review of General Psychology, 7(4), 331–363"
+doi: 10.1037/1089-2680.7.4.331
+url: https://doi.org/10.1037/1089-2680.7.4.331
+oneLine: 彙整一百年的社會心理學研究，平均效果約為 r = .21。
+question: 社會心理學的研究發現，平均來說效果有多大？不同研究之間的差異又有多大？
+method: 把既有的統合分析再彙整一次。作者整理 322 篇社會心理學的統合分析，涵蓋超過 25,000 個研究、800 萬人，列出各主題的效果大小與變異。
+result: 社會心理學的效果通常約為 r = .21。同一主題內，各研究的效果也會不同，r 的標準差約為 .15。
+limits: 納入的多是已發表的研究，若有發表偏誤，平均值可能高估真實效果。把不同主題放在一起平均，也不能說明某一個特定效果的大小。
+evidence:
+  status: 有爭議
+  reason: 作為「已發表文獻」的描述，這個數字很穩定：Lovakov 與 Agadullina（2021）另外分析 134 篇統合分析，相關係數的中位數為 .24。但 Many Labs 2 的重現效果量中位數遠小於原始研究，顯示已發表的數值可能高估真實效果。
+  sources:
+    - { label: "Lovakov（2021）社會心理學效果量分布", url: "https://doi.org/10.1002/ejsp.2752" }
+    - { label: "Klein（2018）Many Labs 2 重現計畫", url: "https://doi.org/10.1177/2515245918810225" }
+exam: 常用來說明效果量的意義：統計顯著不等於效果很大。也可在申論中用來討論發表偏誤如何影響統合分析。
+terms: [效果量, 統合分析, 發表偏誤]
+difficulty: 核心
+readScope: 摘要

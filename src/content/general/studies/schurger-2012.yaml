@@ -1,0 +1,23 @@
+subject: general
+chapter: 5
+authors: "Schurger, A., Sitt, J. D., & Dehaene, S."
+year: 2012
+title: "An accumulator model for spontaneous neural activity prior to self-initiated movement"
+venue: "Proceedings of the National Academy of Sciences, 109(42), E2904–E2913"
+doi: "10.1073/pnas.1210467109"
+url: "https://doi.org/10.1073/pnas.1210467109"
+oneLine: "準備電位可能是隨機波動累積過門檻的結果，不一定代表「已經決定」。"
+question: "動作之前緩慢上升的腦電活動，一定代表腦在準備動作嗎？"
+method: "計算模型加上腦電圖實驗。作者用「有漏失的隨機累積模型」模擬人何時決定動作，再與受試者的行為和腦電資料比較，並以第二個實驗檢驗模型的預測。"
+result: "當「要動」的要求很弱時，何時越過決定門檻，多半取決於自發的神經波動。把許多次動作對齊後平均，就會看到逐漸上升的曲線。模型能說明行為與腦電資料；對突發干擾反應較快時，干擾之前也出現緩慢的負向電位，符合預測。"
+limits: "模型針對沒有明確時間線索的簡單動作，不能直接說明有理由、需要權衡的決定。模型符合資料，也不代表其他解釋已被排除。"
+evidence:
+  status: 有爭議
+  reason: "Maoz 等人（2019）的結果與模型，符合「準備電位反映隨機波動累積」的看法。Travers 等人（2020）則發現，準備電位隨著學會何時行動而變大，較支持它反映計畫與預期。"
+  sources:
+    - { label: "Maoz（2019）重要決定與任意決定的比較", url: "https://doi.org/10.7554/elife.39787" }
+    - { label: "Travers（2020）準備電位反映計畫與預期", url: "https://doi.org/10.1080/17588928.2020.1824176" }
+exam: "適合與 Libet（1983）對照：同一個腦電現象，可以有「無意識的決定」與「波動累積過門檻」兩種解釋。"
+terms: [準備電位, 累積模型, 自發神經活動]
+difficulty: 進階
+readScope: 摘要

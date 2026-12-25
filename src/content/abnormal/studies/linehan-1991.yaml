@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 7
+authors: Linehan, M. M., Armstrong, H. E., Suarez, A., Allmon, D., & Heard, H. L.
+year: 1991
+title: Cognitive-Behavioral Treatment of Chronically Parasuicidal Borderline Patients
+venue: "Archives of General Psychiatry, 48(12), 1060–1064"
+doi: 10.1001/archpsyc.1991.01810360024003
+url: https://doi.org/10.1001/archpsyc.1991.01810360024003
+oneLine: 辯證行為治療能減少自我傷害行為，也讓人更願意留在治療中。
+question: 對反覆出現自我傷害行為的邊緣型人格疾患女性，辯證行為治療是否比社區一般治療有效？
+method: 隨機臨床試驗。治療為期一年，每四個月評估一次；對照組接受社區中的一般治療。
+result: 接受辯證行為治療的人，自我傷害行為較少、醫療嚴重度較低，較能持續接受個別治療，精神科住院天數也較少。憂鬱、無望感與自殺意念的改善則兩組沒有差異。
+limits: 只納入女性，結果不能直接推論到其他人。對照組的治療內容與強度不一致，因此無法確定效果來自這套療法的哪個成分。
+evidence:
+  status: 獲支持
+  reason: DeCou 等人（2019）整合 18 篇對照試驗，發現辯證行為治療能減少自我傷害行為與危機服務使用，對自殺意念的效果則未達顯著，型態與本研究相近。
+  sources:
+    - { label: "DeCou（2019）辯證行為治療統合分析", url: "https://doi.org/10.1016/j.beth.2018.03.009" }
+exam: 常考辯證的意思（接納與改變並重），以及本研究「行為改善、情緒指標無組間差異」的結果型態。
+terms: [辯證行為治療, 邊緣型人格疾患, 隨機對照試驗]
+difficulty: 核心
+readScope: 摘要

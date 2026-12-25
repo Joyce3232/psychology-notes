@@ -1,0 +1,23 @@
+subject: general
+chapter: 11
+authors: Watts, T. W., Duncan, G. J., & Quan, H.
+year: 2018
+title: "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes"
+venue: "Psychological Science, 29(7), 1159–1177"
+doi: 10.1177/0956797618761661
+url: https://doi.org/10.1177/0956797618761661
+oneLine: 把家庭背景算進去後，棉花糖測驗的預測力縮小很多。
+question: 換成不同的樣本，並考慮家庭與認知能力，早期延宕滿足還能預測青少年的表現嗎？
+method: 概念性重現的縱貫研究。分析焦點放在母親未完成大學學業的孩子，比較 4 歲時的等待時間與 15 歲時的學業成就和行為，再加入家庭背景、早期認知能力與家庭環境作為控制變項。
+result: 多等一分鐘，約對應 15 歲學業成就高出十分之一個標準差。這個相關只有原研究的一半，加入控制變項後又減少三分之二。成就差異多半來自能否等到至少 20 秒；與 15 歲行為結果的關聯小得多，也很少達到顯著。
+limits: 這是概念性重現，樣本與測量方式和原研究不同。它仍是相關研究，控制了哪些變項也會影響結論。
+evidence:
+  status: 獲支持
+  reason: Sperber 等人（2024）延伸同一分析方法追蹤到 26 歲，調整背景因素後幾乎所有關聯都不顯著；但兩篇的作者部分重疊。Falk 等人（2019）提出不同解讀，認為等待時間設有上限，加上控制變項的選擇，可能使相關被低估。
+  sources:
+    - { label: "Sperber（2024）追蹤到成年的預先註冊分析", url: "https://doi.org/10.1111/cdev.14129" }
+    - { label: "Falk（2019）對重現結果解讀的批評", url: "https://doi.org/10.31234/osf.io/hc7dn" }
+exam: 常與 Mischel 的研究一起考，要能說明控制變項的作用、概念性重現的意義，以及效果縮小代表什麼。
+terms: [概念性重現, 控制變項, 延宕滿足]
+difficulty: 核心
+readScope: 摘要

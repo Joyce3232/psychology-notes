@@ -1,0 +1,23 @@
+subject: general
+chapter: 10
+authors: Strack, F., Martin, L. L., & Stepper, S.
+year: 1988
+title: "Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis"
+venue: "Journal of Personality and Social Psychology, 54(5), 768–777"
+doi: 10.1037/0022-3514.54.5.768
+url: https://doi.org/10.1037/0022-3514.54.5.768
+oneLine: 著名的咬筆實驗：做出類似微笑的動作，漫畫似乎就變得比較好笑。
+question: 在不知道自己正在「微笑」的情況下，臉部肌肉的動作會不會影響好笑的感受？
+method: 兩個實驗。受試者用嘴以不同方式夾住筆，有的方式促進、有的方式抑制微笑相關的肌肉；研究者沒有要求他們微笑，再請他們評定漫畫。
+result: 促進微笑肌肉的情況下，受試者報告較強的好笑感受。第二個實驗得到相同方向的結果，並指出影響在於情感感受，不在認知判斷。
+limits: 夾筆的姿勢並不自然，也可能帶來不舒服或分心。單一實驗的差異，不能直接說明日常的微笑能改善心情。
+evidence:
+  status: 重現不佳
+  reason: 17 個獨立實驗室依相同程序直接重現（Wagenmakers 等，2016），合併差異接近零；Coles 等人（2022）的跨國研究也發現，咬筆作業的證據不如模仿表情等作業明確。臉部回饋的整體假說則仍有部分支持。
+  sources:
+    - { label: "Wagenmakers（2016）17 個實驗室的直接重現", url: "https://doi.org/10.1177/1745691616674458" }
+    - { label: "Coles（2022）19 國臉部回饋合作研究", url: "https://doi.org/10.1038/s41562-022-01458-9" }
+exam: 常考為何要用咬筆而不直接要求微笑（避免受試者猜到目的），以及後續重現的結果。
+terms: [臉部回饋假說, 咬筆作業, 需求特徵]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 5
+authors: Pratt, T. C., & Cullen, F. T.
+year: 2000
+title: "The Empirical Status of Gottfredson and Hirschi's General Theory of Crime: A Meta-Analysis"
+venue: "Criminology, 38(3), 931–964"
+doi: 10.1111/j.1745-9125.2000.tb00911.x
+url: https://doi.org/10.1111/j.1745-9125.2000.tb00911.x
+oneLine: 低自我控制能穩定預測犯罪，但不是唯一的重要因素。
+question: Gottfredson 與 Hirschi 主張低自我控制是犯罪的主要原因，實證研究支持到什麼程度？
+method: 統合分析，彙整檢驗一般化犯罪理論的既有研究，比較不同測量方式、樣本與研究設計的結果。
+result: 不論如何測量，低自我控制都是犯罪與類似行為的重要預測因子，在不同樣本中都成立。但縱貫研究中的效果較弱，而且加入低自我控制後，社會學習變項仍有預測力。
+limits: 納入的多是相關性研究，不能證明因果。有些自我控制量表直接詢問類似偏差的行為，會讓關聯看起來更強。
+evidence:
+  status: 獲支持
+  reason: Vazsonyi 等人（2017）合併 99 項較新的研究，同樣發現低自我控制與偏差有中等以上的關聯；不過他們沒有發現橫斷與縱貫研究的效果有顯著差異，與本研究不同。
+  sources:
+    - { label: "Vazsonyi 等人（2017）自我控制與偏差統合分析", url: "https://doi.org/10.1016/j.jcrimjus.2016.10.001" }
+exam: 常考一般化犯罪理論的主張，以及「重要預測因子」不等於「唯一原因」。可與社會學習理論比較。
+terms: [自我控制, 一般化犯罪理論, 統合分析]
+difficulty: 核心
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: general
+chapter: 12
+authors: Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A., & Goldberg, L. R.
+year: 2007
+title: "The Power of Personality: The Comparative Validity of Personality Traits, Socioeconomic Status, and Cognitive Ability for Predicting Important Life Outcomes"
+venue: "Perspectives on Psychological Science, 2(4), 313–345"
+doi: 10.1111/j.1745-6916.2007.00047.x
+url: https://doi.org/10.1111/j.1745-6916.2007.00047.x
+oneLine: 人格特質預測重要人生結果的能力，不輸社經地位和認知能力。
+question: 和社經地位、認知能力相比，人格特質能不能預測死亡率、離婚與職業成就？
+method: 量化文獻回顧。只納入前瞻性的縱貫研究，並盡量選擇已控制重要背景因素的研究，再比較三類預測變項的效果大小。
+result: 人格特質對死亡率、離婚與職業成就的預測效果，和社經地位、認知能力的效果大小難以區分。
+limits: 納入的是縱貫的觀察研究，能說明時間先後，仍不能證明人格直接造成結果。單一特質的效果通常不大，不適合用來斷定個人的命運。
+evidence:
+  status: 獲支持
+  reason: Soto（2019）重做 78 項特質與人生結果的關聯，87% 達到同方向的顯著結果。Jokela 等人（2013）分析七個世代研究，發現低嚴謹性和較高的死亡風險有關，其他四個特質則沒有一致關聯。
+  sources:
+    - { label: "Soto（2019）大規模重現計畫", url: "https://doi.org/10.1177/0956797619831612" }
+    - { label: "Jokela（2013）人格與死亡率統合分析", url: "https://doi.org/10.1093/aje/kwt170" }
+exam: 常考預測效度的概念。回答時要說明「能預測」是群體平均的趨勢，並區分預測與因果。
+terms: [預測效度, 五因素模式, 縱貫研究]
+difficulty: 核心
+readScope: 摘要

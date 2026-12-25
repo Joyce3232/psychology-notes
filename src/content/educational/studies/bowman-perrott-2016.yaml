@@ -1,0 +1,22 @@
+subject: educational
+chapter: 2
+authors: Bowman-Perrott, L., Burke, M. D., Zaini, S., Zhang, N., & Vannest, K.
+year: 2016
+title: "Promoting Positive Behavior Using the Good Behavior Game: A Meta-Analysis of Single-Case Research"
+venue: "Journal of Positive Behavior Interventions, 18(3), 180–190"
+doi: 10.1177/1098300715592355
+url: https://doi.org/10.1177/1098300715592355
+oneLine: "整合 21 篇單一個案研究，好行為遊戲能明顯減少干擾行為。"
+question: "好行為遊戲整體上多有效？對哪些行為與學生最有幫助？"
+method: "單一個案研究的統合分析，納入 21 篇研究、1,580 名幼兒園到十二年級的學生，以 TauU 作為效果量，並檢驗五個可能的調節變項。"
+result: "TauU 為 .82（95% 信賴區間 0.78 到 0.87），表示問題行為大幅減少、適當行為增加。對干擾與不專注行為的效果最好，有情緒行為障礙或高風險的學生受益最多。"
+limits: "只納入單一個案研究，TauU 也不能和 Cohen 的 d 直接比大小。這類研究通常人數少、實施嚴謹，日常教室未必能做到同樣程度。"
+evidence:
+  status: 有爭議
+  reason: "「有幫助」大致獲支持，「幫助多大」有爭議。Smith 等人（2019）統合 7 項隨機試驗、4,700 名兒童，效果只有 g = 0.09 到 0.32，部分結果未達顯著，明顯小於單一個案研究的印象。"
+  sources:
+    - { label: "Smith（2019）好行為遊戲隨機試驗統合分析", url: "https://doi.org/10.1177/0145445519878670" }
+exam: "適合用來說明研究設計如何影響結論：單一個案研究與隨機試驗的統合分析，可能得到大小不同的效果。"
+terms: [統合分析, 單一個案研究, 調節變項]
+difficulty: 進階
+readScope: 摘要

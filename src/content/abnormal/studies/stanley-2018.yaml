@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 10
+authors: Stanley, B., Brown, G. K., Brenner, L. A., Galfalvy, H. C., Currier, G. W., Knox, K. L., et al.
+year: 2018
+title: Comparison of the Safety Planning Intervention With Follow-up vs Usual Care of Suicidal Patients Treated in the Emergency Department
+venue: "JAMA Psychiatry, 75(9), 894–900"
+doi: 10.1001/jamapsychiatry.2018.1776
+url: https://doi.org/10.1001/jamapsychiatry.2018.1776
+oneLine: 一份安全計畫加上電話關懷，與較少的後續自殺行為有關。
+question: 在急診進行安全計畫並於離院後追蹤，能否減少自殺行為並促進就醫？
+method: 世代比較設計。美國退伍軍人醫療系統 9 間急診中，5 間提供安全計畫與至少兩次電話追蹤，4 間提供一般照護，共 1,640 名病人，追蹤 6 個月。
+result: 介入組有 3.03% 出現自殺行為，一般照護組為 5.29%（勝算比 0.56）。介入組至少接受一次門診心理健康服務的勝算，也約為對照組的兩倍。
+limits: 以醫院為單位比較而非隨機分派，兩組可能本來就不同。參與者多為男性退伍軍人，也無法分開安全計畫與電話追蹤各自的作用。
+evidence:
+  status: 獲支持
+  reason: Nuij 等人（2021）的統合分析納入 6 篇研究、3,536 人，發現安全計畫類介入與較低的自殺行為風險有關（相對風險 0.57），但沒有發現它能降低自殺意念。
+  sources:
+    - { label: "Nuij（2021）安全計畫類介入統合分析", url: "https://doi.org/10.1192/bjp.2021.50" }
+exam: 常考安全計畫的內容與精神，以及為何非隨機設計只能說「與較少的自殺行為有關」。
+terms: [安全計畫, 世代研究, 自殺防治]
+difficulty: 核心
+readScope: 摘要

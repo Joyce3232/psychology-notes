@@ -1,0 +1,23 @@
+subject: social
+chapter: 10
+authors: Finkel, E. J., Eastwick, P. W., Karney, B. R., Reis, H. T., & Sprecher, S.
+year: 2012
+title: "Online Dating: A Critical Analysis From the Perspective of Psychological Science"
+venue: "Psychological Science in the Public Interest, 13(1), 3–66"
+doi: 10.1177/1529100612436522
+url: https://doi.org/10.1177/1529100612436522
+oneLine: 網路交友擴大了認識人的機會，但「配對公式」缺乏可靠證據。
+question: 網路交友和傳統認識方式有什麼不同？它是否真的能帶來更好的關係？
+method: 回顧文章。用人際吸引與親密關係的既有研究，檢視網路交友在接觸機會、線上溝通與配對服務三方面的特色與宣稱。
+result: 網路交友的主要好處，是提供更多接觸對象與便利的溝通。作者認為，沒有可信證據顯示配對演算法能靠見面前的資料，找出長期特別適合的對象。
+limits: 平台、手機程式與使用習慣變化很快，2012 年的描述不一定符合現在。業者的演算法多半沒有公開，外界難以完整檢驗。
+evidence:
+  status: 獲支持
+  reason: 這裡評的是對配對演算法的質疑。Joel 等人（2017）用機器學習分析超過 100 項自陳特質與偏好，仍無法預測兩人之間獨特的吸引。另一方面，Cacioppo 等人（2013）發現線上認識的夫妻滿意度略高、分手略少，但差異很小，也不能證明是演算法造成的。
+  sources:
+    - { label: "Joel（2017）用機器學習預測初次吸引", url: "https://doi.org/10.1177/0956797617714580" }
+    - { label: "Cacioppo（2013）線上認識與婚姻結果", url: "https://doi.org/10.1073/pnas.1222447110" }
+exam: 適合用來練習評估商業宣稱：接觸更多人、溝通更方便與「能算出真愛」，需要不同的證據。
+terms: [網路交友, 相似性, 配對演算法]
+difficulty: 進階
+readScope: 書目

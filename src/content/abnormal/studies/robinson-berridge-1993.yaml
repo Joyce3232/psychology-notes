@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 8
+authors: Robinson, T. E., & Berridge, K. C.
+year: 1993
+title: "The neural basis of drug craving: An incentive-sensitization theory of addiction"
+venue: "Brain Research Reviews, 18(3), 247–291"
+doi: 10.1016/0165-0173(93)90013-p
+url: https://doi.org/10.1016/0165-0173(93)90013-p
+oneLine: 成癮的核心可能是越來越「想要」，而不是越來越「喜歡」。
+question: 為什麼人會渴求藥物？停用很久之後為什麼仍會渴求？渴求是否來自愉快感？
+method: 理論性回顧，整合成癮藥物、多巴胺系統與學習的研究。
+result: 作者主張，反覆用藥會使部分人的多巴胺系統變得敏感，讓藥物及相關線索具有過強的誘因顯著性，也就是特別吸引人、讓人「想要」。這個變化可以獨立於愉快感與戒斷不適，因此停用很久後仍可能渴求。
+limits: 神經敏感化的證據多來自動物研究，人類研究較難直接測量。理論只適用於「部分人」，社會處境、共病與可取得性也會影響成癮。
+evidence:
+  status: 有爭議
+  reason: 線索與渴求的重要性獲得支持，Vafaie 與 Kober（2022）整合 237 篇研究，發現兩者能預測之後的使用或復發。「想要與喜歡可以分離」的神經證據由原作者 2016 年的回顧整理，但神經敏感化是否為人類成癮的核心原因，仍需要更多獨立證據。
+  sources:
+    - { label: "Berridge（2016）誘因敏感化理論回顧（原作者）", url: "https://doi.org/10.1037/amp0000059" }
+    - { label: "Vafaie（2022）線索與渴求的統合分析", url: "https://doi.org/10.1001/jamapsychiatry.2022.1240" }
+exam: 常考「想要」與「喜歡」的區分，以及本理論和「為了解除戒斷不適而用藥」的負增強觀點有何不同。
+terms: [誘因敏感化, 誘因顯著性, 渴求]
+difficulty: 進階
+readScope: 摘要

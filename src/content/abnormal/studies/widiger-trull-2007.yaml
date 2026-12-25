@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 7
+authors: Widiger, T. A., & Trull, T. J.
+year: 2007
+title: "Plate tectonics in the classification of personality disorder: Shifting to a dimensional model"
+venue: "American Psychologist, 62(2), 71–83"
+doi: 10.1037/0003-066x.62.2.71
+url: https://doi.org/10.1037/0003-066x.62.2.71
+oneLine: 人格疾患與一般人格的差別在程度，應該改用向度來描述。
+question: 人格疾患該看成彼此分明的類別，還是一般人格特質的極端表現？
+method: 理論與文獻評論。作者檢討 DSM 類別診斷的問題，並討論以一般人格結構研究為基礎的向度分類。
+result: 作者主張改採向度模型，用來處理類別診斷的缺失，也讓精神醫學的診斷系統能與心理學的人格研究接軌。
+limits: 這是一篇主張性的文章，沒有新的實驗資料。向度模型描述較細，但臨床溝通、治療決策與給付制度常需要明確的切截點。
+evidence:
+  status: 獲支持
+  reason: Samuel 與 Widiger（2008）的統合分析顯示，各人格疾患大致能用五因素模型描述；Zimmermann 等人（2019）回顧 237 篇文獻，認為 DSM-5 替代模式的信度與效度證據大致良好。不過 DSM 正式診斷仍保留類別，向度的具體架構也還在討論。
+  sources:
+    - { label: "Samuel（2008）五因素模型與人格疾患統合分析", url: "https://doi.org/10.1016/j.cpr.2008.07.002" }
+    - { label: "Zimmermann（2019）DSM-5 替代模式研究回顧", url: "https://doi.org/10.1007/s11920-019-1079-z" }
+exam: 常考類別取向與向度取向的優缺點。可用五大人格特質舉例，說明「程度差異」如何取代「有或沒有」。
+terms: [向度取向, 類別取向, 五因素模型]
+difficulty: 進階
+readScope: 摘要

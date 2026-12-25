@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 6
+authors: van IJzendoorn, M. H., & Kroonenberg, P. M.
+year: 1988
+title: "Cross-Cultural Patterns of Attachment: A Meta-Analysis of the Strange Situation"
+venue: "Child Development, 59(1), 147–156"
+doi: 10.2307/1130396
+url: https://doi.org/10.2307/1130396
+oneLine: 依附類型的分布有文化差異，但同一國家內部的差異更大。
+question: 不同國家的嬰兒，在陌生情境中的依附類型分布是否相同？
+method: 統合分析。彙整 8 個國家近 2,000 筆陌生情境分類，用對應分析比較各樣本、國家與地區的分布。
+result: 逃避型在西歐國家相對較多，抗拒型在以色列與日本相對較多。國家內部的變異幾乎是文化之間變異的 1.5 倍，有些樣本與外國樣本的相似程度，高過與本國其他樣本。
+limits: 只涵蓋 8 個國家，以「國家」代表「文化」也過於粗略。各國可用的樣本數與取樣方式不同，陌生情境在不同育兒習慣下的意義也可能不同。
+evidence:
+  status: 獲支持
+  reason: Madigan 等人（2023）的大型統合分析同樣看到安全型約占一半，以及北美與亞洲、中東、南美等地區的分布差異。文化差異代表什麼，仍需要考慮育兒習慣與測量是否等值。
+  sources:
+    - { label: "Madigan（2023）陌生情境兩萬組親子統合分析", url: "https://doi.org/10.1037/bul0000388" }
+exam: 必考重點是「文化內差異大於文化間差異」。申論常要求說明，為何不能用單一國家樣本斷言某文化的依附較不安全。
+terms: [依附類型, 跨文化研究, 統合分析]
+difficulty: 核心
+readScope: 摘要

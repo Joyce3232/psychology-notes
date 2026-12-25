@@ -1,0 +1,22 @@
+subject: social
+chapter: 7
+authors: Karau, S. J., & Williams, K. D.
+year: 1993
+title: "Social loafing: A meta-analytic review and theoretical integration"
+venue: "Journal of Personality and Social Psychology, 65(4), 681–706"
+doi: 10.1037/0022-3514.65.4.681
+url: https://doi.org/10.1037/0022-3514.65.4.681
+oneLine: 整合 78 項研究，說明社會懈怠何時變強、何時減弱。
+question: 社會懈怠有多穩定？哪些條件會使它增加或減少？
+method: 統合分析。整合 78 項比較「集體合作」與「個別或同時各做各的」的研究，檢驗多項調節變項，並據此提出集體努力模式。
+result: 社會懈怠穩定出現在不同作業與群體。能否評估個人貢獻、對同伴表現的預期、作業是否有意義以及文化，影響特別大。集體努力模式認為，人會考慮自己的努力能否帶來有價值的結果。
+limits: 納入的研究多屬短期實驗，未必代表長期共事的團隊。調節變項來自不同研究間的比較，不全是直接操弄的因果證據。
+evidence:
+  status: 有爭議
+  reason: Torka 等人（2021）的統合分析延伸集體努力模式，確認可評估性與貢獻是否不可或缺會影響努力，但沒有發現團隊合作整體上會降低努力，也沒有發現作業意義是調節變項。因此模式的核心獲得支持，「懈怠很普遍」則需要限縮。
+  sources:
+    - { label: "Torka（2021）團隊努力增減的統合分析", url: "https://doi.org/10.1037/bul0000251" }
+exam: 常考降低社會懈怠的條件，並用集體努力模式解釋「努力、表現與有價值的結果」之間的連結。
+terms: [社會懈怠, 集體努力模式, 調節變項]
+difficulty: 進階
+readScope: 摘要

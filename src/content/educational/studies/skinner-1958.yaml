@@ -1,0 +1,22 @@
+subject: educational
+chapter: 2
+authors: Skinner, B. F.
+year: 1958
+title: "Teaching Machines: From the experimental study of learning come devices which arrange optimal conditions for self-instruction"
+venue: "Science, 128(3330), 969–977"
+doi: 10.1126/science.128.3330.969
+url: https://doi.org/10.1126/science.128.3330.969
+oneLine: "Skinner 想用機器，讓每個學生按自己的速度學習並立刻得到回饋。"
+question: "能不能把操作制約的原理做成工具，讓每位學生都得到及時的增強？"
+method: "理論與應用論述。Skinner 從學習的實驗研究出發，介紹教學機器與編寫教材的原則，沒有報告嚴格的對照實驗。"
+result: "他主張教材要切成小步驟，讓學生主動作答、立即知道對錯，並依自己的速度前進。教材的編排比機器本身更重要，這套做法後來稱為編序教學。"
+limits: "文章是提出主張與示範，不能當成成效證據。小步驟適合明確的知識與技能，較難直接處理開放式討論或創作。"
+evidence:
+  status: 有爭議
+  reason: "Kulik 等人（1982）統合 48 項中學評鑑，發現編序教學的成績平均與傳統教學差不多，也沒有讓學生更喜歡該科目。立即回饋等原理仍有影響力，但整套方法的優勢沒有穩定出現。"
+  sources:
+    - { label: "Kulik（1982）中學編序教學統合分析", url: "https://doi.org/10.1080/00220671.1982.10885369" }
+exam: "常考編序教學的四個特徵：小步驟、主動反應、立即回饋、自訂速度。可延伸比較今日的線上練習系統。"
+terms: [編序教學, 教學機器, 立即回饋]
+difficulty: 入門
+readScope: 書目

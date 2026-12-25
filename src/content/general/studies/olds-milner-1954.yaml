@@ -1,0 +1,23 @@
+subject: general
+chapter: 3
+authors: "Olds, J., & Milner, P."
+year: 1954
+title: "Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain"
+venue: "Journal of Comparative and Physiological Psychology, 47(6), 419–427"
+doi: "10.1037/h0058775"
+url: "https://doi.org/10.1037/h0058775"
+oneLine: "老鼠會為了得到腦部電刺激而反覆按桿。"
+question: "直接刺激腦的特定區域，能不能像食物一樣增強行為？"
+method: "動物實驗。研究者把電極植入老鼠腦部，讓老鼠可以按桿得到微弱電刺激，再比較刺激不同部位時的按桿行為。"
+result: "刺激中隔區等部位時，老鼠會反覆按桿，表示電刺激具有正增強作用；效果隨電極位置而不同。"
+limits: "對象是老鼠，不能直接推論人類的主觀感受。「一直按桿」顯示行為受到增強，卻不能證明老鼠覺得快樂。植入電極的動物研究也須依現今的動物倫理審查進行。"
+evidence:
+  status: 獲支持
+  reason: "老鼠會為腦部電刺激而反應的現象，後來發展成常用的「顱內自我刺激」程序；Vlachou 與 Markou（2010）指出多個腦區都能引發這種行為。有爭議的是「快樂中樞」這個解釋：Berridge 與 Robinson（2016）區分「想要」與「喜歡」，認為多巴胺主要與前者有關。"
+  sources:
+    - { label: "Vlachou（2010）顱內自我刺激方法說明", url: "https://doi.org/10.1007/978-1-60761-934-5_1" }
+    - { label: "Berridge（2016）「想要」與「喜歡」的區分", url: "https://doi.org/10.1037/amp0000059" }
+exam: "常考依變項是按桿行為，因此結論應寫「具有增強作用」，不宜直接寫「感到快樂」。"
+terms: [正增強, 酬賞系統, 多巴胺]
+difficulty: 核心
+readScope: 書目

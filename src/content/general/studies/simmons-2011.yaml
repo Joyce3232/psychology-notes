@@ -1,0 +1,23 @@
+subject: general
+chapter: 2
+authors: "Simmons, J. P., Nelson, L. D., & Simonsohn, U."
+year: 2011
+title: "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant"
+venue: "Psychological Science, 22(11), 1359–1366"
+doi: "10.1177/0956797611417632"
+url: "https://doi.org/10.1177/0956797611417632"
+oneLine: "分析時的彈性若不說明，很容易把不存在的效果做成「顯著」。"
+question: "研究者在收集、分析與報告資料時的自由選擇，會讓偽陽性增加多少？"
+method: "電腦模擬，加上兩個實際實驗，示範如何為錯誤的假設取得顯著結果。"
+result: "即使名義上把偽陽性率控制在 .05 以下，資料收集、分析與報告的彈性仍會大幅提高實際的偽陽性率。作者提出六項作者應遵守的揭露要求，以及四項給審查者的指引。"
+limits: "模擬呈現的是這些做法「可能」造成的後果，不能直接換算成已發表論文中有多少比例是錯的。揭露也無法解決所有問題，例如樣本太小。"
+evidence:
+  status: 獲支持
+  reason: "Stefan 與 Schönbrodt（2023）整理 12 種 p 值操弄策略，並用模擬檢驗它們對偽陽性率的影響。John 等人（2012）匿名調查超過 2,000 位心理學者，發現承認用過可疑研究做法的比例高得令人意外。"
+  sources:
+    - { label: "Stefan（2023）p 值操弄策略模擬", url: "https://doi.org/10.1098/rsos.220346" }
+    - { label: "John（2012）可疑研究做法調查", url: "https://doi.org/10.1177/0956797611430953" }
+exam: "常考型一錯誤（偽陽性）與 p 值操弄的例子，並要求提出事前註冊、完整揭露等改善方法。"
+terms: [偽陽性, p 值操弄, 型一錯誤]
+difficulty: 核心
+readScope: 摘要

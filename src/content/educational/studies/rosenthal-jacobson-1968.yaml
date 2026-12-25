@@ -1,0 +1,23 @@
+subject: educational
+chapter: 8
+authors: Rosenthal, R., & Jacobson, L.
+year: 1968
+title: "Pygmalion in the classroom"
+venue: "The Urban Review, 3(1), 16–20"
+doi: 10.1007/bf02322211
+url: https://doi.org/10.1007/bf02322211
+oneLine: 老師以為某些學生會突飛猛進，其中部分學生後來真的進步較多。
+question: 老師對學生的期望，會不會影響學生後來的智力測驗表現？
+method: 實地實驗。小學生先接受測驗，研究者再告訴老師，某些學生即將有明顯的智力成長；其實名單是隨機決定的。之後再次測驗，比較名單上與其他學生的進步。
+result: 名單上的學生整體進步較多，差異主要出現在低年級。作者以老師的期望影響了學生來解釋這個結果。
+limits: 差異集中在低年級，高年級不明顯。測驗用於年幼兒童的品質與統計分析受到批評，研究也沒有直接觀察老師究竟如何改變對待學生的方式。
+evidence:
+  status: 有爭議
+  reason: Jussim 與 Harber（2005）回顧認為，教室中的自我實現預言存在但通常不大，是否影響智力仍不清楚。de Boer 等人（2018）則發現，提高教師期望的介入能帶來成績進步。因此，期望有影響獲得支持，「大幅提高智力」則未獲確認。
+  sources:
+    - { label: "Jussim（2005）教師期望研究回顧", url: "https://doi.org/10.1207/s15327957pspr0902_3" }
+    - { label: "de Boer（2018）教師期望介入統合分析", url: "https://doi.org/10.1080/13803611.2018.1550834" }
+exam: 必考隨機選出名單的用意，以及自我實現預言的步驟。申論應補充後續回顧，說明效果通常不大。
+terms: [比馬龍效應, 自我實現預言, 教師期望, 隨機分派]
+difficulty: 入門
+readScope: 書目

@@ -1,0 +1,22 @@
+subject: general
+chapter: 3
+authors: "Maguire, E. A., Gadian, D. G., Johnsrude, I. S., Good, C. D., Ashburner, J., Frackowiak, R. S. J., & Frith, C. D."
+year: 2000
+title: "Navigation-related structural change in the hippocampi of taxi drivers"
+venue: "Proceedings of the National Academy of Sciences, 97(8), 4398–4403"
+doi: "10.1073/pnas.070039597"
+url: "https://doi.org/10.1073/pnas.070039597"
+oneLine: "倫敦計程車司機的後側海馬迴比對照組大。"
+question: "長期大量使用空間導航的人，海馬迴的結構會不會不同？"
+method: "準實驗的組間比較，加上相關分析。研究者用結構性磁振造影，比較有執照的倫敦計程車司機與不開計程車的對照組。"
+result: "司機的後側海馬迴較大，對照組則有較大的前側海馬迴區域。開計程車的時間越長，後側體積越大、前側體積越小。"
+limits: "參與者不是隨機分派成為司機，單看這項橫斷研究，無法排除「海馬迴本來就不同的人較適合當司機」。相關也不等於因果。"
+evidence:
+  status: 獲支持
+  reason: "Woollett 與 Maguire（2011）在四年訓練前後追蹤同一批人，只有通過資格的受訓者出現後側海馬迴灰質增加；未通過者與對照組沒有變化。這補強了原研究在因果方向上的弱點。"
+  sources:
+    - { label: "Woollett（2011）計程車司機受訓的縱貫研究", url: "https://doi.org/10.1016/j.cub.2011.11.018" }
+exam: "常考神經可塑性的例子，也常要求指出橫斷研究的限制，並說明縱貫研究能補強什麼。"
+terms: [神經可塑性, 海馬迴, 橫斷研究]
+difficulty: 入門
+readScope: 摘要

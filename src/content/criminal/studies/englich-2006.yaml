@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 9
+authors: Englich, B., Mussweiler, T., & Strack, F.
+year: 2006
+title: "Playing Dice With Criminal Sentences: The Influence of Irrelevant Anchors on Experts' Judicial Decision Making"
+venue: "Personality and Social Psychology Bulletin, 32(2), 188–200"
+doi: 10.1177/0146167205282152
+url: https://doi.org/10.1177/0146167205282152
+oneLine: 連擲骰子得到的數字，也會拉動法律專業人員的模擬量刑。
+question: 與案情無關的求刑數字，會不會影響有經驗的法律專業人員？
+method: 四個實驗，參與者為法律專業人員。求刑數字分別來自不相關的來源、被告知是隨機決定，或由參與者自己擲骰子得出；實驗四測量哪些論點較容易想到。
+result: 看到較高的數字，判得較重；看到較低的數字，判得較輕。專業與經驗沒有減少這個效果。面對高錨點時，參與者較容易想到不利於被告的論點，作者認為這是可能的機制。
+limits: 參與者處理的是虛擬案例，沒有真正的審判程序與合議。因此能說明偏誤存在，不能直接換算成真實判決多了多少刑期。
+evidence:
+  status: 獲支持
+  reason: Bystranowski 等人（2021）合併 29 項研究，確認法律決策有錨定效應；不過也發現可能的發表偏誤，而且專業程度與錨點的相關性可能會調節效果。
+  sources:
+    - { label: "Bystranowski（2021）法律錨定效應統合分析", url: "https://doi.org/10.1037/lhb0000438" }
+exam: 常考錨定效應的定義、三種無關錨點的設計邏輯，以及「專業不等於免疫」的結論。
+terms: [錨定效應, 量刑, 可及性]
+difficulty: 進階
+readScope: 摘要

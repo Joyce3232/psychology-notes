@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 10
+authors: Wampold, B. E., Mondin, G. W., Moody, M., Stich, F., Benson, K., & Ahn, H.
+year: 1997
+title: "A meta-analysis of outcome studies comparing bona fide psychotherapies: Empirically, “all must have prizes.”"
+venue: "Psychological Bulletin, 122(3), 203–215"
+doi: 10.1037/0033-2909.122.3.203
+url: https://doi.org/10.1037/0033-2909.122.3.203
+oneLine: 真正以治療為目的的心理療法互相比較時，效果大致相當。
+question: 不同的正規心理療法直接比較時，療效真的有差別嗎？
+method: 統合分析。蒐集 6 種期刊中直接比較不同療法的研究，只納入以治療為目的的真正療法，檢驗效果差異是否集中在 0 附近。
+result: 療法之間的效果差異均勻分布在 0 附近，即使採最寬鬆的假設，真正差異的上限也約為 0.20。差異大小與發表年代或療法的相異程度都沒有關係。
+limits: 研究把多種疾患合在一起，可能掩蓋特定問題的療法差異。「大致相當」只適用於正規療法，不能推論成任何做法都有效。
+evidence:
+  status: 有爭議
+  reason: Cuijpers 等人（2021）發現，憂鬱症的主要療法之間差異很少，支持相當性；Tolin（2010）則指出，在焦慮與憂鬱疾患中，認知行為治療優於部分其他療法，反對全面相當的說法。
+  sources:
+    - { label: "Cuijpers（2021）憂鬱症心理治療網絡統合分析", url: "https://doi.org/10.1002/wps.20860" }
+    - { label: "Tolin（2010）認知行為治療與其他療法的比較", url: "https://doi.org/10.1016/j.cpr.2010.05.003" }
+exam: 常考「渡渡鳥效應」的意思，以及共同因素與特定因素之爭。
+terms: [渡渡鳥效應, 共同因素, 統合分析]
+difficulty: 進階
+readScope: 摘要

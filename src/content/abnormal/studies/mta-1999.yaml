@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 9
+authors: The MTA Cooperative Group
+year: 1999
+title: A 14-Month Randomized Clinical Trial of Treatment Strategies for Attention-Deficit/Hyperactivity Disorder
+venue: "Archives of General Psychiatry, 56(12), 1073–1086"
+doi: 10.1001/archpsyc.56.12.1073
+url: https://doi.org/10.1001/archpsyc.56.12.1073
+oneLine: 14 個月內，妥善管理的藥物治療對 ADHD 核心症狀效果較好。
+question: 藥物管理、密集行為治療、兩者合併與社區一般照護，哪一種對 ADHD 兒童較有效？
+method: 隨機臨床試驗。579 名 7 到 9.9 歲的混合型 ADHD 兒童分派到四組，進行 14 個月並評估多方面結果。
+result: 四組症狀都明顯改善。核心症狀方面，合併治療與藥物管理優於行為治療及社區照護，兩者之間沒有顯著差異；合併治療在部分非核心症狀與功能上可能略有優勢。
+limits: 治療結束評估時藥物仍在使用，行為治療的治療師參與卻已逐漸減少，比較時機並不完全對等。結果也只適用於混合型的學齡兒童。
+evidence:
+  status: 有爭議
+  reason: 短期優勢來自嚴謹的大型試驗，但沒有延續成長期組間差異。Molina 等人（2009）追蹤到第 6 至 8 年，原本的治療分組在幾乎所有指標上都沒有顯著差別。
+  sources:
+    - { label: "Molina（2009）MTA 試驗 8 年追蹤", url: "https://doi.org/10.1097/chi.0b013e31819c23d0" }
+exam: 常考四組設計與「核心症狀」「其他功能」結果的差別。申論可比較 14 個月與 8 年追蹤為何得到不同結論。
+terms: [注意力不足過動症, 隨機對照試驗, 合併治療]
+difficulty: 核心
+readScope: 摘要

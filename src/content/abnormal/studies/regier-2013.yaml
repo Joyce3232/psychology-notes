@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 1
+authors: Regier, D. A., Narrow, W. E., Clarke, D. E., Kraemer, H. C., Kuramoto, S. J., Kuhl, E. A., & Kupfer, D. J.
+year: 2013
+title: "DSM-5 Field Trials in the United States and Canada, Part II: Test-Retest Reliability of Selected Categorical Diagnoses"
+venue: "American Journal of Psychiatry, 170(1), 59–70"
+doi: 10.1176/appi.ajp.2012.12070999
+url: https://doi.org/10.1176/appi.ajp.2012.12070999
+oneLine: 兩位醫師分別會談同一個人，診斷一致的程度依疾患而異。
+question: 在一般臨床情境中，兩位臨床工作者對同一個人能否獨立得到相同的 DSM-5 診斷？
+method: 在美國與加拿大 11 個學術中心進行。病人隨機分派給兩位臨床工作者，在不同時間各自會談；會談者不知道先前的診斷，再計算組內 kappa。
+result: 共有 23 項診斷得到足夠精確的估計。5 項在作者定義的「很好」範圍（0.60–0.79），9 項「良好」（0.40–0.59），6 項「可疑」（0.20–0.39），3 項「不可接受」（低於 0.20）。
+limits: 有 8 項診斷因樣本不足而無法精確估計。地點都是學術中心，且「良好」的門檻由作者訂定，其他研究者對相同數值可能給出較嚴格的評語。
+evidence:
+  status: 有爭議
+  reason: Chmielewski 等人（2015）用同樣的分別會談法檢驗 DSM-IV，平均 kappa 為 0.47，與 DSM-5 測試相近，看同段錄音則達 0.80。數字本身可重現，但該文把前者評為「差到尚可」，意義仍有爭論。
+  sources:
+    - { label: "Chmielewski（2015）比較兩種信度測量方法", url: "https://doi.org/10.1037/abn0000069" }
+    - { label: "Freedman（2013）對實地測試的評論", url: "https://doi.org/10.1176/appi.ajp.2012.12091189" }
+exam: 常考 kappa 的意義、為何分別會談的信度低於共看錄影或錄音，以及信度不等於效度。
+terms: [評分者間信度, Kappa 係數, DSM-5]
+difficulty: 進階
+readScope: 摘要

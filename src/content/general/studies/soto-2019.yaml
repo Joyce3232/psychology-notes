@@ -1,0 +1,22 @@
+subject: general
+chapter: 12
+authors: Soto, C. J.
+year: 2019
+title: "How Replicable Are Links Between Personality Traits and Consequential Life Outcomes? The Life Outcomes of Personality Replication Project"
+venue: "Psychological Science, 30(5), 711–727"
+doi: 10.1177/0956797619831612
+url: https://doi.org/10.1177/0956797619831612
+oneLine: 重做 78 項研究後，人格與人生結果的關聯大多還在，只是比較小。
+question: 五大人格特質與人生結果的關聯，有多少能夠重現？
+method: 預先註冊的大規模重現計畫。以高統計檢定力重做 78 項已發表的特質與結果關聯，樣本數的中位數為 1504 人。
+result: 87% 的重現結果達到統計顯著，而且方向符合預期。重現的效果通常約為原研究的 77%，有明顯縮小。原研究效果較大、重現樣本較多者，較容易重現。
+limits: 檢驗的是相關能否再次出現，並沒有檢驗因果。結論限於已發表且適合重做的關聯，也不能推論到心理學的其他領域。
+evidence:
+  status: 獲支持
+  reason: Beck 與 Jackson（2020）整合十個縱貫資料庫、超過十七萬人，同樣發現人格與日後結果的關聯相當穩健；但接近一半的模型會受控制變項的選擇影響。
+  sources:
+    - { label: "Beck（2020）十個縱貫資料庫的整合分析", url: "https://doi.org/10.31234/osf.io/vsm9y" }
+exam: 可和開放科學合作計畫對照，說明不同領域的重現率不同。注意「成功重現」與「效果一樣大」是兩回事。
+terms: [重現研究, 預先註冊, 效果量]
+difficulty: 進階
+readScope: 摘要

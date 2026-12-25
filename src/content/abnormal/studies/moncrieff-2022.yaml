@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 5
+authors: Moncrieff, J., Cooper, R. E., Stockmann, T., Amendola, S., Hengartner, M. P., & Horowitz, M. A.
+year: 2022
+title: "The serotonin theory of depression: a systematic umbrella review of the evidence"
+venue: "Molecular Psychiatry（2022 年線上發表；2023 年刊於 28(8), 3243–3256）"
+doi: 10.1038/s41380-022-01661-0
+url: https://doi.org/10.1038/s41380-022-01661-0
+oneLine: 「憂鬱是因為血清素不足」缺少一致的證據支持。
+question: 憂鬱是否與血清素濃度或活性降低有關？
+method: 總覽性回顧，整理六個主要領域的系統性回顧、統合分析與大型資料分析，共納入 17 個研究，並評估品質與證據確定性。
+result: 各領域沒有提供一致證據，證明血清素與憂鬱有關，也不支持憂鬱是由血清素活性或濃度降低所造成。兩個最大、品質最高的基因研究，也沒有發現血清素轉運體基因與憂鬱的關聯。
+limits: 此研究沒有評估抗憂鬱藥是否有效，不能作為停藥依據。總覽性回顧受原始回顧品質影響，體液與影像指標也只能間接反映腦中活動。
+evidence:
+  status: 有爭議
+  reason: Jauhar 等人（2023）批評該回顧的方法、資料選擇與藥理解讀，認為血清素系統仍與憂鬱有關。雙方爭論的是血清素的角色；簡單的「單一物質不足」說法並未因此得到證實。
+  sources:
+    - { label: "Jauhar（2023）對總覽性回顧的批評", url: "https://doi.org/10.1038/s41380-023-02095-y" }
+exam: 常考「成因理論」與「藥物療效」必須分開判斷。正確結論是單純的不足說缺乏一致支持，不能寫成抗憂鬱藥無效。
+terms: [單胺假說, 血清素, 總覽性回顧]
+difficulty: 進階
+readScope: 摘要

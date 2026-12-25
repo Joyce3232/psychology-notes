@@ -1,0 +1,23 @@
+subject: educational
+chapter: 7
+authors: Mueller, C. M., & Dweck, C. S.
+year: 1998
+title: "Praise for intelligence can undermine children's motivation and performance"
+venue: "Journal of Personality and Social Psychology, 75(1), 33–52"
+doi: 10.1037/0022-3514.75.1.33
+url: https://doi.org/10.1037/0022-3514.75.1.33
+oneLine: 原始研究發現，稱讚聰明會讓兒童在失敗後更容易退縮；後續重現並不穩定。
+question: 稱讚兒童聰明，會不會反而傷害動機與後來的表現？
+method: 共六個研究，採實驗操弄。五年級兒童完成題目後，分別因聰明或因努力而受到稱讚，之後經歷失敗，再比較目標選擇、堅持、樂趣、歸因與表現。
+result: 被稱讚聰明的兒童較重視表現目標，失敗後較不堅持、較不享受任務，較常歸因於能力不足，表現也較差。他們也較常把智力說成固定的特質。
+limits: 稱讚來自實驗者，而且是在短時間內給予，與老師或家長長期互動不同。結果也不能推論成所有對能力的肯定都有害。
+evidence:
+  status: 重現不佳
+  reason: Li 與 Bates（2019）以中國兒童貼近重現，只在一項失敗後表現上得到勉強顯著的結果，八項動機與歸因指標都沒有差異，後兩個研究也未支持。Glerum 等人（2019）對職業教育學生的研究同樣沒有發現兩種稱讚的差別。
+  sources:
+    - { label: "Li（2019）心態與挫折反應的重現研究", url: "https://doi.org/10.1037/xge0000669" }
+    - { label: "Glerum（2019）職業教育學生稱讚研究", url: "https://doi.org/10.1080/01443410.2019.1625306" }
+exam: 常考自變項（稱讚類型）與失敗後的依變項。申論時應同時交代原始發現與重現結果，不要寫成定論。
+terms: [歷程稱讚, 成長心態, 定型心態, 表現目標]
+difficulty: 核心
+readScope: 摘要

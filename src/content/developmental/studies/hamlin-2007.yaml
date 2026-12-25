@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 8
+authors: Hamlin, J. K., Wynn, K., & Bloom, P.
+year: 2007
+title: "Social evaluation by preverbal infants"
+venue: "Nature, 450(7169), 557–559"
+doi: 10.1038/nature06288
+url: https://doi.org/10.1038/nature06288
+oneLine: 原研究稱嬰兒偏好幫助者，但大型重現研究沒有看到這種偏好。
+question: 還不會說話的嬰兒，會不會依照角色對別人的行為來評價他們？
+method: 實驗法。6 與 10 個月大的嬰兒觀看角色幫助、妨礙或中立對待另一角色，再比較他們偏好哪一個角色。
+result: 嬰兒偏好幫助者勝過妨礙者，偏好幫助者勝過中立者，也偏好中立者勝過妨礙者。作者認為這可能是道德思考的基礎。
+limits: 偏好某個角色，不等於理解對錯。每種情境的結論都建立在嬰兒的單一選擇上，容易受到角色動作、注意力等其他線索影響。
+evidence:
+  status: 重現不佳
+  reason: ManyBabies 團隊在 37 個實驗室進行預先註冊的重現（Lucca 等人，2024），選擇幫助者的嬰兒約只有一半，與隨機沒有差別。較早的統合分析雖得到約三分之二的偏好，也發現發表偏誤的跡象。
+  sources:
+    - { label: "Lucca（2024）多實驗室重現研究", url: "https://doi.org/10.1111/desc.13581" }
+    - { label: "Margoni（2018）嬰兒社會評價統合分析", url: "https://doi.org/10.1037/dev0000538" }
+exam: 除了記得原始結果，也要會說明多實驗室重現為何比單一小樣本研究可靠，以及「偏好」為何不等於「道德判斷」。
+terms: [社會評價, 重現研究, 發表偏誤]
+difficulty: 核心
+readScope: 摘要

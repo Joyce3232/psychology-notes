@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 6
+authors: Ainsworth, M. D. S., & Bell, S. M.
+year: 1970
+title: "Attachment, Exploration, and Separation: Illustrated by the Behavior of One-Year-Olds in a Strange Situation"
+venue: "Child Development, 41(1), 49–67"
+doi: 10.2307/1127388
+url: https://doi.org/10.2307/1127388
+oneLine: 媽媽在場時嬰兒放心探索，離開後探索減少、依附行為增加。
+question: 照顧者在場、離開與回來，如何影響一歲嬰兒的探索與依附行為？
+method: 標準化觀察。56 名白人中產階級家庭的嬰兒（49 到 51 週大）在陌生情境中，依序經歷母親在場、分離與重聚等片段，研究者記錄其行為。
+result: 母親在場時探索較多；母親離開後探索減少，哭泣與尋找增加。重聚時尋求接近與維持接觸的行為增強，不少嬰兒同時出現抗拒接觸，也有部分嬰兒迴避母親。
+limits: 樣本只有同一族群與社經背景的嬰兒，也只觀察母親，不能代表所有文化或照顧者。這篇重點在依附與探索的平衡，後來通行的分類比例不能都歸給這篇。
+evidence:
+  status: 獲支持
+  reason: Madigan 等人（2023）彙整超過 285 項陌生情境研究，顯示這套程序能在二十多國區分不同依附類型。De Wolff 與 van IJzendoorn（1997）也支持敏感度與依附安全有關，但只是重要條件之一。
+  sources:
+    - { label: "Madigan（2023）陌生情境兩萬組親子統合分析", url: "https://doi.org/10.1037/bul0000388" }
+    - { label: "De Wolff（1997）敏感度與依附統合分析", url: "https://doi.org/10.1111/j.1467-8624.1997.tb04218.x" }
+exam: 常考「安全堡壘」的證據，以及判斷依附時為何要看重聚行為，而不只看分離時哭不哭。
+terms: [陌生情境, 安全堡壘, 依附]
+difficulty: 入門
+readScope: 摘要

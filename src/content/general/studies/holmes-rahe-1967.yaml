@@ -1,0 +1,23 @@
+subject: general
+chapter: 14
+authors: Holmes, T. H., & Rahe, R. H.
+year: 1967
+title: "The social readjustment rating scale"
+venue: "Journal of Psychosomatic Research, 11(2), 213–218"
+doi: 10.1016/0022-3999(67)90010-4
+url: https://doi.org/10.1016/0022-3999(67)90010-4
+oneLine: 替生活事件打分數，嘗試量出人需要多少力氣重新適應。
+question: 能不能用同一把尺，比較不同生活事件所需要的適應程度？
+method: 量表編製。請受評者以「結婚」為參照，評定各種生活事件需要多少重新適應，再整理成生活改變單位。清單同時包含不愉快與愉快的事件。
+result: 得到一份依適應需求排序的生活事件清單，配偶死亡的分數最高。這種加總分數的做法，後來被廣泛用來研究壓力與健康的關係。
+limits: 同一事件對不同人的意義不同，固定分數忽略了個人評估與因應資源。清單也漏掉長期壓力與日常瑣事。這篇做的是評分，並沒有證明分數高就會生病。
+evidence:
+  status: 有爭議
+  reason: Scully 等人（2000）檢討多項批評後，認為量表整體上仍是有用的工具。Cohen 等人（2019）則指出，生活事件與疾病的文獻在事件定義、累積效果與方法上存在不少誤解與弱點，因此分數不能當成個人生病的預告。
+  sources:
+    - { label: "Scully（2000）量表三十年後的檢討", url: "https://doi.org/10.1177/00131640021970952" }
+    - { label: "Cohen（2019）壓力事件與疾病風險回顧", url: "https://doi.org/10.1146/annurev-psych-010418-102857" }
+exam: 常考量表的基本假設（正負向改變都需要適應），以及 Lazarus 的認知評估觀點會如何批評它。
+terms: [生活改變單位, 壓力源, 量表編製]
+difficulty: 入門
+readScope: 書目

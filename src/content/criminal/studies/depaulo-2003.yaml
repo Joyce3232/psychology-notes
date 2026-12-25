@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 7
+authors: DePaulo, B. M., Lindsay, J. J., Malone, B. E., Muhlenbruck, L., Charlton, K., & Cooper, H.
+year: 2003
+title: "Cues to deception"
+venue: "Psychological Bulletin, 129(1), 74–118"
+doi: 10.1037/0033-2909.129.1.74
+url: https://doi.org/10.1037/0033-2909.129.1.74
+oneLine: 多數被認為是說謊徵兆的行為，和說謊幾乎沒有可靠的關聯。
+question: 人在說謊時的行為，和說實話時有什麼不同？
+method: 統合分析，彙整 158 種線索、共 1,338 個效果估計值。
+result: 說謊者在某些方面較不願多說，故事較缺乏說服力，給人的印象較負面、較緊張，也較少出現平常的小瑕疵與不尋常的細節。不過，許多行為與說謊沒有明顯關聯，或只有微弱關聯。說謊動機較強，或謊言涉及違規行為時，線索較明顯。
+limits: 結果是群體平均，不能用某個動作判定某個人在說謊。後來的研究還認為，部分線索的效果可能被高估。
+evidence:
+  status: 獲支持
+  reason: 「線索普遍微弱」的主要結論得到 Vrij 等人（2019）回顧支持。Luke（2019）的模擬更進一步指出，發表偏誤與小樣本可能誇大了線索的效果，因此個別線索是否真實仍難確定。
+  sources:
+    - { label: "Vrij（2019）非語言行為與說謊回顧", url: "https://doi.org/10.1146/annurev-psych-010418-103135" }
+    - { label: "Luke（2019）說謊線索可能被高估", url: "https://doi.org/10.1177/1745691619838258" }
+exam: 常考「眼神閃躲就是說謊」為何錯誤。作答時分開說明：平均上有差異，不等於能判斷個人。
+terms: [說謊線索, 發表偏誤, 非語言行為]
+difficulty: 核心
+readScope: 摘要

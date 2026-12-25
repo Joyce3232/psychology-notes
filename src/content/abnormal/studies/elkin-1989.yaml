@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 10
+authors: Elkin, I., Shea, M. T., Watkins, J. T., Imber, S. D., Sotsky, S. M., Collins, J. F., et al.
+year: 1989
+title: "National Institute of Mental Health Treatment of Depression Collaborative Research Program: General Effectiveness of Treatments"
+venue: "Archives of General Psychiatry, 46(11), 971–982"
+doi: 10.1001/archpsyc.1989.01810110013002
+url: https://doi.org/10.1001/archpsyc.1989.01810110013002
+oneLine: 四組憂鬱症病人都有改善，差異主要出現在症狀較嚴重的人。
+question: 兩種短期心理治療對憂鬱症的效果，和藥物及安慰劑相比如何？
+method: 隨機臨床試驗。250 名門診病人分派到人際心理治療、認知行為治療、imipramine 加臨床管理，或安慰劑加臨床管理，為期 16 週。
+result: 四組都明顯改善，主要分析中平均分數的組間差異很少。兩種心理治療彼此沒有差別，也沒有顯著不如藥物。症狀較嚴重的次群體中，藥物有明確效果，人際心理治療有部分證據。
+limits: 嚴重度的差異來自次要分析，解釋時要保守。安慰劑組也得到定期的支持與關注，不等於沒有治療。
+evidence:
+  status: 有爭議
+  reason: Fournier 等人（2010）支持「抗憂鬱藥相對安慰劑的優勢隨嚴重度增加」；但本研究沒有發現認知行為治療優於安慰劑，與 Cuijpers 等人（2021）納入 331 篇試驗的結論不同，後者認為它優於安慰劑。
+  sources:
+    - { label: "Fournier（2010）嚴重度與抗憂鬱藥效果", url: "https://doi.org/10.1001/jama.2009.1943" }
+    - { label: "Cuijpers（2021）憂鬱症心理治療網絡統合分析", url: "https://doi.org/10.1002/wps.20860" }
+exam: 常考四個組別與安慰劑組的作用，也可用來說明「主要分析沒差異」與「次群體有差異」該如何解讀。
+terms: [人際心理治療, 認知行為治療, 安慰劑]
+difficulty: 進階
+readScope: 摘要

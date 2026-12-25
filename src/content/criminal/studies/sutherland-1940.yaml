@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 1
+authors: Sutherland, E. H.
+year: 1940
+title: "White-Collar Criminality"
+venue: "American Sociological Review, 5(1), 1–12"
+doi: 10.2307/2083937
+url: https://doi.org/10.2307/2083937
+oneLine: 商業與專業人士的違法也是真正的犯罪，只看街頭犯罪會得出偏頗的理論。
+question: 如果犯罪學只研究窮人被定罪的案件，會漏掉什麼？用貧窮解釋犯罪站得住腳嗎？
+method: 理論與論述性文章。Sutherland 把商業活動中的違法行為和一般認定的犯罪放在一起比較，檢討當時犯罪理論的取材。這不是統計調查，也沒有受試者。
+result: 他主張白領犯罪違反刑事法律，是貨真價實的犯罪，造成的財務損失可能是一般犯罪的數倍。因此需要一個能同時解釋白領與下層階級犯罪的理論，而不是只用貧窮等條件說明。
+limits: 財務損失是作者的推估，不是精確測量。「白領犯罪」的界線至今仍有不同定義，有人看行為者的地位，有人看犯罪的手法。
+evidence:
+  status: 獲支持
+  reason: 白領犯罪已成為正式的研究領域，Simpson（2013）的回顧稱它可能是後果最嚴重、卻最少被了解的犯罪類型之一，並指出資料仍有缺口。至於用什麼理論解釋它，仍沒有定論。
+  sources:
+    - { label: "Simpson（2013）白領犯罪研究回顧", url: "https://doi.org/10.1146/annurev-soc-071811-145546" }
+exam: 常考白領犯罪如何挑戰「貧窮造成犯罪」的說法，以及官方統計為何容易低估這類犯罪。
+terms: [白領犯罪, 犯罪定義, 抽樣偏誤]
+difficulty: 入門
+readScope: 摘要

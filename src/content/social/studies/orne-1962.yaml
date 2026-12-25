@@ -1,0 +1,23 @@
+subject: social
+chapter: 1
+authors: Orne, M. T.
+year: 1962
+title: "On the social psychology of the psychological experiment: With particular reference to demand characteristics and their implications"
+venue: "American Psychologist, 17(11), 776–783"
+doi: 10.1037/h0043424
+url: https://doi.org/10.1037/h0043424
+oneLine: 受試者會猜測實驗目的，而猜測本身可能改變結果。
+question: 心理學實驗是一種社會互動，這個特性會怎樣影響受試者的行為？
+method: 理論與方法論文章。Orne 分析受試者同意參加實驗時接受的角色，說明「需求特徵」的概念，並討論如何得知受試者察覺了哪些線索。這不是單一的假設檢驗實驗。
+result: 作者主張，受試者察覺到的需求特徵會因其經驗、聰明程度與對實驗的熟悉度而不同；它何時會明顯影響行為，應該用實證方法研究。最直接的檢查方式是實驗後詢問，但研究者必須很自律，才能得到有效的回答。
+limits: 文章的重點是提出概念，沒有估計影響有多大。實驗後詢問也有盲點，受試者可能不承認自己早就知道假設。
+evidence:
+  status: 獲支持
+  reason: Coles 等人（2025）的統合分析發現，明確的需求特徵平均會小幅增加符合假設的反應，但研究間差異很大，也可能出現反向結果。Nichols 與 Maner（2008）的實驗也看到受試者傾向配合假設，並指出事後的懷疑檢查可能無效。
+  sources:
+    - { label: "Coles（2025）需求特徵統合分析", url: "https://doi.org/10.1525/collabra.143005" }
+    - { label: "Nichols（2008）好受試者效應實驗", url: "https://doi.org/10.3200/genp.135.2.151-166" }
+exam: 常考需求特徵的定義、與實驗者期望效應的差別，以及雙盲、封面故事、實驗後詢問各解決什麼問題。
+terms: [需求特徵, 好受試者效應, 實驗後詢問]
+difficulty: 入門
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: educational
+chapter: 2
+authors: Madsen, C. H., Becker, W. C., & Thomas, D. R.
+year: 1968
+title: "Rules, praise, and ignoring: Elements of elementary classroom control"
+venue: "Journal of Applied Behavior Analysis, 1(2), 139–150"
+doi: 10.1901/jaba.1968.1-139
+url: https://doi.org/10.1901/jaba.1968.1-139
+oneLine: "只公布班規幾乎沒用，關鍵在稱讚好的行為。"
+question: "訂規則、忽略不當行為、讚許適當行為，哪一項能改善教室秩序？"
+method: "單一個案實驗設計。研究者系統地改變兩位國小教師的做法，由觀察者記錄三名學生（一班兩名、另一班一名）與教師的行為。先記錄基準線，再逐一加入規則、忽略與讚許；其中一班還做了條件反轉。"
+result: "單獨訂規則幾乎沒有效果。忽略不當行為並同時讚許適當行為，則能有效改善教室行為。作者認為讚許適當行為很可能是有效班級經營的關鍵。"
+limits: "只觀察三名學生，不能直接推論到所有班級。忽略與讚許合併實施，因此無法確定忽略單獨的效果。"
+evidence:
+  status: 獲支持
+  reason: "Royer 等人（2018）的系統性回顧指出，教師具體讚美學生的行為，能增加專注並減少不當行為。該回顧只納入 6 篇研究，因此稱為「可能的」實證本位做法。"
+  sources:
+    - { label: "Royer（2018）行為具體讚美的系統性回顧", url: "https://doi.org/10.1177/0741932517751054" }
+exam: "常考三項策略各自的效果，以及反轉設計如何支持因果推論。注意題目若問「單獨實施規則」，答案是效果很小。"
+terms: [讚許, 消弱, 反轉設計]
+difficulty: 入門
+readScope: 摘要

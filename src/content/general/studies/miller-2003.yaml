@@ -1,0 +1,23 @@
+subject: general
+chapter: 1
+authors: "Miller, G. A."
+year: 2003
+title: "The cognitive revolution: a historical perspective"
+venue: "Trends in Cognitive Sciences, 7(3), 141–144"
+doi: "10.1016/s1364-6613(03)00029-9"
+url: "https://doi.org/10.1016/s1364-6613(03)00029-9"
+oneLine: "親歷者回顧：心理學如何在 1950 年代重新研究心智。"
+question: "認知科學是怎麼形成的？為什麼需要好幾個學科一起參與？"
+method: "歷史回顧，而且是作者個人的敘述。Miller 本身就是認知革命的參與者。"
+result: "他認為認知科學誕生於 1950 年代：心理學、人類學與語言學正在重新定義自己，電腦科學與神經科學則剛成形。心理學要先擺脫行為主義的限制，認知才重新成為正當的研究主題；許多問題又必須靠其他學科合作才能解決。"
+limits: "個人回憶可能受到立場與記憶影響，也偏重作者熟悉的人物和機構，不能代表唯一的歷史版本。"
+evidence:
+  status: 有爭議
+  reason: "認知心理學興起並成為主流，有 Robins 等人（1999）的資料支持；但它算不算「革命」仍有不同看法。Greenwood（1999）認為，1950 年代的發展延續了可追溯到 1920 年代的認知傳統。"
+  sources:
+    - { label: "Robins（1999）心理學各學派消長的量化分析", url: "https://doi.org/10.1037/0003-066x.54.2.117" }
+    - { label: "Greenwood（1999）重新理解認知革命", url: "https://doi.org/10.1002/(sici)1520-6696(199924)35:1<1::aid-jhbs1>3.0.co;2-4" }
+exam: "常考認知革命的時代、它與行為主義的關係，以及認知科學的跨學科特性。"
+terms: [認知革命, 認知科學, 行為主義]
+difficulty: 入門
+readScope: 摘要

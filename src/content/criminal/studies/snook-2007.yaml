@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 8
+authors: Snook, B., Eastwood, J., Gendreau, P., Goggin, C., & Cullen, R. M.
+year: 2007
+title: "Taking Stock of Criminal Profiling: A Narrative Review and Meta-Analysis"
+venue: "Criminal Justice and Behavior, 34(4), 437–453"
+doi: 10.1177/0093854806296925
+url: https://doi.org/10.1177/0093854806296925
+oneLine: 剖繪廣被使用，但支持它有效的證據很薄弱。
+question: 犯罪剖繪文獻的論證品質如何？剖繪人員的預測是否比其他人準？
+method: 敘述性回顧，加上兩部分的統合分析，比較剖繪人員（或有經驗的偵查人員）與對照組對行為人特徵的預測。
+result: 剖繪文獻多半依賴常識性的理由。把剖繪人員與資深偵查人員合為一組時，他們只在「整體特徵」上略勝，其他類別沒有優勢。只看自稱剖繪人員者時，他們在整體特徵、認知歷程、外貌與社會背景上較好，但預測犯罪行為時沒有顯著優勢。
+limits: 作者指出原始資料有方法缺陷。比對的是紙本預測，並未測量剖繪是否提高破案率，也未評估誤導偵查的代價。
+evidence:
+  status: 有爭議
+  reason: Kocsis 等人（2008）認為同類研究支持專家優於非專家。Fox 與 Farrington（2018）回顧 426 份文獻，認為領域的科學嚴謹度已有進步，但評估剖繪成效的研究仍很少。
+  sources:
+    - { label: "Kocsis（2008）剖繪準確度回顧", url: "https://doi.org/10.1080/15228930802282006" }
+    - { label: "Fox（2018）剖繪四十年系統性回顧", url: "https://doi.org/10.1037/bul0000170" }
+exam: 申論常問「犯罪剖繪有沒有效」。較完整的答案要說明：部分類別有優勢，但證據品質不佳，而且準確度不等於偵查效益。
+terms: [犯罪剖繪, 統合分析, 對照組]
+difficulty: 進階
+readScope: 摘要

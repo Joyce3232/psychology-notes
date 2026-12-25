@@ -1,0 +1,23 @@
+subject: general
+chapter: 6
+authors: Skinner, B. F.
+year: 1948
+title: "'Superstition' in the pigeon"
+venue: "Journal of Experimental Psychology, 38(2), 168–172"
+doi: 10.1037/h0055873
+url: https://doi.org/10.1037/h0055873
+oneLine: 食物按時出現、與行為無關，鴿子卻各自發展出重複動作。
+question: 如果增強物的出現與行為無關，動物還會不會形成固定的行為？
+method: 動物實驗。把飢餓的鴿子放進實驗箱，每隔固定時間自動給食物，不論牠當時在做什麼，並觀察鴿子的行為。
+result: 多數鴿子出現重複而各有特色的動作，例如轉圈或擺頭。Skinner 認為，食物恰好在某個動作之後出現，使該動作意外受到增強，並用「迷信」作比喻。
+limits: 主要依靠觀察與描述。鴿子的動作不等於人類的迷信信念，後者還涉及語言、文化與因果推理。
+evidence:
+  status: 有爭議
+  reason: 後續研究同樣看到鴿子在定時給食下出現規律行為，但對「意外增強」的解釋提出質疑。Timberlake 與 Lucas（1985）發現各隻鴿子的動作相當一致，較像與覓食有關的物種典型行為。
+  sources:
+    - { label: "Staddon（1971）迷信實驗的重做與再檢視", url: "https://doi.org/10.1037/h0030305" }
+    - { label: "Timberlake（1985）比較三種解釋的鴿子實驗", url: "https://doi.org/10.1901/jeab.1985.44-279" }
+exam: 常考「非後效增強」的意義：增強與行為沒有真正的因果關係。申論可要求比較意外增強與物種典型行為兩種解釋。
+terms: [操作制約, 意外增強, 迷信行為]
+difficulty: 核心
+readScope: 書目

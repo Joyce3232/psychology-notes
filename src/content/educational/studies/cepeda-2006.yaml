@@ -1,0 +1,22 @@
+subject: educational
+chapter: 3
+authors: Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D.
+year: 2006
+title: "Distributed practice in verbal recall tasks: A review and quantitative synthesis"
+venue: "Psychological Bulletin, 132(3), 354–380"
+doi: 10.1037/0033-2909.132.3.354
+url: https://doi.org/10.1037/0033-2909.132.3.354
+oneLine: "複習該隔多久，要看你想記到什麼時候。"
+question: "分散練習的間隔長短，與最後測驗的時間，如何共同影響記憶？"
+method: "統合分析，納入 184 篇文章中的 317 個實驗，共 839 筆分散練習的評估，比較集中與分散、間隔長與短的效果。"
+result: "間隔與保留時間會共同影響最後的測驗表現。想保留得越久，最有利的學習間隔也越長。"
+limits: "納入的是語文回憶作業，不能直接套用到動作技能或複雜問題解決。最佳間隔沒有一個適用所有情況的固定天數。"
+evidence:
+  status: 獲支持
+  reason: "Kim 與 Webb（2022）統合 48 個第二語言學習實驗，也發現分散練習優於集中練習，而且在延宕測驗上，長間隔比短間隔有效。"
+  sources:
+    - { label: "Kim（2022）第二語言間隔練習統合分析", url: "https://doi.org/10.1111/lang.12479" }
+exam: "常考「間隔效應」與「間隔和保留時間的交互作用」。情境題若問三個月後的考試，應選較長的複習間隔，而不是只在同一天多讀。"
+terms: [分散練習, 集中練習, 保留時間]
+difficulty: 核心
+readScope: 摘要

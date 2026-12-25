@@ -1,0 +1,22 @@
+subject: criminal
+chapter: 6
+authors: Wixted, J. T., & Wells, G. L.
+year: 2017
+title: "The Relationship Between Eyewitness Confidence and Identification Accuracy: A New Synthesis"
+venue: "Psychological Science in the Public Interest, 18(1), 10–65"
+doi: 10.1177/1529100616686966
+url: https://doi.org/10.1177/1529100616686966
+oneLine: 在良好程序下，目擊者第一次指認時的信心很有參考價值。
+question: 目擊者的信心能不能反映指認的正確性？取決於什麼條件？
+method: 文獻回顧，整合模擬犯罪實驗與警察機關的實地研究，區分「理想」與「不理想」的測試條件。
+result: 若是第一次且未受污染的測試、列隊公平、主持者沒有影響目擊者，並立即記錄信心，成人的信心與正確性關係很強，高信心的指認相當準確。條件不佳時（例如列隊不公平），連高信心指認的準確度也會嚴重下降。
+limits: 結論限於成人與良好程序。作者也指出，尚未改革指認程序的地區不能直接套用。法庭上重述的信心不在這個結論之內。
+evidence:
+  status: 有爭議
+  reason: Berkowitz 等人同意初次指認的信心在某些情境有價值，但認為它在真實案件中的重要性被高估，並回顧了高信心仍指認錯誤的多種條件。
+  sources:
+    - { label: "Berkowitz（2020）不宜過度倚賴目擊信心", url: "https://doi.org/10.1080/09658211.2020.1849308" }
+exam: 常考「信心與正確性有沒有關係」。完整答案要加上條件：初次指認、程序公平、立即記錄。只答「有」或「沒有」都不夠。
+terms: [信心與正確性關係, 理想測試條件, 信心可塑性]
+difficulty: 進階
+readScope: 摘要

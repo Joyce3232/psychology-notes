@@ -1,0 +1,23 @@
+subject: general
+chapter: 9
+authors: Flore, P. C., Mulder, J., & Wicherts, J. M.
+year: 2018
+title: "The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report"
+venue: "Comprehensive Results in Social Psychology, 3(2), 140–174"
+doi: 10.1080/23743603.2018.1559647
+url: https://doi.org/10.1080/23743603.2018.1559647
+oneLine: 在兩千多名荷蘭中學生身上，沒有測到刻板印象威脅的效果。
+question: 性別刻板印象威脅會不會降低女學生的數學測驗分數？哪些條件會改變這個效果？
+method: 大型課堂實驗，採註冊報告（先審查研究計畫再收集資料）。對象為 2064 名 13 到 14 歲的荷蘭中學生，並檢驗領域認同、性別認同、數學焦慮與測驗難度等四個可能的調節因素。
+result: 女學生整體沒有出現刻板印象威脅的效果，四個調節因素也沒有改變這個結論。
+limits: 作者指出結果只限於荷蘭 13 到 14 歲學生與數學領域，不能據此斷言刻板印象威脅在任何情境都不存在。
+evidence:
+  status: 獲支持
+  reason: 本研究的結論與其他檢討方向一致。Flore 與 Wicherts（2015）先前的統合分析雖得到平均 −0.22 的效果，卻有發表偏誤的跡象；Shewach 等人（2019）也認為在真實測驗情境中效果可能很小。不過其他年齡與族群仍需要直接檢驗。
+  sources:
+    - { label: "Flore（2015）女學生刻板印象威脅統合分析", url: "https://doi.org/10.1016/j.jsp.2014.10.002" }
+    - { label: "Shewach（2019）接近真實測驗情境的統合分析", url: "https://doi.org/10.1037/apl0000420" }
+exam: 常與 Steele 與 Aronson（1995）對照，考註冊報告、樣本大小與發表偏誤如何影響結論的可信度。
+terms: [刻板印象威脅, 註冊報告, 重現研究]
+difficulty: 進階
+readScope: 摘要

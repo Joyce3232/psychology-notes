@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 8
+authors: Fairburn, C. G., Cooper, Z., & Shafran, R.
+year: 2003
+title: "Cognitive behaviour therapy for eating disorders: a “transdiagnostic” theory and treatment"
+venue: "Behaviour Research and Therapy, 41(5), 509–528"
+doi: 10.1016/s0005-7967(02)00088-8
+url: https://doi.org/10.1016/s0005-7967(02)00088-8
+oneLine: 不同的飲食疾患，可能由相似的心理歷程維持下去。
+question: 嚴重的飲食疾患為什麼會持續？各診斷之間有沒有共同的維持機制？
+method: 理論文章。作者擴充原本解釋心因性暴食症的認知行為理論，再推論到其他飲食疾患，並描述由此發展的治療。
+result: 作者認為，心因性厭食症、心因性暴食症與非典型飲食疾患有共同的維持機制。部分患者還受到臨床完美主義、核心低自尊、難以忍受情緒，以及人際困難這四種歷程影響，使改變更困難。
+limits: 理論重點是「為何持續」，不是「為何開始」。本文提出架構而非療效試驗，四種附加機制需要另外檢驗。
+evidence:
+  status: 獲支持
+  reason: Fairburn 等人（2009）的隨機試驗發現，跨診斷治療的成效不因飲食疾患診斷而異，支持以共同歷程為治療目標；但該試驗排除體重明顯過低者，不能直接推論到嚴重的厭食症。Linardon 等人（2017）的統合分析也支持認知行為治療的療效，同時指出許多試驗品質不佳。
+  sources:
+    - { label: "Fairburn（2009）跨診斷認知行為治療試驗", url: "https://doi.org/10.1176/appi.ajp.2008.08040608" }
+    - { label: "Linardon（2017）飲食疾患認知行為治療統合分析", url: "https://doi.org/10.1037/ccp0000245" }
+exam: 常考「跨診斷」的意思與四種附加維持機制，並要能區分起因與維持因素。
+terms: [跨診斷理論, 維持因素, 臨床完美主義]
+difficulty: 進階
+readScope: 摘要

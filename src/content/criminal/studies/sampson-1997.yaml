@@ -1,0 +1,23 @@
+subject: criminal
+chapter: 4
+authors: Sampson, R. J., Raudenbush, S. W., & Earls, F.
+year: 1997
+title: "Neighborhoods and Violent Crime: A Multilevel Study of Collective Efficacy"
+venue: "Science, 277(5328), 918–924"
+doi: 10.1126/science.277.5328.918
+url: https://doi.org/10.1126/science.277.5328.918
+oneLine: 鄰居彼此信任又願意出面的社區，暴力較少。
+question: 為什麼有些社區暴力較多？除了貧窮，鄰里之間的關係是否重要？
+method: 調查研究加多層次分析。1995 年訪問芝加哥 343 個社區的 8,782 名居民，測量集體效能（社會凝聚力加上為共同利益出面的意願），並控制個人特性、測量誤差與先前暴力。
+result: 集體效能越高的社區，暴力越少。弱勢集中與居住不穩定和暴力的關聯，大部分可由集體效能居中說明。
+limits: 主要是同一時期的調查，暴力也可能反過來削弱鄰里信任。結果來自單一城市，也不表示弱勢社區的居民「不團結」就該負責，資源與政策同樣重要。
+evidence:
+  status: 有爭議
+  reason: Mazerolle 等人（2009）在澳洲布里斯本得到相似的橫斷結果；但 Hipp 與 Wickes（2017）追蹤同一城市的社區，沒有發現集體效能與暴力犯罪之間有直接的長期關係，只有透過弱勢程度的間接關聯。
+  sources:
+    - { label: "Mazerolle 等人（2009）布里斯本集體效能研究", url: "https://doi.org/10.1177/0022427809348898" }
+    - { label: "Hipp 與 Wickes（2017）集體效能縱貫研究", url: "https://doi.org/10.1007/s10940-016-9311-z" }
+exam: 常考集體效能的兩個成分、它扮演的中介角色，以及社區層次與個人層次分析的不同。
+terms: [集體效能, 社會解組, 中介變項, 多層次分析]
+difficulty: 核心
+readScope: 摘要

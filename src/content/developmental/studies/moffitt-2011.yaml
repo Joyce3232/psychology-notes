@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 8
+authors: Moffitt, T. E., Arseneault, L., Belsky, D., Dickson, N., Hancox, R. J., Harrington, H., Houts, R., Poulton, R., Roberts, B. W., Ross, S., Sears, M. R., Thomson, W. M., & Caspi, A.
+year: 2011
+title: "A gradient of childhood self-control predicts health, wealth, and public safety"
+venue: "Proceedings of the National Academy of Sciences, 108(7), 2693–2698"
+doi: 10.1073/pnas.1010076108
+url: https://doi.org/10.1073/pnas.1010076108
+oneLine: 童年自我控制越好，成年後的健康、財務與守法情形也越好。
+question: 童年的自我控制，能不能預測成年後的健康、財富與犯罪？
+method: 出生世代縱貫研究。追蹤約 1,000 名兒童到 32 歲，另以 500 對手足組成的世代比較同一家庭中自我控制不同的孩子。
+result: 童年自我控制可預測身體健康、物質依賴、個人財務與犯罪結果，而且呈現梯度。這些關聯能與智力、社會階級及青少年時期的錯誤分開；手足中自我控制較低者結果也較差。
+limits: 這是觀察研究，未測量的因素仍可能影響結果，也沒有直接檢驗訓練自我控制的長期效果。主要樣本來自單一世代，其他社會的情況可能不同。
+evidence:
+  status: 獲支持
+  reason: Robson 等人（2020）整合 150 項研究，支持童年自我調節能預測學業、心理健康與生活習慣等結果。同一世代追蹤到 45 歲，也與較慢的老化有關（Richmond-Rakerd 等人，2021）。獲支持的是預測力，介入能否帶來同樣改變仍需試驗。
+  sources:
+    - { label: "Robson（2020）童年自我調節統合分析", url: "https://doi.org/10.1037/bul0000227" }
+    - { label: "Richmond-Rakerd（2021）同一世代追蹤至 45 歲", url: "https://doi.org/10.1073/pnas.2010211118" }
+exam: 常考「梯度」的意思，以及手足比較能排除哪些解釋。作答時不要把預測寫成已證明的因果。
+terms: [自我控制, 縱貫研究, 梯度效應]
+difficulty: 進階
+readScope: 摘要

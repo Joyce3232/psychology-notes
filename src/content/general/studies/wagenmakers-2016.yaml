@@ -1,0 +1,23 @@
+subject: general
+chapter: 10
+authors: Wagenmakers, E.-J., Beek, T., Dijkhoff, L., Gronau, Q. F., Acosta, A., Adams, R. B., et al.
+year: 2016
+title: "Registered Replication Report: Strack, Martin, & Stepper (1988)"
+venue: "Perspectives on Psychological Science, 11(6), 917–928"
+doi: 10.1177/1745691616674458
+url: https://doi.org/10.1177/1745691616674458
+oneLine: 17 個實驗室重做咬筆實驗，合起來幾乎看不到差別。
+question: 用事先審定的相同程序直接重做，能不能重現 Strack 等人的第一個實驗？
+method: 註冊重現報告。17 個獨立的直接重現研究使用同一份程序，比較「用牙齒咬筆」與「用嘴唇夾筆」時對漫畫好笑程度的評分，再以統合分析合併。
+result: 原研究在 10 點量表上的差距是 0.82；重現的合併差距只有 0.03，95% 信賴區間為 −0.11 到 0.16，包含零。
+limits: 只檢驗咬筆這一種做法，不能否定所有臉部回饋的研究。有學者認為，重現時用攝影機錄影，可能改變了受試者的反應。
+evidence:
+  status: 有爭議
+  reason: 咬筆效果不穩定的結論得到 Coles 等人（2022）呼應，他們發現該作業的證據較不明確，模仿表情等作業則有效果。Noah 等人（2018）則提出另一種解釋：沒有攝影機時效果出現，有攝影機時消失。
+  sources:
+    - { label: "Coles（2022）19 國臉部回饋合作研究", url: "https://doi.org/10.1038/s41562-022-01458-9" }
+    - { label: "Noah（2018）攝影機是否使效果消失的實驗", url: "https://doi.org/10.1037/pspa0000121" }
+exam: 常考直接重現的意義、信賴區間包含零的解讀，以及為何一種作業失敗不等於整個假說錯誤。
+terms: [直接重現, 統合分析, 臉部回饋假說]
+difficulty: 進階
+readScope: 摘要

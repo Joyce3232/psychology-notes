@@ -1,0 +1,24 @@
+subject: developmental
+chapter: 7
+authors: Gershoff, E. T., & Grogan-Kaylor, A.
+year: 2016
+title: "Spanking and child outcomes: Old controversies and new meta-analyses"
+venue: "Journal of Family Psychology, 30(4), 453–469"
+doi: 10.1037/fam0000191
+url: https://doi.org/10.1037/fam0000191
+oneLine: 只看打屁股、排除更嚴重的虐待，仍與較不利的兒童結果有關。
+question: 打屁股與身體虐待的效果是否不同？研究設計不同時，結論是否一致？
+method: 統合分析。專門針對打屁股，彙整 111 個效果量，涵蓋 160,927 名兒童。
+result: 17 項平均效果量中有 13 項顯著不同於零，且都指向較高的不利風險。打屁股與身體虐待的效果量沒有明顯差異，也不因研究設計而有明顯不同。
+limits: 納入的研究多屬相關性質，無法隨機分配體罰，孩子原有的行為問題與家庭因素可能同時影響兩者。平均效果也不能預測個別孩子。
+evidence:
+  status: 獲支持
+  reason: Heilmann 等人（2021）回顧 69 項前瞻研究，發現體罰穩定預測問題行為增加，且沒有正面結果。因果效果的大小仍有討論，Larzelere 等人（2018）指出，調整方法不同時，結果可能是小風險或小好處。
+  sources:
+    - { label: "Heilmann（2021）體罰前瞻研究回顧", url: "https://doi.org/10.1016/s0140-6736(21)00582-1" }
+    - { label: "Gershoff（2017）以配對法檢驗體罰與外化問題", url: "https://doi.org/10.1177/0956797617729816" }
+    - { label: "Larzelere（2018）因果推論方法的檢討", url: "https://doi.org/10.1111/cdev.13097" }
+exam: 常用來考相關與因果的區別。要能說出為何無法做隨機實驗，以及研究者用哪些方法提高因果推論的把握。
+terms: [體罰, 統合分析, 外化問題]
+difficulty: 核心
+readScope: 摘要

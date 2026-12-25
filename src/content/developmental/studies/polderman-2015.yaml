@@ -1,0 +1,22 @@
+subject: developmental
+chapter: 2
+authors: Polderman, T. J. C., Benyamin, B., de Leeuw, C. A., Sullivan, P. F., van Bochoven, A., Visscher, P. M., & Posthuma, D.
+year: 2015
+title: "Meta-analysis of the heritability of human traits based on fifty years of twin studies"
+venue: "Nature Genetics, 47(7), 702–709"
+doi: 10.1038/ng.3285
+url: https://doi.org/10.1038/ng.3285
+oneLine: 整合五十年的雙胞胎研究，人類特質的平均遺傳率約為一半。
+question: 綜合所有雙胞胎研究，基因與環境各能解釋多少個體差異？
+method: 統合分析。納入 2,748 篇論文、17,804 項特質，資料包含約 1,456 萬對次的雙胞胎；同一對雙胞胎可能重複出現在不同研究。
+result: 所有特質平均的遺傳率為 49%，不同領域的數值不同。69% 的特質符合「雙胞胎相似完全來自可累加的遺傳變異」的簡單模型，整體資料不支持共享環境有很大影響。
+limits: 結果依賴雙胞胎設計的假設，例如同卵與異卵雙胞胎的成長環境同樣相似。遺傳率描述的是群體中的差異，不能說某個人的特質有 49% 來自基因。
+evidence:
+  status: 有爭議
+  reason: 遺傳會影響多數特質，這一點證據充足；但單一平均值不能套用到所有環境。Tucker-Drob 與 Bates（2015）的統合分析發現，美國研究中基因對智力的影響隨家庭社經地位而變，西歐與澳洲則沒有這種型態。
+  sources:
+    - { label: "Tucker-Drob（2015）基因與社經地位交互作用統合分析", url: "https://doi.org/10.1177/0956797615612727" }
+exam: 必考遺傳率的正確解釋，以及共享與非共享環境的區別。看到「遺傳率高所以無法改變」要能指出錯誤。
+terms: [遺傳率, 雙胞胎研究, 共享環境]
+difficulty: 核心
+readScope: 摘要

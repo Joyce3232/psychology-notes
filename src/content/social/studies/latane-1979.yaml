@@ -1,0 +1,23 @@
+subject: social
+chapter: 7
+authors: Latané, B., Williams, K., & Harkins, S.
+year: 1979
+title: "Many hands make light the work: The causes and consequences of social loafing"
+venue: "Journal of Personality and Social Psychology, 37(6), 822–832"
+doi: 10.1037/0022-3514.37.6.822
+url: https://doi.org/10.1037/0022-3514.37.6.822
+oneLine: 一群人一起拍手、喊叫時，每個人出的力比單獨時少。
+question: 團體表現不如個人總和，是因為彼此配合不好，還是因為每個人少出力？
+method: 兩個實驗。請受試者盡力拍手與喊叫，比較單獨進行與在團體中進行時的個人努力，並把協調不良造成的損失和努力下降分開。
+result: 在團體中，個人的努力明顯下降。這項下降是在協調不良的損失之外另外出現的，作者稱為社會懈怠。
+limits: 作業是短暫、意義不高的體力活動，成員之間也缺少長期關係，不能直接推論到所有工作團隊。
+evidence:
+  status: 獲支持
+  reason: Karau 與 Williams（1993）整合 78 項研究，發現社會懈怠可跨作業與群體出現。不過 Torka 等人（2021）納入更廣的團隊研究後，沒有得到「合作必然降低努力」的整體效果，結果取決於貢獻是否可被評估、是否不可或缺等條件。
+  sources:
+    - { label: "Karau（1993）78 項研究的統合分析", url: "https://doi.org/10.1037/0022-3514.65.4.681" }
+    - { label: "Torka（2021）團隊努力增減的統合分析", url: "https://doi.org/10.1037/bul0000251" }
+exam: 常考如何區分「協調損失」與「動機損失」，並要求提出減少懈怠的方法，例如讓個人貢獻可以辨識。
+terms: [社會懈怠, 協調損失, 動機損失]
+difficulty: 入門
+readScope: 摘要

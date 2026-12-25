@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 4
+authors: Ehlers, A., & Clark, D. M.
+year: 2000
+title: "A cognitive model of posttraumatic stress disorder"
+venue: "Behaviour Research and Therapy, 38(4), 319–345"
+doi: 10.1016/s0005-7967(99)00123-0
+url: https://doi.org/10.1016/s0005-7967(99)00123-0
+oneLine: 創傷已經過去，但處理方式讓人覺得威脅仍在眼前。
+question: 許多人在創傷後會逐漸恢復，為什麼有些人的症狀會持續？
+method: 理論與文獻整合，提出創傷後壓力症持續存在的認知模式，沒有報告新的實驗。
+result: 模式指出，當下的威脅感來自兩處：對創傷或其後果的過度負向評估，以及缺乏整合與脈絡、容易被線索觸發的自傳式記憶。某些行為與認知策略會阻止兩者改變。
+limits: 創傷記憶是否真的特別片段化，不容易測量也仍有討論。模式主要解釋「持續」，不等於說明最初為何出現症狀。
+evidence:
+  status: 獲支持
+  reason: Gómez de La Cuesta 等人（2019）統合 135 個研究，負向評估與創傷後壓力症有強關聯（r = 0.53），創傷後一年內的前瞻研究也呈現大的效果。這支持評估的部分，沒有直接檢驗記憶的部分。
+  sources:
+    - { label: "Gómez de La Cuesta（2019）負向評估統合分析", url: "https://doi.org/10.1080/20008198.2019.1620084" }
+exam: 常考「目前的威脅感」與兩個來源，並要求把治療目標對應到評估、記憶與維持策略。
+terms: [創傷後壓力症, 評估, 自傳式記憶]
+difficulty: 核心
+readScope: 摘要

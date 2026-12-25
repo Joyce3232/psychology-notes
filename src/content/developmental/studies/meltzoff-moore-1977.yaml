@@ -1,0 +1,23 @@
+subject: developmental
+chapter: 2
+authors: Meltzoff, A. N., & Moore, M. K.
+year: 1977
+title: "Imitation of Facial and Manual Gestures by Human Neonates"
+venue: "Science, 198(4312), 74–78"
+doi: 10.1126/science.897687
+url: https://doi.org/10.1126/science.897687
+oneLine: 出生兩、三週的嬰兒似乎會模仿大人的表情和手勢。
+question: 看不到自己臉的新生兒，能不能模仿別人的臉部與手部動作？
+method: 向出生 12 到 21 天的嬰兒呈現臉部與手部動作，再觀察嬰兒是否做出相對應的動作。
+result: 作者報告嬰兒能模仿臉部與手部動作，並認為這無法用制約或先天釋放機制解釋。他們主張新生兒能把自己看不見的動作，對應到看見的他人動作。
+limits: 新生兒清醒專注的時間短，動作也常自發出現，很難判斷吐舌頭是模仿還是一般興奮反應。後續研究的樣本、控制動作與計分方式不同，結論也不一致。
+evidence:
+  status: 有爭議
+  reason: Oostenbroek 等人（2016）的縱貫研究沒有發現模仿。Davis 等人（2021）的統合分析得到顯著效果，但各研究差異很大，而且與研究者所屬團隊有關，可能是真效果，也可能是研究彈性造成的假象。
+  sources:
+    - { label: "Oostenbroek（2016）新生兒模仿縱貫研究", url: "https://doi.org/10.1016/j.cub.2016.03.047" }
+    - { label: "Davis（2021）新生兒模仿統合分析", url: "https://doi.org/10.1177/1745691620959834" }
+exam: 常與 Piaget 的觀點比較：Piaget 認為模仿看不見的自身動作要到較晚才出現。作答時應補充目前仍有爭議。
+terms: [新生兒模仿, 跨感官對應, 反射]
+difficulty: 核心
+readScope: 摘要

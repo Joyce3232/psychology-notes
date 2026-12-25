@@ -1,0 +1,23 @@
+subject: abnormal
+chapter: 4
+authors: Bonanno, G. A.
+year: 2004
+title: "Loss, Trauma, and Human Resilience: Have We Underestimated the Human Capacity to Thrive After Extremely Aversive Events?"
+venue: "American Psychologist, 59(1), 20–28"
+doi: 10.1037/0003-066x.59.1.20
+url: https://doi.org/10.1037/0003-066x.59.1.20
+oneLine: 重大失落後維持穩定並不罕見，也不表示有問題。
+question: 人們面對失落或可能造成創傷的事件時，韌性是否比過去認為的更普遍？
+method: 文獻回顧，檢視喪親與創傷後適應的研究，並指出過去知識多來自求助者或困擾嚴重的人。
+result: 作者主張，韌性是與復原不同的走向，而且比一般所想的常見。通往韌性的途徑有多種，有些可能出乎意料。
+limits: 回顧的事件與結果指標不同，「常見」的比例會受定義影響。不能用平均結果否定持續受苦的人，也不能據此取消支援。
+evidence:
+  status: 有爭議
+  reason: Galatzer-Levy 等人（2018）整理 54 個研究，韌性走向平均約占三分之二。Infurna 與 Luthar（2016）則放寬統計模型的假設重新分析同一資料，韌性反而最少見。可見「多種走向」較有共識，比例則受方法影響。
+  sources:
+    - { label: "Galatzer-Levy（2018）創傷後走向回顧", url: "https://doi.org/10.1016/j.cpr.2018.05.008" }
+    - { label: "Infurna（2016）韌性比例的重新分析", url: "https://doi.org/10.1177/1745691615621271" }
+exam: 常考韌性與復原的曲線差別，以及只研究求助者會造成的選樣偏誤。
+terms: [韌性, 復原, 選樣偏誤]
+difficulty: 核心
+readScope: 摘要

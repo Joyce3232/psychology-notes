@@ -1,0 +1,23 @@
+subject: social
+chapter: 8
+authors: Greenwald, A. G., McGhee, D. E., & Schwartz, J. L. K.
+year: 1998
+title: "Measuring individual differences in implicit cognition: The implicit association test"
+venue: "Journal of Personality and Social Psychology, 74(6), 1464–1480"
+doi: 10.1037/0022-3514.74.6.1464
+url: https://doi.org/10.1037/0022-3514.74.6.1464
+oneLine: 用分類的反應速度，測量概念與評價在心中的連結。
+question: 能不能不靠自我報告，測出兩個概念與「好、壞」等屬性的連結強弱？
+method: 三個實驗。受試者用同一個按鍵分類一個概念與一種屬性，再交換配對。兩種配對的反應速度差異，被用來推估連結強度。
+result: 連結較強的配對共用按鍵時，反應較快。測驗能反映幾乎人人都有的評價差異（花與昆蟲）、預期的群體差異（日裔與韓裔受試者對彼此群體的評價），也在自稱沒有偏見的白人受試者身上，測到種族評價的差異。
+limits: 反應時間差異是連結的間接指標，不等於當事人贊同某種偏見，也可能受熟悉度與作業能力影響。不能用一次分數判定某人是否會歧視他人。
+evidence:
+  status: 有爭議
+  reason: 「不同配對的反應速度有差」很穩定；有爭論的是分數代表什麼。Greenwald 等人（2009）發現它能預測行為，平均 r = .274；Schimmack（2021）則認為，它測到獨立的內隱構念這一點證據不足。
+  sources:
+    - { label: "Greenwald（2009）預測效度統合分析", url: "https://doi.org/10.1037/a0015575" }
+    - { label: "Schimmack（2021）構念效度的批評", url: "https://doi.org/10.1177/1745691619863798" }
+exam: 常考測驗的邏輯（配對越符合既有連結，反應越快）、內隱與外顯測量的差異，以及為何不能拿來作個人診斷。
+terms: [內隱連結測驗, 內隱態度, 構念效度]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,23 @@
+subject: educational
+chapter: 8
+authors: Jussim, L., & Harber, K. D.
+year: 2005
+title: "Teacher Expectations and Self-Fulfilling Prophecies: Knowns and Unknowns, Resolved and Unresolved Controversies"
+venue: "Personality and Social Psychology Review, 9(2), 131–155"
+doi: 10.1207/s15327957pspr0902_3
+url: https://doi.org/10.1207/s15327957pspr0902_3
+oneLine: 老師的期望能預測成績，較可能是因為看得準，而不是期望自己成真。
+question: 累積 35 年的教師期望研究，究竟能支持哪些結論，又有哪些問題尚未解決？
+method: 文獻回顧。作者整理比馬龍研究以來的實證資料，區分自我實現預言與準確預測，並檢討效果的大小、累積情形與影響對象。
+result: 自我實現預言確實發生，但通常很小，也較可能隨時間減弱而非累積。受污名化群體的學生可能受到較強的影響。是否改變智力、整體上利大還是弊大，仍不清楚。
+limits: 結論取決於當時已有的研究。平均效果小，不代表對個別學生或弱勢群體沒有重要影響。
+evidence:
+  status: 獲支持
+  reason: Wang 等人（2018）回顧 1989 至 2018 年的文獻，指出多數研究與早期發現一致。de Boer 等人（2018）的介入研究統合分析也支持期望能影響成績（g = 0.30）。預言效果與準確性各占多少，仍會因研究方法而不同。
+  sources:
+    - { label: "Wang（2018）教師期望文獻三十年回顧", url: "https://doi.org/10.1080/13803611.2018.1548798" }
+    - { label: "de Boer（2018）教師期望介入統合分析", url: "https://doi.org/10.1080/13803611.2018.1550834" }
+exam: 常考「期望準確」與「自我實現預言」如何區分。看到期望與成績相關時，要能提出兩種解釋。
+terms: [自我實現預言, 教師期望正確性, 污名, 文獻回顧]
+difficulty: 進階
+readScope: 摘要

@@ -1,0 +1,22 @@
+subject: abnormal
+chapter: 2
+authors: Caspi, A., Houts, R. M., Belsky, D. W., Goldman-Mellor, S. J., Harrington, H., Israel, S., Meier, M. H., Ramrakha, S., Shalev, I., Poulton, R., & Moffitt, T. E.
+year: 2014
+title: "The p Factor: One General Psychopathology Factor in the Structure of Psychiatric Disorders?"
+venue: "Clinical Psychological Science, 2(2), 119–137"
+doi: 10.1177/2167702613497473
+url: https://doi.org/10.1177/2167702613497473
+oneLine: 不同疾患之間可能共享一個「一般心理病理」向度。
+question: 把共病、持續性與先後順序都算進去時，心理疾患的整體結構是什麼樣子？
+method: 使用紐西蘭但尼丁世代研究的縱貫資料，分析從青少年期到中年共 20 年的症狀，以統計模型比較不同的因素結構。
+result: 內化、外化與思考疾患三個因素可以解釋資料，但加入單一的一般因素後解釋得更好。p 分數越高，生活受損越大、家族性越明顯、發展史越差，早年的腦功能也較受影響。
+limits: 樣本來自單一城市的世代。模型找到共同因素，不代表共同因素就是一個真實的病因，也可能是受損程度或測量方式造成的。
+evidence:
+  status: 有爭議
+  reason: Smith 等人（2020）回顧指出，各種心理病理彼此相關、可抽出一般因素，這點相當一致；但既有的實質解釋並不完整，他們認為 p 較可能是整體受損的指標。
+  sources:
+    - { label: "Smith（2020）一般心理病理因素回顧", url: "https://doi.org/10.1146/annurev-clinpsy-071119-115848" }
+exam: 常考 p 因素與 g 因素的類比，以及內化與外化的分類。申論要區分「統計上存在」與「成因已知」。
+terms: [p 因素, 共病, 內化疾患, 外化疾患]
+difficulty: 進階
+readScope: 摘要
