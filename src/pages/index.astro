@@ -18,6 +18,7 @@ const first = chapters[0];
 const read: string[] = JSON.parse(localStorage.getItem('read') || '[]');
 const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-key]')];
 links.forEach(a => { if (read.includes(a.dataset.key!)) { a.classList.add('read'); a.append(Object.assign(document.createElement('small'), { textContent: '已讀' })); } });
-const next = links.find(a => !read.includes(a.dataset.key!)); const r = document.querySelector<HTMLAnchorElement>('#resume');
+const last = links.findIndex(a => a.dataset.key === read.at(-1));
+const next = [...links.slice(last + 1), ...links].find(a => !read.includes(a.dataset.key!)); const r = document.querySelector<HTMLAnchorElement>('#resume');
 if (r && next && read.length) { r.href = next.href; r.textContent = `繼續讀：${next.querySelector('span')!.textContent}`; }
 </script>

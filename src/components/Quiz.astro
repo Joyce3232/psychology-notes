@@ -2,7 +2,7 @@
 const { quiz } = Astro.props; const { mc, essay } = quiz.data; const L = ['A','B','C','D'];
 ---
 <section id="quiz" class="quiz"><h2>測驗</h2>
-<ol>{mc.map((m, i) => <li><fieldset data-answer={m.answer}><legend>{m.q}</legend>
+<ol>{mc.map((m, i) => <li><fieldset data-answer={m.answer}><legend>{i + 1}. {m.q}</legend>
 {m.options.map((o, j) => <label><input type="radio" name={`q${i}`} value={j} /> <span>{L[j]}. {o}</span></label>)}
 <details><summary>看解析</summary><p><strong>答案 {L[m.answer]}。</strong>{m.explain}</p></details></fieldset></li>)}</ol>
 <p class="score" role="status" aria-live="polite"></p>

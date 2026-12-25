@@ -11,7 +11,8 @@ const run = async () => {
   if (!words.length) { r.replaceChildren(); msg.textContent = ''; return; }
   try { data ??= await (await fetch(q.dataset.src!)).json(); } catch { msg.textContent = '搜尋資料載入失敗，請重新整理頁面'; return; }
   const head = (d: Row) => (d.t + d.s).toLowerCase();
-  const hits = data!.filter(d => words.every(w => head(d).includes(w) || d.x.includes(w))).sort((a, z) => +words.every(w => head(z).includes(w)) - +words.every(w => head(a).includes(w)));
+  const score = (d: Row) => words.filter(w => d.t.toLowerCase().includes(w)).length * 2 + words.filter(w => head(d).includes(w)).length;
+  const hits = data!.filter(d => words.every(w => head(d).includes(w) || d.x.includes(w))).sort((a, z) => score(z) - score(a));
   msg.textContent = hits.length ? `${hits.length} 筆結果` : '找不到，換個說法或試試英文名詞';
   r.replaceChildren(...hits.slice(0, 60).map(h => { const li = document.createElement('li'), a = document.createElement('a'), p = document.createElement('p'); a.href = h.u; a.textContent = h.t; p.textContent = `${h.k}・${h.s}`; li.append(a, p); return li; }));
 };
