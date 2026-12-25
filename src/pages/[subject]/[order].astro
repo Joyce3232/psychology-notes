@@ -1,12 +1,12 @@
 ---
-import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import StudyCard from '../../components/StudyCard.astro';
 import Quiz from '../../components/Quiz.astro';
+import { withFigures } from '../../figures/index.mjs';
 import { load, subjectOf, chapterHref, href } from '../../lib/site';
 export async function getStaticPaths() { const { chapters } = await load(); return chapters.map((c, i) => ({ params: { subject: c.data.subject, order: String(c.data.order) }, props: { c, prev: chapters[i-1], next: chapters[i+1] } })); }
 const { c, prev, next } = Astro.props; const d = c.data; const { studies, quizzes, ref } = await load();
-const { Content } = await render(c); const s = subjectOf(d.subject);
+const body = withFigures(c.rendered!.html, d.order, href('')); const s = subjectOf(d.subject);
 const mine = studies.filter(x => x.data.subject === d.subject && x.data.chapter === d.order);
 const quiz = quizzes.find(q => q.data.subject === d.subject && q.data.chapter === d.order);
 const pre = d.prerequisites.map(ref).filter(Boolean), rel = d.related.map(ref).filter(Boolean);
@@ -18,7 +18,7 @@ const pre = d.prerequisites.map(ref).filter(Boolean), rel = d.related.map(ref).f
 <section class="keys"><h2>本章重點</h2><ul>{d.keyPoints.map(k => <li>{k}</li>)}</ul>
 {pre.length > 0 && <p>先讀：{pre.map((r, i) => <>{i>0 && '、'}<a href={r!.href}>{r!.label}</a></>)}</p>}</section>
 <nav class="jump" aria-label="本頁內容"><a href="#studies">研究</a><a href="#terms">名詞</a><a href="#quiz">測驗</a></nav>
-<div class="prose"><Content /></div>
+<div class="prose" set:html={body}></div>
 <section id="studies"><h2>本章研究</h2>{mine.map(x => <StudyCard study={x} />)}</section>
 <section id="terms"><h2>本章名詞</h2><dl class="terms">{d.terms.map(t => <div><dt>{t.zh} <span lang="en">{t.en}</span></dt><dd>{t.def}</dd></div>)}</dl></section>
 {quiz && <Quiz quiz={quiz} />}
@@ -31,4 +31,5 @@ const key = document.querySelector<HTMLElement>('.chapter')!.dataset.key!; const
 const get = (): string[] => JSON.parse(localStorage.getItem('read') || '[]');
 const show = () => { b.textContent = get().includes(key) ? '已讀，點一下取消' : '標為已讀'; }; show();
 b.onclick = () => { const r = get(); localStorage.setItem('read', JSON.stringify(r.includes(key) ? r.filter(k => k !== key) : [...r, key])); show(); };
+document.querySelectorAll<HTMLButtonElement>('.fig-zoom').forEach(z => { z.onclick = () => { const on = z.closest('.fig')!.classList.toggle('big'); z.setAttribute('aria-pressed', String(on)); z.textContent = on ? '縮小' : '放大'; }; });
 </script>

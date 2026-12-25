@@ -1,5 +1,5 @@
 // 檢查數量、交叉引用與內容完整性(欄位格式由 Astro 建置時檢查)。
-import fs from 'node:fs'; import path from 'node:path'; import YAML from 'yaml';
+import fs from 'node:fs'; import path from 'node:path'; import YAML from 'yaml'; import { FIGURES } from '../src/figures/index.mjs';
 const root = 'src/content', want = { general: [15,4], social: [10,4], developmental: [10,4], educational: [10,4], abnormal: [10,4], criminal: [10,4] };
 const only = process.argv[2]; const err = []; const chapters = new Map(), data = {};
 const ls = d => fs.existsSync(d) ? fs.readdirSync(d).sort() : [];
@@ -8,6 +8,9 @@ for (const s of Object.keys(want)) {
   const ch = ls(`${root}/${s}/chapters`).map(f => { const t = fs.readFileSync(path.join(root, s, 'chapters', f), 'utf8'); const m = t.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/); if (!m) { err.push(`${s}/${f}: 缺少 frontmatter`); return null; } return { f: `${s}/chapters/${f}`, body: m[2], ...YAML.parse(m[1]) }; }).filter(Boolean);
   data[s] = { ch, st: y('studies'), qz: y('quizzes') }; ch.forEach(c => chapters.set(`${s}/${c.order}`, c));
 }
+if (!only) { const used = new Map();
+  for (const s of Object.keys(want)) for (const c of data[s].ch) for (const [, id] of c.body.matchAll(/^\[\[(.*?)\]\]$/gm)) { if (!FIGURES[id]) err.push(`${c.f}: 沒有圖 ${id}`); if (used.has(id)) err.push(`${c.f}: 圖 ${id} 重複使用`); used.set(id, c.f); }
+  for (const [id, f] of Object.entries(FIGURES)) { if (!used.has(id)) err.push(`圖 ${id} 沒有被使用`); if (!f.alt || !f.caption || !f.check) err.push(`圖 ${id} 缺替代文字、圖說或核對依據`); } }
 const seen = new Map();
 for (const [s, [n, k]] of Object.entries(want)) {
   if (only && s !== only) continue; const { ch, st, qz } = data[s];

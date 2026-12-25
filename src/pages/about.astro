@@ -1,10 +1,13 @@
 ---
-import Base from '../layouts/Base.astro'; import { load } from '../lib/site';
-const { studies } = await load(); const n = (k: string) => studies.filter(s => s.data.readScope === k).length;
+import Base from '../layouts/Base.astro'; import { load } from '../lib/site'; import { FIGURES } from '../figures/index.mjs';
+const { studies } = await load(); const figs = Object.values(FIGURES) as any[]; const n = (k: string) => studies.filter(s => s.data.readScope === k).length;
 ---
 <Base title="說明|心理學讀本"><div class="prose"><h1>資料來源與查證方式</h1>
 <p>本站是學習用整理，由 AI 協助撰寫。寫報告或準備考試時，請回到課本與論文原文確認。</p>
 <h2>研究怎麼查證</h2><p>每篇研究的作者、年份、標題與出處都和書目資料對照。每篇頁面最下方會寫明整理時讀到什麼程度。</p>
 <ul><li>依全文整理：{n('全文')} 篇</li><li>僅依摘要整理：{n('摘要')} 篇</li><li>只核對書目，內容依後續文獻與教科書通說整理：{n('書目')} 篇</li></ul>
 <h2>四種證據狀態</h2><dl class="terms"><div><dt>獲支持</dt><dd>核心發現有後續研究或重現支持。</dd></div><div><dt>有爭議</dt><dd>現象、解釋或適用範圍仍有重要爭論。</dd></div><div><dt>重現不佳</dt><dd>較嚴謹的後續研究沒有得到相同結果，或效果明顯縮小。</dd></div><div><dt>尚未確認</dt><dd>目前沒有找到足夠的後續證據。</dd></div></dl>
+<h2>圖示怎麼查證</h2><p>全站有 {figs.length} 張圖。解剖圖以授權明確的醫學插圖為底，換上中文標示；流程、分類與曲線圖由本站自行繪製。每張圖都對照下表的來源。標有「示意」的曲線只表示大致型態，不是實驗數據。OpenStax 教科書只用來核對，沒有使用它的圖。</p>
+<p>採 CC 授權的底圖，授權條件以原作者的標示為準；眼睛構造圖改作後同樣採 CC BY-SA 3.0。</p>
+<table><thead><tr><th>圖</th><th>核對依據</th><th>底圖來源與授權</th></tr></thead><tbody>{figs.map(f => <tr><td>{f.title}{f.kind && `（${f.kind}）`}</td><td>{f.url ? <a href={f.url}>{f.check}</a> : f.check}</td><td>{f.credit ? <><a href={f.credit.url}>{f.credit.text}</a>。{f.credit.licenseUrl ? <a href={f.credit.licenseUrl}>{f.credit.license}</a> : f.credit.license}</> : '本站自行繪製'}</td></tr>)}</tbody></table>
 <h2>使用限制</h2><p>內容不能取代專業診斷、治療、教學評量或司法鑑定。研究摘要為自行撰寫，著作權屬原作者的論文請由原始連結取得。</p></div></Base>

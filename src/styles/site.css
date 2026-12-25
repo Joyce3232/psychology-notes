@@ -32,3 +32,25 @@ main{padding-block:1.5rem 4rem}footer{border-top:1px solid var(--line);padding-b
 .filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1rem}.filters label,.find{display:grid;gap:.2rem;font-weight:700}.filters select,.find input{font:inherit;font-weight:400;padding:.5rem;border:1px solid var(--soft);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
 .results{list-style:none;padding:0}.results li{padding:.8rem 0;border-bottom:1px solid var(--line)}.results a{font-weight:700}.results p{margin:0;color:var(--soft)}
 @media(max-width:42rem){.track{grid-template-columns:1fr}}
+
+/* 圖示 */
+:root{--f1:light-dark(#2a6fc4,#4a8fe0);--f2:light-dark(#d2601a,#d9702e);--f3:light-dark(#1b8a5a,#2f9e6b)}
+.fig{margin:1.8rem 0}.fig-title{font-weight:700;margin-bottom:.6rem}.fig-kind{font-weight:400;font-size:.85rem;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:.05rem .4rem;margin-left:.6rem;white-space:nowrap}
+.fig svg{display:block;width:100%;max-width:36rem;height:auto;margin-inline:auto;font-family:inherit}.fig.paper svg{background:#fff;border-radius:8px;padding:.5rem;box-sizing:border-box;--ink:#18212b;--soft:#536170;--bg:#fff}
+.fig figcaption{font-size:.95rem;color:var(--soft);margin-top:.7rem}.fig figcaption small{display:block;font-size:.85rem;margin-top:.35rem}.fig details{margin-top:.4rem}.fig table{font-size:.9rem}
+.fig .t-ink{fill:var(--ink)}.fig .t-soft{fill:var(--soft)}
+.fig .box{fill:var(--panel);stroke:var(--line);stroke-width:1.5}.fig .box.ac{fill:color-mix(in srgb,var(--ac) 18%,var(--bg));stroke:var(--ac)}
+.fig .ar,.fig .ln,.fig .ax,.fig .gr,.fig .ld,.fig .thick,.fig .s1,.fig .s2,.fig .v1,.fig .v2,.fig .tk,.fig .cap{fill:none}
+.fig .ar{stroke:var(--ink);stroke-width:1.8}.fig .ah{fill:var(--ink)}.fig .ln{stroke:var(--soft);stroke-width:1.8}.fig .ax{stroke:var(--soft);stroke-width:1.5}.fig .gr{stroke:var(--line);stroke-width:1.2}.fig .ld{stroke:var(--soft);stroke-width:1.2}.fig .dt{fill:var(--ink)}.fig .thick{stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.fig .cap{stroke:var(--bad);stroke-width:2}.fig .tk{stroke:var(--ink);stroke-width:1.6}
+.fig .dash{stroke-dasharray:6 5}.fig .dash2{stroke-dasharray:8 5}
+.fig .s1,.fig .s2{stroke-width:2.6;stroke-linejoin:round}.fig .s1{stroke:var(--f1)}.fig .s2{stroke:var(--f2)}.fig .th2{stroke-width:2}
+.fig .v1,.fig .v2{stroke-width:3}.fig .v1{stroke:var(--f1)}.fig .v2{stroke:var(--f2)}.fig .thin{stroke-width:1.3;opacity:.7}
+.fig .dt1{fill:var(--f1)}.fig .dt2{fill:var(--f2)}.fig .pale{fill:color-mix(in srgb,var(--soft) 38%,var(--bg))}.fig .dk{fill:var(--ink)}.fig .dkf{fill:color-mix(in srgb,var(--ink) 75%,var(--bg))}.fig .hol{fill:none;stroke:var(--ink);stroke-width:1.8}
+.fig .f1{fill:color-mix(in srgb,var(--f1) 42%,var(--bg))}.fig .f1l{fill:color-mix(in srgb,var(--f1) 22%,var(--bg))}.fig .f0{fill:color-mix(in srgb,var(--f1) 10%,var(--bg))}
+.fig .dend{fill:none;stroke:color-mix(in srgb,var(--f1) 70%,var(--bg));stroke-width:5;stroke-linecap:round}.fig .axon{fill:none;stroke:color-mix(in srgb,var(--f1) 70%,var(--bg));stroke-width:6;stroke-linecap:round}.fig .soma{fill:color-mix(in srgb,var(--f1) 35%,var(--bg));stroke:var(--f1);stroke-width:2}.fig .nuc{fill:var(--f1)}.fig .myel{fill:color-mix(in srgb,var(--f2) 32%,var(--bg));stroke:var(--f2);stroke-width:1.5}
+.fig .cellA{fill:color-mix(in srgb,var(--f1) 14%,var(--bg));stroke:var(--f1);stroke-width:2}.fig .cellB{fill:color-mix(in srgb,var(--f3) 14%,var(--bg));stroke:var(--f3);stroke-width:2}.fig .ves{fill:var(--bg);stroke:var(--f1);stroke-width:2}.fig .nt{fill:var(--f2)}.fig .rec{fill:var(--f3);stroke:var(--bg);stroke-width:1}
+.fig .seg1{fill:color-mix(in srgb,var(--f1) 38%,var(--bg))}.fig .seg2{fill:color-mix(in srgb,var(--f2) 38%,var(--bg))}.fig .seg3{fill:color-mix(in srgb,var(--f3) 38%,var(--bg))}
+.fig .ramp{stroke:var(--ac);stroke-width:1}.fig .r0{fill:color-mix(in srgb,var(--ac) 4%,var(--bg))}.fig .r1{fill:color-mix(in srgb,var(--ac) 12%,var(--bg))}.fig .r2{fill:color-mix(in srgb,var(--ac) 20%,var(--bg))}.fig .r3{fill:color-mix(in srgb,var(--ac) 29%,var(--bg))}.fig .r4{fill:color-mix(in srgb,var(--ac) 38%,var(--bg))}
+.fig .vn{stroke-width:2;fill-opacity:.2}.fig .vn1{fill:var(--f1);stroke:var(--f1)}.fig .vn2{fill:var(--f2);stroke:var(--f2)}.fig .vn3{fill:var(--f3);stroke:var(--f3)}
+.fig .hl1,.fig .hl2{fill:none;stroke-width:2.5}.fig .hl1{stroke:var(--f1)}.fig .hl2{stroke:var(--f2)}
+.fig-box{overflow-x:auto}.fig-zoom{display:none}@media(max-width:36rem){.fig-zoom{display:inline-block;font:inherit;font-size:.9rem;color:var(--ac);background:none;border:1px solid var(--line);border-radius:6px;padding:.35rem .9rem;margin-bottom:.5rem;cursor:pointer}.fig.big svg{width:44rem;max-width:none}}
