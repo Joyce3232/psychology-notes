@@ -1,0 +1,22 @@
+subject: general
+chapter: 7
+authors: Miller, G. A.
+year: 1956
+title: "The magical number seven, plus or minus two: Some limits on our capacity for processing information"
+venue: "Psychological Review, 63(2), 81–97"
+doi: 10.1037/h0043158
+url: https://doi.org/10.1037/h0043158
+oneLine: 我們一次能處理的訊息有限，但把訊息重新組織就能裝得更多。
+question: 人在判斷刺激和立即回憶時，處理訊息的容量有多大？
+method: 理論性回顧。Miller 整理當時關於絕對判斷與立即記憶廣度的實驗，並用訊息理論的概念比較結果。這不是一個單獨的實驗。
+result: 絕對判斷與立即記憶都有明顯的容量限制。把輸入訊息分成多個向度，或組成意元（chunk），可以放寬限制。Miller 特別強調重新編碼在思考中的重要性。
+limits: Miller 自己對「七」是否有深意持保留態度，懷疑那只是巧合。後來 Cowan（2001）主張，控制複誦與集組後，核心容量約為 4 個意元。
+evidence:
+  status: 有爭議
+  reason: 「立即記憶的容量有限」與「集組能提高記憶量」廣受接受；有爭論的是「7」這個數字，後續回顧認為約 4 個意元較符合核心容量。
+  sources:
+    - { label: "Cowan（2001）短期記憶容量回顧", url: "https://doi.org/10.1017/s0140525x01003922" }
+exam: 常考 7±2 的單位是「意元」而不是字母或數字，也常要求舉例說明集組。申論可比較 Miller 與 Cowan 的估計。
+terms: [短期記憶, 意元集組, 記憶廣度]
+difficulty: 入門
+readScope: 摘要

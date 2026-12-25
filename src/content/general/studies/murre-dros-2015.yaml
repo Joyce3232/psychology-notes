@@ -1,0 +1,22 @@
+subject: general
+chapter: 7
+authors: Murre, J. M. J., & Dros, J.
+year: 2015
+title: "Replication and Analysis of Ebbinghaus' Forgetting Curve"
+venue: "PLOS ONE, 10(7), e0120644"
+doi: 10.1371/journal.pone.0120644
+url: https://doi.org/10.1371/journal.pone.0120644
+oneLine: 重做 Ebbinghaus 的實驗，遺忘曲線依然先快後慢。
+question: 超過一世紀前的遺忘曲線，用相同方法能不能重現？
+method: 單一受試者的重現研究。受試者花 70 小時學習音節清單，並在 20 分鐘到 31 天等不同間隔後重新學習，用節省法計算保留量。
+result: 結果與 Ebbinghaus 的原始資料相近。曲線並非完全平滑，從 24 小時的測量點開始可能有一段回升。
+limits: 只有一名受試者，材料是缺乏意義的音節，不能把曲線上的百分比直接套用到一般人讀課文。
+evidence:
+  status: 獲支持
+  reason: 本研究直接重現了 Ebbinghaus 的遺忘曲線，並與其他重現資料比較；24 小時後的回升仍需更多資料確認。
+  sources:
+    - { label: "Murre 與 Dros（2015）原文（開放取用）", url: "https://doi.org/10.1371/journal.pone.0120644" }
+exam: 常考節省法的意義、遺忘曲線的形狀，以及單一受試者研究的優缺點。
+terms: [遺忘曲線, 節省法, 重現研究]
+difficulty: 核心
+readScope: 摘要

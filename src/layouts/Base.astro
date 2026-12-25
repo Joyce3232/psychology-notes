@@ -19,5 +19,5 @@ const { title, description = '由淺入深的心理學知識與研究整理', su
   </nav>
 </div><div class="wrap subjects"><nav aria-label="科目">{SUBJECTS.map(s => <a href={href(`/${s.id}/`)} data-subject={s.id} aria-current={s.id===subject?'true':undefined}>{s.name}</a>)}</nav></div></header>
 <main id="main" class="wrap"><slot /></main>
-<footer class="wrap"><p>本站供學習使用,不能取代專業診斷或治療。身心困擾時請聯絡醫療或諮商專業人員;台灣可撥 1925 安心專線,緊急時撥 119。</p><p><a href={href('/about/')}>資料來源與查證方式</a></p></footer>
+<footer class="wrap"><p>本站供學習使用，不能取代專業診斷或治療。身心困擾時請聯絡醫療或諮商專業人員；台灣可撥 1925 安心專線，緊急時撥 119。</p><p><a href={href('/about/')}>資料來源與查證方式</a></p></footer>
 </body></html>

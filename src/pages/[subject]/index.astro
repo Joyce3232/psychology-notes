@@ -7,7 +7,7 @@ const cs = chapters.filter(c => c.data.subject === s.id);
 ---
 <Base title={`${s.name}|心理學讀本`} subject={s.id}>
 <h1>{s.name}</h1><p class="en" lang="en">{s.en}</p><p class="lead">{s.why}。</p>
-{s.before.length > 0 && <p>建議先讀:{s.before.map(ref).filter(Boolean).map((r, i) => <>{i>0 && '、'}<a href={r!.href}>{r!.label}</a></>)}</p>}
+{s.before.length > 0 && <p>建議先讀：{s.before.map(ref).filter(Boolean).map((r, i) => <>{i>0 && '、'}<a href={r!.href}>{r!.label}</a></>)}</p>}
 {['入門','核心','進階'].map(l => { const g = cs.filter(c => c.data.level === l); return g.length > 0 && <section><h2>{l}</h2><ol class="toc">{g.map(c => <li><a href={chapterHref(s.id, c.data.order)}><b>{c.data.order}</b><span><strong>{c.data.title}</strong><small lang="en">{c.data.titleEn}</small><em>{c.data.summary}</em></span></a></li>)}</ol></section>;})}
-<section><h2>延伸書單</h2><ul>{s.books.map(b => <li>{b}</li>)}</ul>{next && <p>讀完這科,下一科是<a href={href(`/${next.id}/`)}>{next.name}</a>:{next.why}。</p>}</section>
+<section><h2>延伸書單</h2><ul>{s.books.map(b => <li>{b}</li>)}</ul>{next && <p>讀完這科，下一科是<a href={href(`/${next.id}/`)}>{next.name}</a>:{next.why}。</p>}</section>
 </Base>

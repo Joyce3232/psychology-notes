@@ -4,8 +4,8 @@ const { chapters } = await load(); const m = new Map();
 for (const c of chapters) for (const t of c.data.terms) { const k = t.en.toLowerCase(); if (!m.has(k)) m.set(k, { ...t, refs: [] }); m.get(k).refs.push(c.data); }
 const terms = [...m.values()].sort((a, z) => a.en.localeCompare(z.en, 'en'));
 ---
-<Base title="名詞表|心理學讀本"><h1>中英名詞表</h1><p>依英文字母排序,共 {terms.length} 個。</p>
-<label class="find">篩選名詞<input id="q" type="search" placeholder="例如:增強、schema" /></label>
+<Base title="名詞表|心理學讀本"><h1>中英名詞表</h1><p>依英文字母排序，共 {terms.length} 個。</p>
+<label class="find">篩選名詞<input id="q" type="search" placeholder="例如：增強、schema" /></label>
 <dl class="terms" id="t">{terms.map(t => <div><dt>{t.zh} <span lang="en">{t.en}</span></dt><dd>{t.def} {t.refs.map((r: any) => <a href={chapterHref(r.subject, r.order)}>{subjectOf(r.subject).name} {r.order}</a>)}</dd></div>)}</dl></Base>
 <script>
 const rows = [...document.querySelectorAll<HTMLElement>('#t > div')];

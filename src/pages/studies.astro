@@ -23,6 +23,6 @@ f.addEventListener('change', e => {
   if ((e.target as HTMLSelectElement).name === 'subject') fill();
   const [lo, hi] = (el('era').value || '0-9999').split('-').map(Number); let n = 0;
   for (const c of cards) { const d = c.dataset; const ok = (!el('subject').value || d.subject === el('subject').value) && (!el('chapter').value || d.chapter === el('chapter').value) && +d.year! >= lo && +d.year! <= hi && (!el('status').value || d.status === el('status').value); c.hidden = !ok; if (ok) n++; }
-  document.querySelector('#count')!.textContent = n ? `${n} 篇` : '沒有符合的研究,請放寬條件';
+  document.querySelector('#count')!.textContent = n ? `${n} 篇` : '沒有符合的研究，請放寬條件';
 });
 </script>

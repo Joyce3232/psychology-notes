@@ -5,7 +5,7 @@ const { chapters, studies } = await load();
 const first = chapters[0];
 ---
 <Base title="心理學讀本">
-<section class="hero"><h1>從普通心理學開始,<br/>一路讀到犯罪心理學</h1>
+<section class="hero"><h1>從普通心理學開始，<br/>一路讀到犯罪心理學</h1>
 <p>{chapters.length} 章基本知識、{studies.length} 篇研究。每篇研究都標出結論現在還站不站得住腳。</p>
 {first && <p><a class="button" id="resume" href={chapterHref(first.data.subject, first.data.order)}>從第 1 章開始</a></p>}</section>
 {SUBJECTS.map((s, i) => { const cs = chapters.filter(c => c.data.subject === s.id); return (
@@ -19,5 +19,5 @@ const read: string[] = JSON.parse(localStorage.getItem('read') || '[]');
 const links = [...document.querySelectorAll<HTMLAnchorElement>('[data-key]')];
 links.forEach(a => { if (read.includes(a.dataset.key!)) { a.classList.add('read'); a.append(Object.assign(document.createElement('small'), { textContent: '已讀' })); } });
 const next = links.find(a => !read.includes(a.dataset.key!)); const r = document.querySelector<HTMLAnchorElement>('#resume');
-if (r && next && read.length) { r.href = next.href; r.textContent = `繼續讀:${next.querySelector('span')!.textContent}`; }
+if (r && next && read.length) { r.href = next.href; r.textContent = `繼續讀：${next.querySelector('span')!.textContent}`; }
 </script>

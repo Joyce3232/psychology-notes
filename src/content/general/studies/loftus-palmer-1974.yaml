@@ -1,0 +1,22 @@
+subject: general
+chapter: 7
+authors: Loftus, E. F., & Palmer, J. C.
+year: 1974
+title: "Reconstruction of automobile destruction: An example of the interaction between language and memory"
+venue: "Journal of Verbal Learning and Verbal Behavior, 13(5), 585–589"
+doi: 10.1016/s0022-5371(74)80011-3
+url: https://doi.org/10.1016/s0022-5371(74)80011-3
+oneLine: 提問時換一個動詞，就會改變目擊者對車速的估計。
+question: 事後提問的用字，會不會影響人對事件的記憶報告？
+method: 實驗法。大學生觀看車禍影片後估計車速，各組問題只差在描述碰撞的動詞，例如「撞毀（smashed）」或「碰到（hit）」。第二個實驗在一週後詢問是否看到碎玻璃。
+result: 動詞越強烈，估計的車速越高。被問「撞毀」的人，一週後也較常說看到其實不存在的碎玻璃。
+limits: 受試者是看影片的大學生，缺少真實目擊的壓力與後果。速度估計的差異也可能部分來自回答偏誤，不一定是記憶本身改變。
+evidence:
+  status: 獲支持
+  reason: 事後訊息影響記憶報告的「錯誤訊息效應」，在 Loftus（2005）回顧的三十年研究中反覆出現；原始記憶是否真的被改寫，機制仍有討論。
+  sources:
+    - { label: "Loftus（2005）錯誤訊息研究三十年回顧", url: "https://doi.org/10.1101/lm.94705" }
+exam: 常考自變項（動詞）與依變項（車速估計、是否報告碎玻璃），以及它如何支持「記憶是重新建構的」。
+terms: [錯誤訊息效應, 重建記憶, 目擊證詞]
+difficulty: 入門
+readScope: 書目

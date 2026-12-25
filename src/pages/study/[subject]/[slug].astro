@@ -4,17 +4,17 @@ import { load, chapterHref, subjectOf } from '../../../lib/site';
 export async function getStaticPaths() { const { studies } = await load(); return studies.map(s => ({ params: { subject: s.data.subject, slug: s.id.split('/').pop() }, props: { s } })); }
 const { s } = Astro.props; const d = s.data; const { chapters } = await load();
 const c = chapters.find(c => c.data.subject === d.subject && c.data.order === d.chapter);
-const scope = { 全文: '依全文整理', 摘要: '僅依摘要整理', 書目: '已核對書目;內容依後續文獻與教科書通說整理,未讀原文' }[d.readScope];
+const scope = { 全文: '依全文整理', 摘要: '僅依摘要整理', 書目: '已核對書目；內容依後續文獻與教科書通說整理，未讀原文' }[d.readScope];
 ---
 <Base title={`${d.authors}(${d.year})|研究`} description={d.oneLine} subject={d.subject}>
 <article class="study-page">
 {c && <p class="crumb"><a href={chapterHref(d.subject, d.chapter)}>{subjectOf(d.subject).name} 第 {d.chapter} 章・{c.data.title}</a></p>}
 <h1>{d.oneLine}</h1>
-<p class="cite">{d.authors}({d.year})。<span lang="en">{d.title}. <i>{d.venue}</i></span></p>
+<p class="cite">{d.authors}（{d.year}）。<span lang="en">{d.title}. <i>{d.venue}</i></span></p>
 <p><a href={d.url}>{d.doi ? `原文 DOI:${d.doi}` : '查看來源'}</a></p>
 <section class="verdict"><h2>現在怎麼看</h2><p><span class="status" data-s={d.evidence.status}>{d.evidence.status}</span></p><p>{d.evidence.reason}</p>
 {d.evidence.sources.length > 0 && <ul>{d.evidence.sources.map(x => <li><a href={x.url}>{x.label}</a></li>)}</ul>}</section>
 <h2>研究問題</h2><p>{d.question}</p><h2>方法</h2><p>{d.method}</p><h2>結果</h2><p>{d.result}</p><h2>限制與後續</h2><p>{d.limits}</p>
 <h2>考試怎麼考</h2><p>{d.exam}</p><p class="meta">{d.terms.map(t => <span>{t}</span>)}</p>
-<p class="scope">{scope}・難度:{d.difficulty}</p>
+<p class="scope">{scope}・難度：{d.difficulty}</p>
 </article></Base>

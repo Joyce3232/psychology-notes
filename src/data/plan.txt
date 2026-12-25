@@ -157,7 +157,7 @@ vanijzendoorn-1988|van IJzendoorn|1988|Cross-Cultural Patterns of Attachment: A 
 kagan-1988|Kagan|1988|Biological Bases of Childhood Shyness
 nelson-2007|Nelson|2007|Cognitive Recovery in Socially Deprived Young Children: The Bucharest Early Intervention Project
 #7|核心|家庭與同儕|Family and Peers
-baumrind-1967|Baumrind|1967|Child care practices anteceding three patterns of preschool behavior
+baumrind-1966|Baumrind|1966|Effects of Authoritative Parental Control on Child Behavior
 harris-1995|Harris|1995|Where is the child's environment? A group socialization theory of development
 gershoff-2016|Gershoff|2016|Spanking and child outcomes: Old controversies and new meta-analyses
 pinquart-2017|Pinquart|2017|Associations of parenting dimensions and styles with externalizing problems of children and adolescents: An updated meta-analysis
@@ -175,7 +175,7 @@ orben-przybylski-2019|Orben|2019|The association between adolescent well-being a
 carstensen-1999|Carstensen|1999|Taking time seriously: A theory of socioemotional selectivity
 salthouse-1996|Salthouse|1996|The processing-speed theory of adult age differences in cognition
 snowdon-1996|Snowdon|1996|Linguistic Ability in Early Life and Cognitive Function and Alzheimer's Disease in Late Life: Findings From the Nun Study
-livingston-2020|Livingston|2020|Dementia prevention, intervention, and care: 2020 report of the Lancet Commission
+livingston-2024|Livingston|2024|Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission
 @educational
 #1|入門|教育心理學與教學研究|Educational Psychology and Research on Teaching
 shulman-1986|Shulman|1986|Those Who Understand: Knowledge Growth in Teaching

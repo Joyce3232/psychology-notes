@@ -1,0 +1,22 @@
+subject: general
+chapter: 7
+authors: Roediger, H. L., & Karpicke, J. D.
+year: 2006
+title: "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention"
+venue: "Psychological Science, 17(3), 249–255"
+doi: 10.1111/j.1467-9280.2006.01693.x
+url: https://doi.org/10.1111/j.1467-9280.2006.01693.x
+oneLine: 想記得久，自我測驗比一讀再讀有效。
+question: 測驗能促進學習嗎？如果能，是否只是因為測驗等於多讀了一次？
+method: 兩個實驗。學生讀完文章後，分別接受沒有回饋的自由回憶測驗，或以相同次數重讀；最後在 5 分鐘、2 天或 1 週後測量回憶。
+result: 5 分鐘後，重讀組表現較好；2 天和 1 週後，測驗組明顯記得更多。重讀組卻對自己的記憶更有信心。
+limits: 材料是短文、測量的是回憶，不能直接推論到所有科目或複雜技能。效果大小也會隨測驗形式改變。
+evidence:
+  status: 獲支持
+  reason: Rowland（2014）的統合分析支持測驗優於重讀，而且需要費力回憶的初次測驗，效果大於再認測驗。
+  sources:
+    - { label: "Rowland（2014）測驗效應統合分析", url: "https://doi.org/10.1037/a0037559" }
+exam: 常考「立即」與「延宕」測驗的結果相反，以及學習者的信心為何會誤導讀書方法。
+terms: [測驗效應, 提取練習, 自由回憶]
+difficulty: 核心
+readScope: 摘要

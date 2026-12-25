@@ -1,0 +1,1686 @@
+{
+ "general/asch-1956": {
+  "chapter": 13,
+  "want": "Asch 1956 Studies of independence and conformity: I. A minority of one against a unanimous majority",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0093718",
+  "title": "Studies of independence and conformity: I. A minority of one against a unanimous majority.",
+  "authors": [
+   "Asch, Solomon E."
+  ],
+  "years": [
+   1956,
+   1956
+  ],
+  "venue": "Psychological Monographs: General and Applied",
+  "volume": "70",
+  "issue": "9",
+  "page": "1-70",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 5626,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "general/aserinsky-1953": {
+  "chapter": 5,
+  "want": "Aserinsky 1953 Regularly occurring periods of eye motility, and concomitant phenomena, during sleep",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.118.3062.273",
+  "title": "Regularly Occurring Periods of Eye Motility, and Concomitant Phenomena, During Sleep",
+  "authors": [
+   "Aserinsky, Eugene",
+   "Kleitman, Nathaniel"
+  ],
+  "years": [
+   1953,
+   1953
+  ],
+  "venue": "Science",
+  "volume": "118",
+  "issue": "3062",
+  "page": "273-274",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3322,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "13089671"
+ },
+ "general/baillargeon-1985": {
+  "chapter": 11,
+  "want": "Baillargeon 1985 Object permanence in five-month-old infants",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1016/0010-0277(85)90008-3",
+  "title": "Object permanence in five-month-old infants",
+  "authors": [
+   "Baillargeon, Renée",
+   "Spelke, Elizabeth S.",
+   "Wasserman, Stanley"
+  ],
+  "years": [
+   1985,
+   1985
+  ],
+  "venue": "Cognition",
+  "volume": "20",
+  "issue": "3",
+  "page": "191-208",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1219,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "4064606"
+ },
+ "general/bandura-1961": {
+  "chapter": 6,
+  "want": "Bandura 1961 Transmission of aggression through imitation of aggressive models",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0045925",
+  "title": "Transmission of aggression through imitation of aggressive models.",
+  "authors": [
+   "Bandura, Albert",
+   "Ross, Dorothea",
+   "Ross, Sheila A."
+  ],
+  "years": [
+   1961,
+   1961
+  ],
+  "venue": "The Journal of Abnormal and Social Psychology",
+  "volume": "63",
+  "issue": "3",
+  "page": "575-582",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3247,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/border-2019": {
+  "chapter": 15,
+  "want": "Border 2019 No Support for Historical Candidate Gene or Candidate Gene-by-Interaction Hypotheses for Major Depression Across Multiple Large Samples",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1176/appi.ajp.2018.18070881",
+  "title": "No Support for Historical Candidate Gene or Candidate Gene-by-Interaction Hypotheses for Major Depression Across Multiple Large Samples",
+  "authors": [
+   "Border, Richard",
+   "Johnson, Emma C.",
+   "Evans, Luke M.",
+   "Smolen, Andrew",
+   "Berley, Noah",
+   "Sullivan, Patrick F.",
+   "Keller, Matthew C."
+  ],
+  "years": [
+   2019,
+   2019
+  ],
+  "venue": "American Journal of Psychiatry",
+  "volume": "176",
+  "issue": "5",
+  "page": "376-387",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 759,
+  "oaUrl": "https://ajp.psychiatryonline.org/doi/pdf/10.1176/appi.ajp.2018.18070881",
+  "absSource": "openalex/crossref"
+ },
+ "general/bouchard-1990": {
+  "chapter": 12,
+  "want": "Bouchard 1990 Sources of Human Psychological Differences: The Minnesota Study of Twins Reared Apart",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.2218526",
+  "title": "Sources of Human Psychological Differences: The Minnesota Study of Twins Reared Apart",
+  "authors": [
+   "Bouchard, Thomas J.",
+   "Lykken, David T.",
+   "McGue, Matthew",
+   "Segal, Nancy L.",
+   "Tellegen, Auke"
+  ],
+  "years": [
+   1990,
+   1990
+  ],
+  "venue": "Science",
+  "volume": "250",
+  "issue": "4978",
+  "page": "223-228",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1612,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/button-2013": {
+  "chapter": 2,
+  "want": "Button 2013 Power failure: why small sample size undermines the reliability of neuroscience",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1038/nrn3475",
+  "title": "Power failure: why small sample size undermines the reliability of neuroscience",
+  "authors": [
+   "Button, Katherine S.",
+   "Ioannidis, John P. A.",
+   "Mokrysz, Claire",
+   "Nosek, Brian A.",
+   "Flint, Jonathan",
+   "Robinson, Emma S. J.",
+   "Munafò, Marcus R."
+  ],
+  "years": [
+   2013,
+   2013,
+   2013
+  ],
+  "venue": "Nature Reviews Neuroscience",
+  "volume": "14",
+  "issue": "5",
+  "page": "365-376",
+  "type": "journal-article",
+  "updates": [
+   {
+    "type": "erratum",
+    "doi": "10.1038/nrn3502"
+   }
+  ],
+  "retracted": false,
+  "citedBy": 9369,
+  "oaUrl": "https://www.nature.com/articles/nrn3475.pdf",
+  "absSource": "pubmed",
+  "pmid": "23571845"
+ },
+ "general/caspi-2003": {
+  "chapter": 15,
+  "want": "Caspi 2003 Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.1083968",
+  "title": "Influence of Life Stress on Depression: Moderation by a Polymorphism in the 5-HTT Gene",
+  "authors": [
+   "Caspi, Avshalom",
+   "Sugden, Karen",
+   "Moffitt, Terrie E.",
+   "Taylor, Alan",
+   "Craig, Ian W.",
+   "Harrington, HonaLee",
+   "McClay, Joseph",
+   "Mill, Jonathan",
+   "Martin, Judy",
+   "Braithwaite, Antony",
+   "Poulton, Richie"
+  ],
+  "years": [
+   2003,
+   2003
+  ],
+  "venue": "Science",
+  "volume": "301",
+  "issue": "5631",
+  "page": "386-389",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 9336,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/chomsky-1959": {
+  "chapter": 8,
+  "want": "Chomsky 1959 A Review of B. F. Skinner's Verbal Behavior",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.2307/411334",
+  "title": "A Review of B. F. Skinner's Verbal Behavior",
+  "authors": [
+   "Chomsky, Noam"
+  ],
+  "years": [
+   1959,
+   1959,
+   2026
+  ],
+  "venue": "Language",
+  "volume": "35",
+  "issue": "1",
+  "page": "26-58",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 5327,
+  "oaUrl": null,
+  "absSource": "openalex/crossref",
+  "note": "期刊登錄題名為被評書名,人工核對"
+ },
+ "general/cohen-1991": {
+  "chapter": 14,
+  "want": "Cohen 1991 Psychological Stress and Susceptibility to the Common Cold",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1056/nejm199108293250903",
+  "title": "Psychological Stress and Susceptibility to the Common Cold",
+  "authors": [
+   "Cohen, Sheldon",
+   "Tyrrell, David A.J.",
+   "Smith, Andrew P."
+  ],
+  "years": [
+   1991,
+   1991
+  ],
+  "venue": "New England Journal of Medicine",
+  "volume": "325",
+  "issue": "9",
+  "page": "606-612",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2032,
+  "oaUrl": "https://doi.org/10.1184/r1/6617783",
+  "absSource": "openalex/crossref"
+ },
+ "general/cohen-1994": {
+  "chapter": 2,
+  "want": "Cohen 1994 The earth is round (p < .05)",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0003-066x.49.12.997",
+  "title": "The earth is round (p &lt; .05).",
+  "authors": [
+   "Cohen, Jacob"
+  ],
+  "years": [
+   1994,
+   1994
+  ],
+  "venue": "American Psychologist",
+  "volume": "49",
+  "issue": "12",
+  "page": "997-1003",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 5006,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/darley-latane-1968": {
+  "chapter": 13,
+  "want": "Darley 1968 Bystander intervention in emergencies: Diffusion of responsibility",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0025589",
+  "title": "Bystander intervention in emergencies: Diffusion of responsibility.",
+  "authors": [
+   "Darley, John M.",
+   "Latane, Bibb"
+  ],
+  "years": [
+   1968,
+   1968
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "8",
+  "issue": "4, Pt.1",
+  "page": "377-383",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4180,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/eklund-2016": {
+  "chapter": 3,
+  "want": "Eklund 2016 Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1073/pnas.1602413113",
+  "title": "Cluster failure: Why fMRI inferences for spatial extent have inflated false-positive rates",
+  "authors": [
+   "Eklund, Anders",
+   "Nichols, Thomas E.",
+   "Knutsson, Hans"
+  ],
+  "years": [
+   2016,
+   2016,
+   2016
+  ],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "volume": "113",
+  "issue": "28",
+  "page": "7900-7905",
+  "type": "journal-article",
+  "updates": [
+   {
+    "type": "correction",
+    "doi": "10.1073/pnas.1612033113"
+   }
+  ],
+  "retracted": false,
+  "citedBy": 3840,
+  "oaUrl": "https://www.pnas.org/content/pnas/113/28/7900.full.pdf",
+  "absSource": "openalex/crossref"
+ },
+ "general/flore-2018": {
+  "chapter": 9,
+  "want": "Flore 2018 The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1080/23743603.2018.1559647",
+  "title": "The influence of gender stereotype threat on mathematics test scores of Dutch high school students: a registered report",
+  "authors": [
+   "Flore, Paulette C.",
+   "Mulder, Joris",
+   "Wicherts, Jelte M."
+  ],
+  "years": [
+   2018,
+   2018,
+   2019
+  ],
+  "venue": "Comprehensive Results in Social Psychology",
+  "volume": "3",
+  "issue": "2",
+  "page": "140-174",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 114,
+  "oaUrl": "https://www.tandfonline.com/doi/pdf/10.1080/23743603.2018.1559647?download=true",
+  "absSource": "openalex/crossref"
+ },
+ "general/flynn-1987": {
+  "chapter": 9,
+  "want": "Flynn 1987 Massive IQ gains in 14 nations: What IQ tests really measure",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0033-2909.101.2.171",
+  "title": "Massive IQ gains in 14 nations: What IQ tests really measure.",
+  "authors": [
+   "Flynn, James R."
+  ],
+  "years": [
+   1987,
+   1987
+  ],
+  "venue": "Psychological Bulletin",
+  "volume": "101",
+  "issue": "2",
+  "page": "171-191",
+  "type": "journal-article",
+  "updates": [
+   {
+    "type": "correction",
+    "doi": "10.1037/h0090408"
+   }
+  ],
+  "retracted": false,
+  "citedBy": 2289,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/garcia-koelling-1966": {
+  "chapter": 6,
+  "want": "Garcia 1966 Relation of cue to consequence in avoidance learning",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.3758/bf03342209",
+  "title": "Relation of cue to consequence in avoidance learning",
+  "authors": [
+   "Garcia, John",
+   "Koelling, Robert A."
+  ],
+  "years": [
+   1966,
+   1966,
+   2014
+  ],
+  "venue": "Psychonomic Science",
+  "volume": "4",
+  "issue": "1",
+  "page": "123-124",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2158,
+  "oaUrl": "https://link.springer.com/content/pdf/10.3758/BF03342209.pdf",
+  "absSource": null
+ },
+ "general/gibson-walk-1960": {
+  "chapter": 4,
+  "want": "Gibson 1960 The \"Visual Cliff\"",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1038/scientificamerican0460-64",
+  "title": "The “Visual Cliff”",
+  "authors": [
+   "Gibson, Eleanor J.",
+   "Walk, Richard D."
+  ],
+  "years": [
+   1960,
+   1960
+  ],
+  "venue": "Scientific American",
+  "volume": "202",
+  "issue": "4",
+  "page": "64-71",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 942,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "general/harlow-1958": {
+  "chapter": 11,
+  "want": "Harlow 1958 The nature of love",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0047884",
+  "title": "The nature of love.",
+  "authors": [
+   "Harlow, Harry F."
+  ],
+  "years": [
+   1958,
+   1958
+  ],
+  "venue": "American Psychologist",
+  "volume": "13",
+  "issue": "12",
+  "page": "673-685",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2928,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/henrich-2010": {
+  "chapter": 1,
+  "want": "Henrich 2010 The weirdest people in the world?",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1017/s0140525x0999152x",
+  "title": "The weirdest people in the world?",
+  "authors": [
+   "Henrich, Joseph",
+   "Heine, Steven J.",
+   "Norenzayan, Ara"
+  ],
+  "years": [
+   2010,
+   2010,
+   2010
+  ],
+  "venue": "Behavioral and Brain Sciences",
+  "volume": "33",
+  "issue": "2-3",
+  "page": "61-83",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 16684,
+  "oaUrl": "https://doi.org/10.2139/ssrn.1601785",
+  "absSource": "openalex/crossref"
+ },
+ "general/hobson-mccarley-1977": {
+  "chapter": 5,
+  "want": "Hobson 1977 The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "ok": true,
+  "needsAuthor": true,
+  "doi": "10.1176/ajp.134.12.1335",
+  "title": "The brain as a dream state generator: an activation-synthesis hypothesis of the dream process",
+  "authors": [
+   "J. Allan Hobson",
+   "Robert W. McCarley"
+  ],
+  "years": [
+   1977,
+   1977
+  ],
+  "venue": "American Journal of Psychiatry",
+  "volume": "134",
+  "issue": "12",
+  "page": "1335-1348",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1694,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/holmes-rahe-1967": {
+  "chapter": 14,
+  "want": "Holmes 1967 The social readjustment rating scale",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1016/0022-3999(67)90010-4",
+  "title": "The social readjustment rating scale",
+  "authors": [
+   "Holmes, Thomas H.",
+   "Rahe, Richard H."
+  ],
+  "years": [
+   1967,
+   1967
+  ],
+  "venue": "Journal of Psychosomatic Research",
+  "volume": "11",
+  "issue": "2",
+  "page": "213-218",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 14292,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "6059863"
+ },
+ "general/hubel-wiesel-1962": {
+  "chapter": 4,
+  "want": "Hubel 1962 Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1113/jphysiol.1962.sp006837",
+  "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
+  "authors": [
+   "Hubel, D. H.",
+   "Wiesel, T. N."
+  ],
+  "years": [
+   1962,
+   1962,
+   1962
+  ],
+  "venue": "The Journal of Physiology",
+  "volume": "160",
+  "issue": "1",
+  "page": "106-154",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 16092,
+  "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1359523/pdf/jphysiol01247-0121.pdf",
+  "absSource": null,
+  "pmid": "14449617"
+ },
+ "general/lepper-1973": {
+  "chapter": 10,
+  "want": "Lepper 1973 Undermining children's intrinsic interest with extrinsic reward: A test of the \"overjustification\" hypothesis",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0035519",
+  "title": "Undermining children's intrinsic interest with extrinsic reward: A test of the \"overjustification\" hypothesis.",
+  "authors": [
+   "Lepper, Mark R.",
+   "Greene, David",
+   "Nisbett, Richard E."
+  ],
+  "years": [
+   1973,
+   1973
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "28",
+  "issue": "1",
+  "page": "129-137",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3437,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/letexier-2019": {
+  "chapter": 13,
+  "want": "Le Texier 2019 Debunking the Stanford Prison Experiment",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/amp0000401",
+  "title": "Debunking the Stanford Prison Experiment.",
+  "authors": [
+   "Le Texier, Thibault"
+  ],
+  "years": [
+   2019,
+   2019
+  ],
+  "venue": "American Psychologist",
+  "volume": "74",
+  "issue": "7",
+  "page": "823-839",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 167,
+  "oaUrl": "https://doi.org/10.31234/osf.io/mjhnp",
+  "absSource": "openalex/crossref"
+ },
+ "general/libet-1983": {
+  "chapter": 5,
+  "want": "Libet 1983 Time of conscious intention to act in relation to onset of cerebral activity (readiness-potential)",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1093/brain/106.3.623",
+  "title": "TIME OF CONSCIOUS INTENTION TO ACT IN RELATION TO ONSET OF CEREBRAL ACTIVITY (READINESS-POTENTIAL): THE UNCONSCIOUS INITIATION OF A FREELY VOLUNTARY ACT",
+  "authors": [
+   "LIBET, BENJAMIN",
+   "GLEASON, CURTIS A.",
+   "WRIGHT, ELWOOD W.",
+   "PEARL, DENNIS K."
+  ],
+  "years": [
+   1983,
+   1983
+  ],
+  "venue": "Brain",
+  "volume": "106",
+  "issue": "3",
+  "page": "623-642",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3605,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/loftus-palmer-1974": {
+  "chapter": 7,
+  "want": "Loftus 1974 Reconstruction of automobile destruction: An example of the interaction between language and memory",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1016/s0022-5371(74)80011-3",
+  "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+  "authors": [
+   "Loftus, Elizabeth F.",
+   "Palmer, John C."
+  ],
+  "years": [
+   1974,
+   1974
+  ],
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "volume": "13",
+  "issue": "5",
+  "page": "585-589",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2670,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "general/maguire-2000": {
+  "chapter": 3,
+  "want": "Maguire 2000 Navigation-related structural change in the hippocampi of taxi drivers",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1073/pnas.070039597",
+  "title": "Navigation-related structural change in the hippocampi of taxi drivers",
+  "authors": [
+   "Maguire, Eleanor A.",
+   "Gadian, David G.",
+   "Johnsrude, Ingrid S.",
+   "Good, Catriona D.",
+   "Ashburner, John",
+   "Frackowiak, Richard S. J.",
+   "Frith, Christopher D."
+  ],
+  "years": [
+   2000,
+   2000,
+   2000
+  ],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "volume": "97",
+  "issue": "8",
+  "page": "4398-4403",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4097,
+  "oaUrl": "https://europepmc.org/articles/PMC18253",
+  "absSource": "openalex/crossref"
+ },
+ "general/maier-seligman-2016": {
+  "chapter": 14,
+  "want": "Maier 2016 Learned helplessness at fifty: Insights from neuroscience",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/rev0000033",
+  "title": "Learned helplessness at fifty: Insights from neuroscience.",
+  "authors": [
+   "Maier, Steven F.",
+   "Seligman, Martin E. P."
+  ],
+  "years": [
+   2016,
+   2016
+  ],
+  "venue": "Psychological Review",
+  "volume": "123",
+  "issue": "4",
+  "page": "349-367",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1360,
+  "oaUrl": "https://doi.org/10.1037/rev0000033",
+  "absSource": "openalex/crossref"
+ },
+ "general/mccrae-costa-1987": {
+  "chapter": 12,
+  "want": "McCrae 1987 Validation of the five-factor model of personality across instruments and observers",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0022-3514.52.1.81",
+  "title": "Validation of the five-factor model of personality across instruments and observers.",
+  "authors": [
+   "McCrae, Robert R.",
+   "Costa, Paul T."
+  ],
+  "years": [
+   1987,
+   1987
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "52",
+  "issue": "1",
+  "page": "81-90",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 8824,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/mcgurk-1976": {
+  "chapter": 4,
+  "want": "McGurk 1976 Hearing lips and seeing voices",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1038/264746a0",
+  "title": "Hearing lips and seeing voices",
+  "authors": [
+   "MCGURK, HARRY",
+   "MACDONALD, JOHN"
+  ],
+  "years": [
+   1976,
+   1976
+  ],
+  "venue": "Nature",
+  "volume": "264",
+  "issue": "5588",
+  "page": "746-748",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 7655,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "1012311"
+ },
+ "general/milgram-1963": {
+  "chapter": 13,
+  "want": "Milgram 1963 Behavioral Study of obedience",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0040525",
+  "title": "Behavioral Study of obedience.",
+  "authors": [
+   "Milgram, Stanley"
+  ],
+  "years": [
+   1963,
+   1963
+  ],
+  "venue": "The Journal of Abnormal and Social Psychology",
+  "volume": "67",
+  "issue": "4",
+  "page": "371-378",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 6724,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/miller-1956": {
+  "chapter": 7,
+  "want": "Miller 1956 The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0043158",
+  "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information.",
+  "authors": [
+   "Miller, George A."
+  ],
+  "years": [
+   1956,
+   1956
+  ],
+  "venue": "Psychological Review",
+  "volume": "63",
+  "issue": "2",
+  "page": "81-97",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 28100,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/miller-2003": {
+  "chapter": 1,
+  "want": "Miller 2003 The cognitive revolution: a historical perspective",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1016/s1364-6613(03)00029-9",
+  "title": "The cognitive revolution: a historical perspective",
+  "authors": [
+   "Miller, George A"
+  ],
+  "years": [
+   2003,
+   2003
+  ],
+  "venue": "Trends in Cognitive Sciences",
+  "volume": "7",
+  "issue": "3",
+  "page": "141-144",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1830,
+  "oaUrl": null,
+  "absSource": "pubmed",
+  "pmid": "12639696"
+ },
+ "general/mischel-1989": {
+  "chapter": 11,
+  "want": "Mischel 1989 Delay of Gratification in Children",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.2658056",
+  "title": "Delay of Gratification in Children",
+  "authors": [
+   "Mischel, Walter",
+   "Shoda, Yuichi",
+   "Rodriguez, Monica L."
+  ],
+  "years": [
+   1989,
+   1989
+  ],
+  "venue": "Science",
+  "volume": "244",
+  "issue": "4907",
+  "page": "933-938",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4306,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/murre-dros-2015": {
+  "chapter": 7,
+  "want": "Murre 2015 Replication and Analysis of Ebbinghaus' Forgetting Curve",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1371/journal.pone.0120644",
+  "title": "Replication and Analysis of Ebbinghaus’ Forgetting Curve",
+  "authors": [
+   "Murre, Jaap M. J.",
+   "Dros, Joeri"
+  ],
+  "years": [
+   2015,
+   2015
+  ],
+  "venue": "PLOS ONE",
+  "volume": "10",
+  "issue": "7",
+  "page": "e0120644",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1186,
+  "oaUrl": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0120644&type=printable",
+  "absSource": "openalex/crossref"
+ },
+ "general/olds-milner-1954": {
+  "chapter": 3,
+  "want": "Olds 1954 Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0058775",
+  "title": "Positive reinforcement produced by electrical stimulation of septal area and other regions of rat brain.",
+  "authors": [
+   "Olds, James",
+   "Milner, Peter"
+  ],
+  "years": [
+   1954,
+   1954
+  ],
+  "venue": "Journal of Comparative and Physiological Psychology",
+  "volume": "47",
+  "issue": "6",
+  "page": "419-427",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4052,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "13233369"
+ },
+ "general/osc-2015": {
+  "chapter": 2,
+  "want": "Open Science Collaboration 2015 Estimating the reproducibility of psychological science",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.aac4716",
+  "title": "Estimating the reproducibility of psychological science",
+  "authors": [
+   "Open Science Collaboration"
+  ],
+  "years": [
+   2015,
+   2015
+  ],
+  "venue": "Science",
+  "volume": "349",
+  "issue": "6251",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 9931,
+  "oaUrl": "https://discovery.dundee.ac.uk/ws/files/7385883/RPP_SCIENCE_2015.pdf",
+  "absSource": "openalex/crossref"
+ },
+ "general/roberts-2007": {
+  "chapter": 12,
+  "want": "Roberts 2007 The Power of Personality: The Comparative Validity of Personality Traits, Socioeconomic Status, and Cognitive Ability for Predicting Important Life Outcomes",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.1745-6916.2007.00047.x",
+  "title": "The Power of Personality: The Comparative Validity of Personality Traits, Socioeconomic Status, and Cognitive Ability for Predicting Important Life Outcomes",
+  "authors": [
+   "Roberts, Brent W.",
+   "Kuncel, Nathan R.",
+   "Shiner, Rebecca",
+   "Caspi, Avshalom",
+   "Goldberg, Lewis R."
+  ],
+  "years": [
+   2007,
+   2007,
+   2007
+  ],
+  "venue": "Perspectives on Psychological Science",
+  "volume": "2",
+  "issue": "4",
+  "page": "313-345",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2988,
+  "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4499872/pdf/nihms678907.pdf",
+  "absSource": "openalex/crossref"
+ },
+ "general/roediger-karpicke-2006": {
+  "chapter": 7,
+  "want": "Roediger 2006 Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.1467-9280.2006.01693.x",
+  "title": "Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention",
+  "authors": [
+   "Roediger, Henry L.",
+   "Karpicke, Jeffrey D."
+  ],
+  "years": [
+   2006,
+   2006,
+   2006
+  ],
+  "venue": "Psychological Science",
+  "volume": "17",
+  "issue": "3",
+  "page": "249-255",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4537,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/rogers-1957": {
+  "chapter": 1,
+  "want": "Rogers 1957 The necessary and sufficient conditions of therapeutic personality change",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0045357",
+  "title": "The necessary and sufficient conditions of therapeutic personality change.",
+  "authors": [
+   "Rogers, Carl R."
+  ],
+  "years": [
+   1957,
+   1957
+  ],
+  "venue": "Journal of Consulting Psychology",
+  "volume": "21",
+  "issue": "2",
+  "page": "95-103",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 8181,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/rosenhan-1973": {
+  "chapter": 15,
+  "want": "Rosenhan 1973 On Being Sane in Insane Places",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.179.4070.250",
+  "title": "On Being Sane in Insane Places",
+  "authors": [
+   "Rosenhan, D. L."
+  ],
+  "years": [
+   1973,
+   1973
+  ],
+  "venue": "Science",
+  "volume": "179",
+  "issue": "4070",
+  "page": "250-258",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2548,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/schachter-singer-1962": {
+  "chapter": 10,
+  "want": "Schachter 1962 Cognitive, social, and physiological determinants of emotional state",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0046234",
+  "title": "Cognitive, social, and physiological determinants of emotional state.",
+  "authors": [
+   "Schachter, Stanley",
+   "Singer, Jerome"
+  ],
+  "years": [
+   1962,
+   1962
+  ],
+  "venue": "Psychological Review",
+  "volume": "69",
+  "issue": "5",
+  "page": "379-399",
+  "type": "journal-article",
+  "updates": [
+   {
+    "type": "correction",
+    "doi": "10.1037/h0038845"
+   }
+  ],
+  "retracted": false,
+  "citedBy": 8246,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/schurger-2012": {
+  "chapter": 5,
+  "want": "Schurger 2012 An accumulator model for spontaneous neural activity prior to self-initiated movement",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1073/pnas.1210467109",
+  "title": "An accumulator model for spontaneous neural activity prior to self-initiated movement",
+  "authors": [
+   "Schurger, Aaron",
+   "Sitt, Jacobo D.",
+   "Dehaene, Stanislas"
+  ],
+  "years": [
+   2012,
+   2012,
+   2012
+  ],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "volume": "109",
+  "issue": "42",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 775,
+  "oaUrl": "http://europepmc.org/articles/PMC3479453",
+  "absSource": "openalex/crossref"
+ },
+ "general/seligman-maier-1967": {
+  "chapter": 14,
+  "want": "Seligman 1967 Failure to escape traumatic shock",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0024514",
+  "title": "Failure to escape traumatic shock.",
+  "authors": [
+   "Seligman, Martin E.",
+   "Maier, Steven F."
+  ],
+  "years": [
+   1967,
+   1967
+  ],
+  "venue": "Journal of Experimental Psychology",
+  "volume": "74",
+  "issue": "1",
+  "page": "1-9",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2783,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/simmons-2011": {
+  "chapter": 2,
+  "want": "Simmons 2011 False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/0956797611417632",
+  "title": "False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant",
+  "authors": [
+   "Simmons, Joseph P.",
+   "Nelson, Leif D.",
+   "Simonsohn, Uri"
+  ],
+  "years": [
+   2011,
+   2011,
+   2011
+  ],
+  "venue": "Psychological Science",
+  "volume": "22",
+  "issue": "11",
+  "page": "1359-1366",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 8046,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/simons-chabris-1999": {
+  "chapter": 4,
+  "want": "Simons 1999 Gorillas in our midst: sustained inattentional blindness for dynamic events",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1068/p2952",
+  "title": "Gorillas in our midst: sustained inattentional blindness for dynamic  events",
+  "authors": [
+   "Simons, Daniel J",
+   "Chabris, Christopher F"
+  ],
+  "years": [
+   1999,
+   1999
+  ],
+  "venue": "Perception",
+  "volume": "28",
+  "issue": "9",
+  "page": "1059-1074",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4127,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/skinner-1948": {
+  "chapter": 6,
+  "want": "Skinner 1948 'Superstition' in the pigeon",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0055873",
+  "title": "'Superstition' in the pigeon.",
+  "authors": [
+   "Skinner, B. F."
+  ],
+  "years": [
+   1948,
+   1948
+  ],
+  "venue": "Journal of Experimental Psychology",
+  "volume": "38",
+  "issue": "2",
+  "page": "168-172",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1935,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "18913665"
+ },
+ "general/smith-glass-1977": {
+  "chapter": 15,
+  "want": "Smith 1977 Meta-analysis of psychotherapy outcome studies",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0003-066x.32.9.752",
+  "title": "Meta-analysis of psychotherapy outcome studies.",
+  "authors": [
+   "Smith, Mary L.",
+   "Glass, Gene V."
+  ],
+  "years": [
+   1977,
+   1977
+  ],
+  "venue": "American Psychologist",
+  "volume": "32",
+  "issue": "9",
+  "page": "752-760",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2733,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/soto-2019": {
+  "chapter": 12,
+  "want": "Soto 2019 How Replicable Are Links Between Personality Traits and Consequential Life Outcomes? The Life Outcomes of Personality Replication Project",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/0956797619831612",
+  "title": "How Replicable Are Links Between Personality Traits and Consequential Life Outcomes? The Life Outcomes of Personality Replication Project",
+  "authors": [
+   "Soto, Christopher J."
+  ],
+  "years": [
+   2019,
+   2019,
+   2019
+  ],
+  "venue": "Psychological Science",
+  "volume": "30",
+  "issue": "5",
+  "page": "711-727",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 603,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/spearman-1904": {
+  "chapter": 9,
+  "want": "Spearman 1904 \"General Intelligence,\" Objectively Determined and Measured",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.2307/1412107",
+  "title": "\"General Intelligence,\" Objectively Determined and Measured",
+  "authors": [
+   "Spearman, C."
+  ],
+  "years": [
+   1904,
+   1904
+  ],
+  "venue": "The American Journal of Psychology",
+  "volume": "15",
+  "issue": "2",
+  "page": "201",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 8402,
+  "oaUrl": "https://archive.org/download/jstor-1412107/1412107.pdf",
+  "absSource": null
+ },
+ "general/sperry-1968": {
+  "chapter": 3,
+  "want": "Sperry 1968 Hemisphere deconnection and unity in conscious awareness",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0026839",
+  "title": "Hemisphere deconnection and unity in conscious awareness.",
+  "authors": [
+   "Sperry, R. W."
+  ],
+  "years": [
+   1968,
+   1968
+  ],
+  "venue": "American Psychologist",
+  "volume": "23",
+  "issue": "10",
+  "page": "723-733",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1101,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "5682831"
+ },
+ "general/steele-aronson-1995": {
+  "chapter": 9,
+  "want": "Steele 1995 Stereotype threat and the intellectual test performance of African Americans",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0022-3514.69.5.797",
+  "title": "Stereotype threat and the intellectual test performance of African Americans.",
+  "authors": [
+   "Steele, Claude M.",
+   "Aronson, Joshua"
+  ],
+  "years": [
+   1995,
+   1995
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "69",
+  "issue": "5",
+  "page": "797-811",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 11155,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/strack-1988": {
+  "chapter": 10,
+  "want": "Strack 1988 Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0022-3514.54.5.768",
+  "title": "Inhibiting and facilitating conditions of the human smile: A nonobtrusive test of the facial feedback hypothesis.",
+  "authors": [
+   "Strack, Fritz",
+   "Martin, Leonard L.",
+   "Stepper, Sabine"
+  ],
+  "years": [
+   1988,
+   1988
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "54",
+  "issue": "5",
+  "page": "768-777",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2226,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/tversky-kahneman-1974": {
+  "chapter": 8,
+  "want": "Tversky 1974 Judgment under Uncertainty: Heuristics and Biases",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.185.4157.1124",
+  "title": "Judgment under Uncertainty: Heuristics and Biases: Biases in judgments reveal some heuristics of thinking under uncertainty.",
+  "authors": [
+   "Tversky, Amos",
+   "Kahneman, Daniel"
+  ],
+  "years": [
+   1974,
+   1974
+  ],
+  "venue": "Science",
+  "volume": "185",
+  "issue": "4157",
+  "page": "1124-1131",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 43827,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/tversky-kahneman-1981": {
+  "chapter": 8,
+  "want": "Tversky 1981 The Framing of Decisions and the Psychology of Choice",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.7455683",
+  "title": "The Framing of Decisions and the Psychology of Choice",
+  "authors": [
+   "Tversky, Amos",
+   "Kahneman, Daniel"
+  ],
+  "years": [
+   1981,
+   1981
+  ],
+  "venue": "Science",
+  "volume": "211",
+  "issue": "4481",
+  "page": "453-458",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 23197,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/wagenmakers-2016": {
+  "chapter": 10,
+  "want": "Wagenmakers 2016 Registered Replication Report: Strack, Martin, & Stepper (1988)",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/1745691616674458",
+  "title": "Registered Replication Report: Strack, Martin, &amp; Stepper (1988)",
+  "authors": [
+   "Wagenmakers, E.-J.",
+   "Beek, T.",
+   "Dijkhoff, L.",
+   "Gronau, Q. F.",
+   "Acosta, A.",
+   "Adams, R. B.",
+   "Albohn, D. N.",
+   "Allard, E. S.",
+   "Benning, S. D.",
+   "Blouin-Hudon, E.-M.",
+   "Bulnes, L. C.",
+   "Caldwell, T. L.",
+   "Calin-Jageman, R. J.",
+   "Capaldi, C. A.",
+   "Carfagno, N. S.",
+   "Chasten, K. T.",
+   "Cleeremans, A.",
+   "Connell, L.",
+   "DeCicco, J. M.",
+   "Dijkstra, K.",
+   "Fischer, A. H.",
+   "Foroni, F.",
+   "Hess, U.",
+   "Holmes, K. J.",
+   "Jones, J. L. H.",
+   "Klein, O.",
+   "Koch, C.",
+   "Korb, S.",
+   "Lewinski, P.",
+   "Liao, J. D.",
+   "Lund, S.",
+   "Lupianez, J.",
+   "Lynott, D.",
+   "Nance, C. N.",
+   "Oosterwijk, S.",
+   "Ozdoğru, A. A.",
+   "Pacheco-Unguetti, A. P.",
+   "Pearson, B.",
+   "Powis, C.",
+   "Riding, S.",
+   "Roberts, T.-A.",
+   "Rumiati, R. I.",
+   "Senden, M.",
+   "Shea-Shumsky, N. B.",
+   "Sobocko, K.",
+   "Soto, J. A.",
+   "Steiner, T. G.",
+   "Talarico, J. M.",
+   "van Allen, Z. M.",
+   "Vandekerckhove, M.",
+   "Wainwright, B.",
+   "Wayand, J. F.",
+   "Zeelenberg, R.",
+   "Zetzer, E. E.",
+   "Zwaan, R. A."
+  ],
+  "years": [
+   2016,
+   2016,
+   2016
+  ],
+  "venue": "Perspectives on Psychological Science",
+  "volume": "11",
+  "issue": "6",
+  "page": "917-928",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 495,
+  "oaUrl": "https://journals.sagepub.com/doi/pdf/10.1177/1745691616674458",
+  "absSource": "openalex/crossref"
+ },
+ "general/wason-1960": {
+  "chapter": 8,
+  "want": "Wason 1960 On the failure to eliminate hypotheses in a conceptual task",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1080/17470216008416717",
+  "title": "On the Failure to Eliminate Hypotheses in a Conceptual Task",
+  "authors": [
+   "Wason, P. C."
+  ],
+  "years": [
+   1960,
+   1960,
+   1960
+  ],
+  "venue": "Quarterly Journal of Experimental Psychology",
+  "volume": "12",
+  "issue": "3",
+  "page": "129-140",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2631,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/watson-1913": {
+  "chapter": 1,
+  "want": "Watson 1913 Psychology as the behaviorist views it",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0074428",
+  "title": "Psychology as the behaviorist views it.",
+  "authors": [
+   "Watson, John B."
+  ],
+  "years": [
+   1913,
+   1913
+  ],
+  "venue": "Psychological Review",
+  "volume": "20",
+  "issue": "2",
+  "page": "158-177",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 5448,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/watson-rayner-1920": {
+  "chapter": 6,
+  "want": "Watson 1920 Conditioned emotional reactions",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/h0069608",
+  "title": "Conditioned emotional reactions.",
+  "authors": [
+   "Watson, John B.",
+   "Rayner, Rosalie"
+  ],
+  "years": [
+   1920,
+   1920
+  ],
+  "venue": "Journal of Experimental Psychology",
+  "volume": "3",
+  "issue": "1",
+  "page": "1-14",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2719,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "general/watts-2018": {
+  "chapter": 11,
+  "want": "Watts 2018 Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/0956797618761661",
+  "title": "Revisiting the Marshmallow Test: A Conceptual Replication Investigating Links Between Early Delay of Gratification and Later Outcomes",
+  "authors": [
+   "Watts, Tyler W.",
+   "Duncan, Greg J.",
+   "Quan, Haonan"
+  ],
+  "years": [
+   2018,
+   2018,
+   2018
+  ],
+  "venue": "Psychological Science",
+  "volume": "29",
+  "issue": "7",
+  "page": "1159-1177",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 613,
+  "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075/pdf/10.1177_0956797618761661.pdf",
+  "absSource": "openalex/crossref"
+ }
+}

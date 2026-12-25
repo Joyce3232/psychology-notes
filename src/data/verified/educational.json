@@ -1,0 +1,1114 @@
+{
+ "educational/alfieri-2011": {
+  "chapter": 4,
+  "want": "Alfieri 2011 Does discovery-based instruction enhance learning?",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/a0021017",
+  "title": "Does discovery-based instruction enhance learning?",
+  "authors": [
+   "Alfieri, Louis",
+   "Brooks, Patricia J.",
+   "Aldrich, Naomi J.",
+   "Tenenbaum, Harriet R."
+  ],
+  "years": [
+   2011,
+   2011
+  ],
+  "venue": "Journal of Educational Psychology",
+  "volume": "103",
+  "issue": "1",
+  "page": "1-18",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2086,
+  "oaUrl": "https://openresearch.surrey.ac.uk/view/delivery/44SUR_INST/12139756920002346/13140602300002346",
+  "absSource": "openalex/crossref"
+ },
+ "educational/bandura-1977": {
+  "chapter": 6,
+  "want": "Bandura 1977 Self-efficacy: Toward a unifying theory of behavioral change",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0033-295x.84.2.191",
+  "title": "Self-efficacy: Toward a unifying theory of behavioral change.",
+  "authors": [
+   "Bandura, Albert"
+  ],
+  "years": [
+   1977,
+   1977
+  ],
+  "venue": "Psychological Review",
+  "volume": "84",
+  "issue": "2",
+  "page": "191-215",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 88465,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/barrish-1969": {
+  "chapter": 2,
+  "want": "Barrish 1969 Good Behavior Game: Effects of individual contingencies for group consequences on disruptive behavior in a classroom",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1901/jaba.1969.2-119",
+  "title": "GOOD BEHAVIOR GAME: EFFECTS OF INDIVIDUAL CONTINGENCIES FOR GROUP CONSEQUENCES ON DISRUPTIVE BEHAVIOR IN A CLASSROOM\n                    <sup>1</sup>",
+  "authors": [
+   "Barrish, Harriet H.",
+   "Saunders, Muriel",
+   "Wolf, Montrose M."
+  ],
+  "years": [
+   1969,
+   1969,
+   2013
+  ],
+  "venue": "Journal of Applied Behavior Analysis",
+  "volume": "2",
+  "issue": "2",
+  "page": "119-124",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1183,
+  "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1901/jaba.1969.2-119",
+  "absSource": "openalex/crossref"
+ },
+ "educational/black-wiliam-1998": {
+  "chapter": 9,
+  "want": "Black 1998 Assessment and Classroom Learning",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1080/0969595980050102",
+  "title": "Assessment and Classroom Learning",
+  "authors": [
+   "Black, Paul",
+   "Wiliam, Dylan"
+  ],
+  "years": [
+   1998,
+   1998,
+   2006
+  ],
+  "venue": "Assessment in Education: Principles, Policy &amp; Practice",
+  "volume": "5",
+  "issue": "1",
+  "page": "7-74",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 16129,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/bloom-1984": {
+  "chapter": 1,
+  "want": "Bloom 1984 The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.2307/1175554",
+  "title": "The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as One-to-One Tutoring",
+  "authors": [
+   "Bloom, Benjamin S."
+  ],
+  "years": [
+   1984,
+   1984
+  ],
+  "venue": "Educational Researcher",
+  "volume": "13",
+  "issue": "6",
+  "page": "4",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 4311,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/bowman-perrott-2016": {
+  "chapter": 2,
+  "want": "Bowman-Perrott 2016 Promoting Positive Behavior Using the Good Behavior Game: A Meta-Analysis of Single-Case Research",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/1098300715592355",
+  "title": "Promoting Positive Behavior Using the Good Behavior Game: A Meta-Analysis of Single-Case Research",
+  "authors": [
+   "Bowman-Perrott, Lisa",
+   "Burke, Mack D.",
+   "Zaini, Samar",
+   "Zhang, Nan",
+   "Vannest, Kimberly"
+  ],
+  "years": [
+   2016,
+   2015,
+   2015
+  ],
+  "venue": "Journal of Positive Behavior Interventions",
+  "volume": "18",
+  "issue": "3",
+  "page": "180-190",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 210,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/butler-1988": {
+  "chapter": 9,
+  "want": "Butler 1988 Enhancing and undermining intrinsic motivation: The effects of task-involving and ego-involving evaluation on interest and performance",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.2044-8279.1988.tb00874.x",
+  "title": "ENHANCING AND UNDERMINING INTRINSIC MOTIVATION: THE EFFECTS OF TASK‐INVOLVING AND EGO‐INVOLVING EVALUATION ON INTEREST AND PERFORMANCE",
+  "authors": [
+   "BUTLER, RUTH"
+  ],
+  "years": [
+   1988,
+   1988,
+   2011
+  ],
+  "venue": "British Journal of Educational Psychology",
+  "volume": "58",
+  "issue": "1",
+  "page": "1-14",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 818,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/cepeda-2006": {
+  "chapter": 3,
+  "want": "Cepeda 2006 Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0033-2909.132.3.354",
+  "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis.",
+  "authors": [
+   "Cepeda, Nicholas J.",
+   "Pashler, Harold",
+   "Vul, Edward",
+   "Wixted, John T.",
+   "Rohrer, Doug"
+  ],
+  "years": [
+   2006,
+   2006
+  ],
+  "venue": "Psychological Bulletin",
+  "volume": "132",
+  "issue": "3",
+  "page": "354-380",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2934,
+  "oaUrl": "https://escholarship.org/content/qt3rr6q10c/qt3rr6q10c.pdf?t=lnr1h0",
+  "absSource": "openalex/crossref"
+ },
+ "educational/chi-1981": {
+  "chapter": 5,
+  "want": "Chi 1981 Categorization and Representation of Physics Problems by Experts and Novices",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15516709cog0502_2",
+  "title": "Categorization and Representation of Physics Problems by Experts and Novices*",
+  "authors": [
+   "Chi, Michelene T. H.",
+   "Feltovich, Paul J.",
+   "Glaser, Robert"
+  ],
+  "years": [
+   1981,
+   1981,
+   2010
+  ],
+  "venue": "Cognitive Science",
+  "volume": "5",
+  "issue": "2",
+  "page": "121-152",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 6640,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/craik-lockhart-1972": {
+  "chapter": 3,
+  "want": "Craik 1972 Levels of processing: A framework for memory research",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1016/s0022-5371(72)80001-x",
+  "title": "Levels of processing: A framework for memory research",
+  "authors": [
+   "Craik, Fergus I.M.",
+   "Lockhart, Robert S."
+  ],
+  "years": [
+   1972,
+   1972
+  ],
+  "venue": "Journal of Verbal Learning and Verbal Behavior",
+  "volume": "11",
+  "issue": "6",
+  "page": "671-684",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 12650,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "educational/deci-1999": {
+  "chapter": 6,
+  "want": "Deci 1999 A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0033-2909.125.6.627",
+  "title": "A meta-analytic review of experiments examining the effects of extrinsic rewards on intrinsic motivation.",
+  "authors": [
+   "Deci, Edward L.",
+   "Koestner, Richard",
+   "Ryan, Richard M."
+  ],
+  "years": [
+   1999,
+   1999
+  ],
+  "venue": "Psychological Bulletin",
+  "volume": "125",
+  "issue": "6",
+  "page": "627-668",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 10698,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/dunlosky-2013": {
+  "chapter": 3,
+  "want": "Dunlosky 2013 Improving Students' Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/1529100612453266",
+  "title": "Improving Students’ Learning With Effective Learning Techniques: Promising Directions From Cognitive and Educational Psychology",
+  "authors": [
+   "Dunlosky, John",
+   "Rawson, Katherine A.",
+   "Marsh, Elizabeth J.",
+   "Nathan, Mitchell J.",
+   "Willingham, Daniel T."
+  ],
+  "years": [
+   2013,
+   2013,
+   2013
+  ],
+  "venue": "Psychological Science in the Public Interest",
+  "volume": "14",
+  "issue": "1",
+  "page": "4-58",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 5275,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/hattie-timperley-2007": {
+  "chapter": 1,
+  "want": "Hattie 2007 The Power of Feedback",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.3102/003465430298487",
+  "title": "The Power of Feedback",
+  "authors": [
+   "Hattie, John",
+   "Timperley, Helen"
+  ],
+  "years": [
+   2007,
+   2007,
+   2007
+  ],
+  "venue": "Review of Educational Research",
+  "volume": "77",
+  "issue": "1",
+  "page": "81-112",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 27440,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/jussim-harber-2005": {
+  "chapter": 8,
+  "want": "Jussim 2005 Teacher Expectations and Self-Fulfilling Prophecies: Knowns and Unknowns, Resolved and Unresolved Controversies",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15327957pspr0902_3",
+  "title": "Teacher Expectations and Self-Fulfilling Prophecies: Knowns and Unknowns, Resolved and Unresolved Controversies",
+  "authors": [
+   "Jussim, Lee",
+   "Harber, Kent D."
+  ],
+  "years": [
+   2005,
+   2005,
+   2005
+  ],
+  "venue": "Personality and Social Psychology Review",
+  "volume": "9",
+  "issue": "2",
+  "page": "131-155",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1720,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/kalyuga-2003": {
+  "chapter": 5,
+  "want": "Kalyuga 2003 The Expertise Reversal Effect",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15326985ep3801_4",
+  "title": "The Expertise Reversal Effect",
+  "authors": [
+   "Kalyuga, Slava",
+   "Ayres, Paul",
+   "Chandler, Paul",
+   "Sweller, John"
+  ],
+  "years": [
+   2003,
+   2003,
+   2010
+  ],
+  "venue": "Educational Psychologist",
+  "volume": "38",
+  "issue": "1",
+  "page": "23-31",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2651,
+  "oaUrl": "http://handle.unsw.edu.au/1959.4/42177",
+  "absSource": "openalex/crossref"
+ },
+ "educational/kingston-nash-2011": {
+  "chapter": 9,
+  "want": "Kingston 2011 Formative Assessment: A Meta-Analysis and a Call for Research",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.1745-3992.2011.00220.x",
+  "title": "Formative Assessment: A Meta-Analysis and a Call for Research",
+  "authors": [
+   "Kingston, Neal",
+   "Nash, Brooke"
+  ],
+  "years": [
+   2011,
+   2011,
+   2011
+  ],
+  "venue": "Educational Measurement: Issues and Practice",
+  "volume": "30",
+  "issue": "4",
+  "page": "28-37",
+  "type": "journal-article",
+  "updates": [
+   {
+    "type": "erratum",
+    "doi": "10.1111/emip.12075"
+   },
+   {
+    "type": "erratum",
+    "doi": "10.1111/emip.12083"
+   }
+  ],
+  "retracted": false,
+  "citedBy": 684,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/kirschner-2006": {
+  "chapter": 4,
+  "want": "Kirschner 2006 Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15326985ep4102_1",
+  "title": "Why Minimal Guidance During Instruction Does Not Work: An Analysis of the Failure of Constructivist, Discovery, Problem-Based, Experiential, and Inquiry-Based Teaching",
+  "authors": [
+   "Kirschner, Paul A.",
+   "Sweller, John",
+   "Clark, Richard E."
+  ],
+  "years": [
+   2006,
+   2006
+  ],
+  "venue": "Educational Psychologist",
+  "volume": "41",
+  "issue": "2",
+  "page": "75-86",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 10791,
+  "oaUrl": "https://www.tandfonline.com/doi/pdf/10.1207/s15326985ep4102_1?needAccess=true&role=button",
+  "absSource": "openalex/crossref"
+ },
+ "educational/korpershoek-2016": {
+  "chapter": 8,
+  "want": "Korpershoek 2016 A Meta-Analysis of the Effects of Classroom Management Strategies and Classroom Management Programs on Students' Academic, Behavioral, Emotional, and Motivational Outcomes",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.3102/0034654315626799",
+  "title": "A Meta-Analysis of the Effects of Classroom Management Strategies and Classroom Management Programs on Students’ Academic, Behavioral, Emotional, and Motivational Outcomes",
+  "authors": [
+   "Korpershoek, Hanke",
+   "Harms, Truus",
+   "de Boer, Hester",
+   "van Kuijk, Mechteld",
+   "Doolaard, Simone"
+  ],
+  "years": [
+   2016,
+   2016,
+   2016
+  ],
+  "venue": "Review of Educational Research",
+  "volume": "86",
+  "issue": "3",
+  "page": "643-680",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1096,
+  "oaUrl": "https://pure.rug.nl/ws/files/28201097/REVIEW_OF_EDUCATIONAL_RESEARCH_2016_Korpershoek_0034654315626799.pdf",
+  "absSource": "openalex/crossref"
+ },
+ "educational/kraft-2020": {
+  "chapter": 1,
+  "want": "Kraft 2020 Interpreting Effect Sizes of Education Interventions",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.3102/0013189x20912798",
+  "title": "Interpreting Effect Sizes of Education Interventions",
+  "authors": [
+   "Kraft, Matthew A."
+  ],
+  "years": [
+   2020,
+   2020,
+   2020
+  ],
+  "venue": "Educational Researcher",
+  "volume": "49",
+  "issue": "4",
+  "page": "241-253",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1835,
+  "oaUrl": "https://doi.org/10.26300/8pjp-2z74",
+  "absSource": "openalex/crossref"
+ },
+ "educational/madsen-1968": {
+  "chapter": 2,
+  "want": "Madsen 1968 Rules, praise, and ignoring: Elements of elementary classroom control",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1901/jaba.1968.1-139",
+  "title": "RULES, PRAISE, AND IGNORING: ELEMENTS OF ELEMENTARY CLASSROOM CONTROL<sup>1</sup>",
+  "authors": [
+   "Madsen, Charles H.",
+   "Becker, Wesley C.",
+   "Thomas, Don R."
+  ],
+  "years": [
+   1968,
+   1968,
+   2013
+  ],
+  "venue": "Journal of Applied Behavior Analysis",
+  "volume": "1",
+  "issue": "2",
+  "page": "139-150",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 711,
+  "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1901/jaba.1968.1-139",
+  "absSource": "openalex/crossref"
+ },
+ "educational/marsh-1987": {
+  "chapter": 10,
+  "want": "Marsh 1987 The big-fish-little-pond effect on academic self-concept",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0022-0663.79.3.280",
+  "title": "The big-fish-little-pond effect on academic self-concept.",
+  "authors": [
+   "Marsh, Herbert W."
+  ],
+  "years": [
+   1987,
+   1987
+  ],
+  "venue": "Journal of Educational Psychology",
+  "volume": "79",
+  "issue": "3",
+  "page": "280-295",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1528,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "educational/mayer-moreno-2003": {
+  "chapter": 5,
+  "want": "Mayer 2003 Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15326985ep3801_6",
+  "title": "Nine Ways to Reduce Cognitive Load in Multimedia Learning",
+  "authors": [
+   "Mayer, Richard E.",
+   "Moreno, Roxana"
+  ],
+  "years": [
+   2003,
+   2003,
+   2010
+  ],
+  "venue": "Educational Psychologist",
+  "volume": "38",
+  "issue": "1",
+  "page": "43-52",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 6279,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/messick-1995": {
+  "chapter": 9,
+  "want": "Messick 1995 Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0003-066x.50.9.741",
+  "title": "Validity of psychological assessment: Validation of inferences from persons' responses and performances as scientific inquiry into score meaning.",
+  "authors": [
+   "Messick, Samuel"
+  ],
+  "years": [
+   1995,
+   1995
+  ],
+  "venue": "American Psychologist",
+  "volume": "50",
+  "issue": "9",
+  "page": "741-749",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 6597,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/mueller-dweck-1998": {
+  "chapter": 7,
+  "want": "Mueller 1998 Praise for intelligence can undermine children's motivation and performance",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0022-3514.75.1.33",
+  "title": "Praise for intelligence can undermine children's motivation and performance.",
+  "authors": [
+   "Mueller, Claudia M.",
+   "Dweck, Carol S."
+  ],
+  "years": [
+   1998,
+   1998
+  ],
+  "venue": "Journal of Personality and Social Psychology",
+  "volume": "75",
+  "issue": "1",
+  "page": "33-52",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2548,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/palincsar-brown-1984": {
+  "chapter": 4,
+  "want": "Palincsar 1984 Reciprocal Teaching of Comprehension-Fostering and Comprehension-Monitoring Activities",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s1532690xci0102_1",
+  "title": "Reciprocal Teaching of Comprehension-Fostering and Comprehension-Monitoring Activities",
+  "authors": [
+   "Palincsar, Annemarie Sullivan",
+   "Brown, Ann L."
+  ],
+  "years": [
+   1984,
+   1984,
+   2009
+  ],
+  "venue": "Cognition and Instruction",
+  "volume": "1",
+  "issue": "2",
+  "page": "117-175",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 7694,
+  "oaUrl": null,
+  "absSource": "openalex/crossref",
+  "note": "Crossref 作者姓名拼字有誤,人工核對"
+ },
+ "educational/pashler-2008": {
+  "chapter": 3,
+  "want": "Pashler 2008 Learning Styles: Concepts and Evidence",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.1539-6053.2009.01038.x",
+  "title": "Learning Styles: Concepts and Evidence",
+  "authors": [
+   "Pashler, Harold",
+   "McDaniel, Mark",
+   "Rohrer, Doug",
+   "Bjork, Robert"
+  ],
+  "years": [
+   2008,
+   2008,
+   2009
+  ],
+  "venue": "Psychological Science in the Public Interest",
+  "volume": "9",
+  "issue": "3",
+  "page": "105-119",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3856,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/rosenthal-jacobson-1968": {
+  "chapter": 8,
+  "want": "Rosenthal 1968 Pygmalion in the classroom",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1007/bf02322211",
+  "title": "Pygmalion in the classroom",
+  "authors": [
+   "Rosenthal, Robert",
+   "Jacobson, Lenore"
+  ],
+  "years": [
+   1968,
+   1968
+  ],
+  "venue": "The Urban Review",
+  "volume": "3",
+  "issue": "1",
+  "page": "16-20",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 3998,
+  "oaUrl": null,
+  "absSource": null
+ },
+ "educational/ryan-deci-2000": {
+  "chapter": 6,
+  "want": "Ryan 2000 Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0003-066x.55.1.68",
+  "title": "Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being.",
+  "authors": [
+   "Ryan, Richard M.",
+   "Deci, Edward L."
+  ],
+  "years": [
+   2000,
+   2000
+  ],
+  "venue": "American Psychologist",
+  "volume": "55",
+  "issue": "1",
+  "page": "68-78",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 79031,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/sala-gobet-2017": {
+  "chapter": 10,
+  "want": "Sala 2017 Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/0963721417712760",
+  "title": "Does Far Transfer Exist? Negative Evidence From Chess, Music, and Working Memory Training",
+  "authors": [
+   "Sala, Giovanni",
+   "Gobet, Fernand"
+  ],
+  "years": [
+   2017,
+   2017,
+   2017
+  ],
+  "venue": "Current Directions in Psychological Science",
+  "volume": "26",
+  "issue": "6",
+  "page": "515-520",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 430,
+  "oaUrl": "https://journals.sagepub.com/doi/pdf/10.1177/0963721417712760",
+  "absSource": "openalex/crossref"
+ },
+ "educational/shulman-1986": {
+  "chapter": 1,
+  "want": "Shulman 1986 Those Who Understand: Knowledge Growth in Teaching",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.2307/1175860",
+  "title": "Those Who Understand: Knowledge Growth in Teaching",
+  "authors": [
+   "Shulman, Lee S."
+  ],
+  "years": [
+   1986,
+   1986
+  ],
+  "venue": "Educational Researcher",
+  "volume": "15",
+  "issue": "2",
+  "page": "4",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 33705,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/simonsen-2008": {
+  "chapter": 8,
+  "want": "Simonsen 2008 Evidence-based Practices in Classroom Management: Considerations for Research to Practice",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1353/etc.0.0007",
+  "title": "Evidence-based Practices in Classroom Management: Considerations for Research to Practice",
+  "authors": [
+   "Brandi Simonsen,",
+   "Sarah Fairbanks,",
+   "Amy Briesch,",
+   "Diane Myers,",
+   "George Sugai,"
+  ],
+  "years": [
+   2008,
+   2008
+  ],
+  "venue": "Education and Treatment of Children",
+  "volume": "31",
+  "issue": "1",
+  "page": "351-380",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1494,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/sisk-2018": {
+  "chapter": 7,
+  "want": "Sisk 2018 To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1177/0956797617739704",
+  "title": "To What Extent and Under Which Circumstances Are Growth Mind-Sets Important to Academic Achievement? Two Meta-Analyses",
+  "authors": [
+   "Sisk, Victoria F.",
+   "Burgoyne, Alexander P.",
+   "Sun, Jingze",
+   "Butler, Jennifer L.",
+   "Macnamara, Brooke N."
+  ],
+  "years": [
+   2018,
+   2018,
+   2018
+  ],
+  "venue": "Psychological Science",
+  "volume": "29",
+  "issue": "4",
+  "page": "549-571",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1449,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/skinner-1958": {
+  "chapter": 2,
+  "want": "Skinner 1958 Teaching Machines",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1126/science.128.3330.969",
+  "title": "Teaching Machines: From the experimental study of learning come devices which arrange optimal conditions for self-instruction.",
+  "authors": [
+   "Skinner, B. F."
+  ],
+  "years": [
+   1958,
+   1958
+  ],
+  "venue": "Science",
+  "volume": "128",
+  "issue": "3330",
+  "page": "969-977",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1485,
+  "oaUrl": null,
+  "absSource": null,
+  "pmid": "13592277"
+ },
+ "educational/slavin-1987": {
+  "chapter": 10,
+  "want": "Slavin 1987 Ability Grouping and Student Achievement in Elementary Schools: A Best-Evidence Synthesis",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.2307/1170460",
+  "title": "Ability Grouping and Student Achievement in Elementary Schools: A Best-Evidence Synthesis",
+  "authors": [
+   "Slavin, Robert E."
+  ],
+  "years": [
+   1987,
+   1987
+  ],
+  "venue": "Review of Educational Research",
+  "volume": "57",
+  "issue": "3",
+  "page": "293",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 1107,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/stanovich-1986": {
+  "chapter": 10,
+  "want": "Stanovich 1986 Matthew Effects in Reading: Some Consequences of Individual Differences in the Acquisition of Literacy",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1598/rrq.21.4.1",
+  "title": "Matthew Effects in Reading: Some Consequences of Individual Differences in the Acquisition of Literacy",
+  "authors": [
+   "Stanovich, Keith E."
+  ],
+  "years": [
+   1986,
+   1986
+  ],
+  "venue": "Reading Research Quarterly",
+  "volume": "21",
+  "issue": "4",
+  "page": "360-407",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 7540,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/sweller-1988": {
+  "chapter": 5,
+  "want": "Sweller 1988 Cognitive Load During Problem Solving: Effects on Learning",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15516709cog1202_4",
+  "title": "Cognitive Load During Problem Solving: Effects on Learning",
+  "authors": [
+   "Sweller, John"
+  ],
+  "years": [
+   1988,
+   1988,
+   2010
+  ],
+  "venue": "Cognitive Science",
+  "volume": "12",
+  "issue": "2",
+  "page": "257-285",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 21012,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/weiner-1985": {
+  "chapter": 6,
+  "want": "Weiner 1985 An attributional theory of achievement motivation and emotion",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1037/0033-295x.92.4.548",
+  "title": "An attributional theory of achievement motivation and emotion.",
+  "authors": [
+   "Weiner, Bernard"
+  ],
+  "years": [
+   1985,
+   1985
+  ],
+  "venue": "Psychological Review",
+  "volume": "92",
+  "issue": "4",
+  "page": "548-573",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 11856,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ },
+ "educational/wood-1976": {
+  "chapter": 4,
+  "want": "Wood 1976 The role of tutoring in problem solving",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1111/j.1469-7610.1976.tb00381.x",
+  "title": "THE ROLE OF TUTORING IN PROBLEM SOLVING\n                    <sup>*</sup>",
+  "authors": [
+   "Wood, David",
+   "Bruner, Jerome S.",
+   "Ross, Gail"
+  ],
+  "years": [
+   1976,
+   1976,
+   2006
+  ],
+  "venue": "Journal of Child Psychology and Psychiatry",
+  "volume": "17",
+  "issue": "2",
+  "page": "89-100",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 17146,
+  "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1469-7610.1976.tb00381.x",
+  "absSource": "openalex/crossref"
+ },
+ "educational/yeager-2019": {
+  "chapter": 7,
+  "want": "Yeager 2019 A national experiment reveals where a growth mindset improves achievement",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1038/s41586-019-1466-y",
+  "title": "A national experiment reveals where a growth mindset improves achievement",
+  "authors": [
+   "Yeager, David S.",
+   "Hanselman, Paul",
+   "Walton, Gregory M.",
+   "Murray, Jared S.",
+   "Crosnoe, Robert",
+   "Muller, Chandra",
+   "Tipton, Elizabeth",
+   "Schneider, Barbara",
+   "Hulleman, Chris S.",
+   "Hinojosa, Cintia P.",
+   "Paunesku, David",
+   "Romero, Carissa",
+   "Flint, Kate",
+   "Roberts, Alice",
+   "Trott, Jill",
+   "Iachan, Ronaldo",
+   "Buontempo, Jenny",
+   "Yang, Sophia Man",
+   "Carvalho, Carlos M.",
+   "Hahn, P. Richard",
+   "Gopalan, Maithreyi",
+   "Mhatre, Pratik",
+   "Ferguson, Ronald",
+   "Duckworth, Angela L.",
+   "Dweck, Carol S."
+  ],
+  "years": [
+   2019,
+   2019,
+   2019
+  ],
+  "venue": "Nature",
+  "volume": "573",
+  "issue": "7774",
+  "page": "364-369",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 2152,
+  "oaUrl": "https://www.nature.com/articles/s41586-019-1466-y.pdf",
+  "absSource": "openalex/crossref"
+ },
+ "educational/zimmerman-2002": {
+  "chapter": 7,
+  "want": "Zimmerman 2002 Becoming a Self-Regulated Learner: An Overview",
+  "ok": true,
+  "needsAuthor": false,
+  "doi": "10.1207/s15430421tip4102_2",
+  "title": "Becoming a Self-Regulated Learner: An Overview",
+  "authors": [
+   "Zimmerman, Barry J."
+  ],
+  "years": [
+   2002,
+   2002
+  ],
+  "venue": "Theory Into Practice",
+  "volume": "41",
+  "issue": "2",
+  "page": "64-70",
+  "type": "journal-article",
+  "updates": [],
+  "retracted": false,
+  "citedBy": 17466,
+  "oaUrl": null,
+  "absSource": "openalex/crossref"
+ }
+}

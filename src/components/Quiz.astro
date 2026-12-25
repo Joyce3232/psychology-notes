@@ -18,7 +18,7 @@ document.querySelectorAll<HTMLElement>('.quiz').forEach(q => {
     f.querySelectorAll<HTMLInputElement>('input').forEach(i => { i.disabled = true; const l = i.closest('label')!; if (i.value === a) l.classList.add('right'); else if (i === input) l.classList.add('wrong'); });
     f.querySelector('details')!.open = true;
     const done = sets.filter(s => s.dataset.done); const ok = done.filter(s => s.dataset.done === 'true').length;
-    q.querySelector('.score')!.textContent = `已答 ${done.length}/${sets.length} 題,答對 ${ok} 題`;
+    q.querySelector('.score')!.textContent = `已答 ${done.length}/${sets.length} 題，答對 ${ok} 題`;
   });
 });
 </script>

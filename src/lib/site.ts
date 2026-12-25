@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 export const SUBJECTS = [
-  { id: 'general', name: '普通心理學', en: 'General Psychology', why: '所有科目的共同基礎', before: [], books: ['Robert J. Sternberg《普通心理學》(主要課本)', 'OpenStax, Psychology 2e(免費英文課本)'] },
-  { id: 'social', name: '社會心理學', en: 'Social Psychology', why: '解釋情境與他人如何影響行為', before: ['general/2','general/13'], books: ['Aronson、Wilson、Akert 等,Social Psychology'] },
+  { id: 'general', name: '普通心理學', en: 'General Psychology', why: '所有科目的共同基礎', before: [], books: ['Robert J. Sternberg《普通心理學》（主要課本）', 'OpenStax, Psychology 2e（免費英文課本）'] },
+  { id: 'social', name: '社會心理學', en: 'Social Psychology', why: '解釋情境與他人如何影響行為', before: ['general/2','general/13'], books: ['Aronson、Wilson、Akert 等，Social Psychology'] },
   { id: 'developmental', name: '發展心理學', en: 'Developmental Psychology', why: '理解教育與犯罪成因的時間軸', before: ['general/6','general/11'], books: ['Santrock,Life-Span Development'] },
   { id: 'educational', name: '教育心理學', en: 'Educational Psychology', why: '把學習、動機與發展用在教學上', before: ['general/6','general/7','general/10','general/11'], books: ['Slavin,Educational Psychology: Theory and Practice', '張春興《教育心理學》'] },
   { id: 'abnormal', name: '變態心理學', en: 'Abnormal Psychology', why: '認識心理疾患的診斷、成因與治療', before: ['general/3','general/12','general/14','general/15'], books: ['Hooley、Nock、Butcher,Abnormal Psychology'] },
