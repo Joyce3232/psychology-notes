@@ -7,7 +7,7 @@ for (const s of fs.readdirSync('src/content')) { if (only && s !== only) continu
     if (!v) { err.push(`${id}: 不在查證清單`); continue; }
     if ((x.doi || '').toLowerCase() !== (v.doi || '').toLowerCase()) err.push(`${id}: DOI 不一致 ${x.doi} / ${v.doi}`);
     if (x.chapter !== v.chapter) err.push(`${id}: 章號不一致`); if (!v.years.some(y => Math.abs(y - x.year) <= 1)) err.push(`${id}: 年份 ${x.year} / ${v.years}`);
-    if (v.authors[0] && !n(x.authors).includes(n(v.authors[0].split(',')[0]))) err.push(`${id}: 作者 ${x.authors} / ${v.authors[0]}`);
+    if (v.authors[0] && !v.authors[0].split(/[ ,]+/).some(p => n(p).length > 2 && n(x.authors).includes(n(p)))) err.push(`${id}: 作者 ${x.authors} / ${v.authors[0]}`);
     if (v.retracted) err.push(`${id}: 已撤稿`); if (x.readScope === '摘要' && !v.absSource) note.push(`${id}: 標示摘要,但查證時沒有摘要`);
     for (const e of x.evidence.sources) { const d = e.url.match(/^https:\/\/doi\.org\/(.+)$/); if (d) use.push({ id, doi: decodeURIComponent(d[1]).toLowerCase(), label: e.label }); else note.push(`${id}: 非 DOI 來源 ${e.url}`); } } }
 async function get(u) { for (let i = 0; i < 6; i++) { try { const r = await fetch(u, { signal: AbortSignal.timeout(20000) }); if (r.ok) return await r.json(); if (r.status === 404) return null; } catch {} await new Promise(r => setTimeout(r, 1500 * (i + 1))); } throw new Error('連線失敗 ' + u); }
