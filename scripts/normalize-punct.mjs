@@ -9,5 +9,5 @@ const fix = (t, eol) => {
 const walk = p => fs.statSync(p).isDirectory() ? fs.readdirSync(p).flatMap(f => walk(path.join(p, f))) : [p];
 let n = 0;
 for (const f of process.argv.slice(2).flatMap(walk)) { if (!/\.(md|yaml)$/.test(f)) continue; const o = fs.readFileSync(f, 'utf8'); const m = f.endsWith('.md') && o.match(/^(---\n[\s\S]*?\n---\n)([\s\S]*)$/);
-  const r = m ? fix(m[1]) + fix(m[2], true) : fix(o, f.endsWith('.md')); if (r !== o) { fs.writeFileSync(f, r); n++; } }
+  const go = (t, e) => fix(fix(t, e), e); const r = m ? go(m[1]) + go(m[2], true) : go(o, f.endsWith(".md")); if (r !== o) { fs.writeFileSync(f, r); n++; } }
 console.log(`調整 ${n} 個檔案`);
